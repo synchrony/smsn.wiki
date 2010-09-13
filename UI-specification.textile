@@ -7,11 +7,14 @@ h1. Widgets
 
 h3. MenuBar
 
-A standard menu bar located at the top of the screen.  It contains the File and Help drop-down menus.
+A standard menu bar located at the top of the screen.  It contains the cascading drop-down menus described below.
 
 h3. ItemView
 
-A graphical view of an Item, displaying some or all of its metadata in a predetermined style.
+A graphical view of an item, displaying the data fields of the item and/or related information.  The information displayed, the style in which it is displayed, and the ways in which the user can interact with the view are class-specific.  There are the following classes of views:
+# *MinimalItemView* displays the title and icon of the item, if these exist.  If no title exists, the unique item ID is displayed.  Emphasis and visibility level are also displayed.
+# *FullItemView* displays all of the data fields of the item (though some fields, such as description, may be truncated if they are excessively large for display), as well as a selection of inbound and outbound associations.
+# *EditItemView* permits inline write access to all of the item's data fields.  Changes are explicitly saved by means of a "save" button, which has an active appearance only when there are currently unsaved changes.
 
 h3. ItemViewColumn
 
@@ -33,8 +36,9 @@ h3. "File" menu
 
 h3. "View" menu
 # *"New column"*
-## *"Keyword search"* creates a read-only column
-## *"Edit items"* creates a column whose items' data fields can be edited inline
+## *"View items"* creates a free-form column of FullItemViews.
+## *"Edit items"* creates a free-form column of EditItemViews.  The footer of the column contains a button for creating a new item.  An item "created" when the user presses the button is not actually created on the server until the user presses the edit view's "save" button.
+## *"Keyword search"* creates a read-only column of keyword search results, as MinimalItemViews
 
 h3. "Help" menu
 # *"About MyOtherBrain"* displays an informational popup about the interface and the back end, including links and version info.
