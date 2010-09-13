@@ -3,6 +3,13 @@ h1. Design principles
 # *no "z" dimension*: apart from menus and modal popups, the user interface is a purely two-dimensional space.  Ordinary widgets may not overlap one another (apart from the containment of child widgets in parent widgets).
 # *"passive" vs. "active" widgets*: the informational content of the interface is visually distinguished from controls which, when clicked, perform some action: "active" widgets are rendered in a three-dimensional style which gives them a subtle illusion of depth (like buttons and knobs on a physical interface), whereas passive widgets are rendered in a completely flat style (like markings on a piece of paper).
 
+h1. Layout
+
+The interface consists of three sections, stacked vertically:
+# the MenuBar
+# the ItemViewColonnade
+# the ApplicationFooter
+
 h1. Widgets
 
 h3. MenuBar
@@ -42,3 +49,7 @@ h3. "View" menu
 
 h3. "Help" menu
 # *"About MyOtherBrain"* displays an informational popup about the interface and the back end, including links and version info.
+
+h3. ApplicationFooter
+
+A thin, unobtrusive bar at the bottom of the interface, containing informational Web links.
