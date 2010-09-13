@@ -3,7 +3,7 @@ This is a design document for the MyOtherBrain Web interface (currently Flex-bas
 h1. Design principles
 
 # *no "z" dimension*: apart from menus and modal popups, the user interface is a purely two-dimensional space.  Ordinary widgets may not overlap one another (apart from the containment of child widgets in parent widgets).
-# *"passive" vs. "active" widgets*: the informational content of the interface is visually distinguished from controls which, when clicked, perform some action: "active" widgets are rendered in a three-dimensional style which gives them a subtle illusion of depth (like buttons and knobs on a physical interface), whereas passive widgets are rendered in a completely flat style (like markings on a piece of paper).
+# *"passive" vs. "active" widgets*: the informational content of the interface is visually distinguished from controls which, when clicked, perform some action: "active" widgets are rendered in a three-dimensional style which gives them a subtle illusion of depth (like buttons and knobs on a physical interface), whereas passive widgets are rendered in a completely flat style (like markings on a piece of paper).  For example, menus, cursor widgets, sliders, and buttons of all kinds are active, whereas text, Web links, images and other metadata are passive.
 # *explicit updates*: any action which triggers a change in the MyOtherBrain knowledge base requires a deliberate action on the part of the user and has a clearly visible effect on the state of the interface.  For example, changing an item's description requires the user to hit a "save" button, which then changes its appearance when the save operation has succeeded.  All such actions are undoable and redoable.
 # *multitouch-compatible*
 
