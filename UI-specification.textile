@@ -47,7 +47,7 @@ There are two basic types of columns: free-form and cursor-based.  The two types
 
 h3. ItemViewColonnade
 
-A row of zero or more ItemViewColumns, side by side.  Columns occupy the entire vertical expanse of the colonnade.  The columns can resized horizontally by dragging the inter-column dividers (though columns may not be resized while in their "minimized" state).
+A row of zero or more ItemViewColumns, side by side.  Columns occupy the entire vertical expanse of the colonnade.  The columns can resized horizontally by dragging the inter-column dividers (though columns can not be resized while in their "minimized" state).
 
 h3. ApplicationFooter
 
@@ -65,7 +65,7 @@ h3. "Edit" menu
 # *"Redo"* allows the user to redo a previously undone operation.  Similar to Undo.
 
 h3. "View" menu
-# *"New column" submenu* allows the user to create a new column of a specific type, which then appears in a normal state on the far right of the colonnade.
+# *"Add column" submenu* allows the user to create a new column of a specific type, which then appears in a normal state on the far right of the colonnade.
 ## *"View items"* creates a free-form column of FullItemViews.
 ## *"Edit items"* creates a free-form column of EditItemViews.  The footer of the column contains a button for creating a new item.  An item "created" when the user presses the button is not actually created on the server until the user presses the edit view's "save" button.
 ## *"Keyword search"* creates a read-only column of keyword search results, as MinimalItemViews
