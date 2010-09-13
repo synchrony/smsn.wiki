@@ -1,3 +1,7 @@
+h1. Design principles
+
+# *no "z" dimension*: apart from menus and modal popups, the user interface is a purely two-dimensional space.  Ordinary widgets may not overlap one another (apart from the containment of child widgets in parent widgets).  The appearance of the interface should reflect the "flat" character of the interface, avoiding the illusion of perspective and three-dimensional shading.
+
 h1. Widgets
 
 h3. MenuBar
@@ -10,7 +14,7 @@ A graphical view of an Item, displaying some or all of its metadata in a predete
 
 h3. ItemViewColumn
 
-Contains a scrollable stack of ItemViews. Each column carries its own parameters, which determine the style of the column and its ItemViews.  The metadata is displayed in the ItemViewColumnFooter, and may be editable.  The footer also contains a "close" control for removing the column.
+Contains a scrollable stack of ItemViews. Each column carries its own parameters, which determine the style of the column and its ItemViews.  The metadata is displayed in the ItemViewColumnFooter, and may be editable.  The footer also contains a "close" control for removing the column, as well as a "minimize" control which toggles between two state: normal and "minimized".  While the column is minimized, it has a fixed (small) width just sufficient to display a "un-minimize" control, and its view stack is invisible.  In its normal state, the minimum width of the column is determined by the footer.
 
 There are two basic types of columns: free-form and cursor-based.  The two types are visually distinguished in the interface, and have different behaviors:
 * *Free-form columns* may be freely manipulated by the user.  Items may be dragged (to any position in the stack) into a free-form column from another column, and each item view contains a "close" control which removes it from the column.  There is no upper limit on the number of items in a free-form column; it is up to the user to remove item views when he feels the column has become too large.  
@@ -18,7 +22,7 @@ There are two basic types of columns: free-form and cursor-based.  The two types
 
 h3. ItemViewColonnade
 
-A row of zero or more ItemViewColumns, side by side.  Columns occupy the entire vertical expanse of the colonnade.  The columns can resized horizontally by dragging the inter-column dividers.
+A row of zero or more ItemViewColumns, side by side.  Columns occupy the entire vertical expanse of the colonnade.  The columns can resized horizontally by dragging the inter-column dividers (though columns may not be resized while in their "minimized" state).
 
 h1. Menus
 
