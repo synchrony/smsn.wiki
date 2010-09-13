@@ -47,6 +47,8 @@ A row of zero or more ItemViewColumns, side by side.  Columns occupy the entire 
 
 h3. ApplicationFooter
 
+A thin, unobtrusive bar at the bottom of the interface, containing informational Web links.
+
 h1. Menus
 
 The labels of menus and submenus are noun phrases, while the labels of selectable menu items are verb phrases.
@@ -66,8 +68,6 @@ h3. "View" menu
 
 h3. "Help" menu
 # *"About MyOtherBrain"* displays an informational popup about the interface and the back end, including links and version info.
-
-A thin, unobtrusive bar at the bottom of the interface, containing informational Web links.
 
 h1. Interaction with the MOB server
 
