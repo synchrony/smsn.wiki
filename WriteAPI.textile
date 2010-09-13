@@ -1,3 +1,7 @@
-h3. Creating a new [[Event]]
+h3. Creating a new Event
 
-Creation of a new Event requires a dateTime-valued time stamp as well as a place stamp consisting of an float-valued longitude and an float-valued latitude.  Any or all of these fields may be "null".
+Creation of a new [[Event]] requires a dateTime-valued time stamp as well as a place stamp consisting of a float-valued longitude and a float-valued latitude.  Any or all of these fields may be "null".
+
+h3. Modifying an Event
+
+Any of the time stamp, place stamp longitude, or place stamp latitude fields may be edited.  Setting a field to "null" has the effect of removing any existing value for the field.
