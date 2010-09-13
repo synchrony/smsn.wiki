@@ -1,2 +1,3 @@
 h3. Creating a new [[Event]]
-Creation of a new Event requires an xsd:dateTime-valued time stamp as well as a place stamp consisting of an xsd:float-valued longitude and an xsd:float-valued latitude.  Any or all of these fields may be "null".
+
+Creation of a new Event requires a dateTime-valued time stamp as well as a place stamp consisting of an float-valued longitude and an float-valued latitude.  Any or all of these fields may be "null".
