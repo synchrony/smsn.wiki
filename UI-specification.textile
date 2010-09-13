@@ -1,3 +1,5 @@
+This is a design document for the MyOtherBrain Web interface (currently Flex-based, but likely to move to Ajax).
+
 h1. Design principles
 
 # *no "z" dimension*: apart from menus and modal popups, the user interface is a purely two-dimensional space.  Ordinary widgets may not overlap one another (apart from the containment of child widgets in parent widgets).
