@@ -20,6 +20,10 @@ h3. Drag and drop
 
 h3. Keyboard shortcuts
 
+h3. Browser behavior
+
+Session state, but not necessarily UI state, is persistent on the MOB server.  If a user navigates away from the MOB UI and back again, there is no guarantee that the previous configuration of columns and item views will be preserved.  *Web links* open in the "_blank" window or tab, rather than in the current window, so as to avoid the loss of state.
+
 h1. Widgets
 
 h3. MenuBar
@@ -75,8 +79,21 @@ h3. Authentication
 
 h3. Session state
 
+Following authentication, the server provides the client with session information containing:
+# creation time of the session (in UTC time), as well as the earliest time at which the session will time out (typically due to inactivity).  Logout, authorization issues and server error aside, the server guarantees that the session will be kept alive until then.
+# user information
+# current visibility settings (threshold emphasis and visibility level)
+# total quotas and remaining quotas
+The client may request updated session information at any time.  However, this is usually not necessary, as this information changes in a predictable fashion which is normally driven entirely by the client.
+
+h3. Logout
+
 h3. Cursors
 
 h3. Data binding
 
 h3. Undo/redo support
+
+h3. Error handling
+
+Quota error
