@@ -1,3 +1,17 @@
 h1. Widgets
 
-h3. ViewColumn
+h3. MenuBar
+
+A standard menu bar located at the top of the screen.  It contains the File and Help drop-down menus.
+
+h3. ItemView
+
+A graphical view of an Item, displaying some or all of its metadata in a predetermined style.
+
+h3. ItemViewColumn
+
+Contains a scrollable stack of closeable ItemViews. When a new item is added to the column, its ItemView appears at the top of the column, which automatically scrolls the top to display them.  Each column carries its own metadata which determines the style of the column's ItemViews.  The metadata is displayed in the ItemViewColumnFooter, which may be editable.  Items may be dragged from one ItemViewColumn into another.
+
+h3. ItemViewColonnade
+
+A row of zero or more ItemViewColumns, side by side.
