@@ -66,9 +66,9 @@ h3. "Edit" menu
 
 h3. "View" menu
 # *"Add column" submenu* allows the user to create a new column of a specific type, which then appears in a normal state on the far right of the colonnade.
-## *"View items"* creates a free-form column of FullItemViews.
-## *"Edit items"* creates a free-form column of EditItemViews.  The footer of the column contains a button for creating a new item.  An item "created" when the user presses the button is not actually created on the server until the user presses the edit view's "save" button.
-## *"Keyword search"* creates a read-only column of keyword search results, as MinimalItemViews
+## *"Show"* creates a free-form column of FullItemViews.
+## *"Edit"* creates a free-form column of EditItemViews.  The footer of the column contains a button for creating a new item.  An item "created" when the user presses the button is not actually created on the server until the user presses the edit view's "save" button.
+## *"Search"* creates a read-only column of keyword search results, as MinimalItemViews
 
 h3. "Help" menu
 # *"About MyOtherBrain"* displays an informational popup about the interface and the back end, including links and version info.  Also contains W3C XHTML and CSS validator links.
