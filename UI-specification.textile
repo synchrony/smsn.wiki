@@ -10,7 +10,13 @@ A graphical view of an Item, displaying some or all of its metadata in a predete
 
 h3. ItemViewColumn
 
-Contains a scrollable stack of closeable ItemViews. When a new item is added to the column, its ItemView appears at the top of the column, which automatically scrolls the top to display them.  If the number of items in a column would otherwise exceed a predefined global capacity (e.g. 30 items), the least-recently added item is dropped from the column.  Each column carries its own metadata which determines the style of the column's ItemViews.  The metadata is displayed in the ItemViewColumnFooter, which may be editable.  The ItemViewColumnFooter also contains a "close" control for removing the column.  Items may be dragged from one ItemViewColumn into another.
+Contains a scrollable stack of ItemViews. When a new item is added to the column, its ItemView appears at the top of the column, which automatically scrolls the top to display them.  If the number of items in a column would otherwise exceed a predefined global capacity (e.g. 30 items), the least-recently added item is dropped from the column.  Each column carries its own metadata which determines the style of the column's ItemViews.  The metadata is displayed in the ItemViewColumnFooter, which may be editable.  The ItemViewColumnFooter also contains a "close" control for removing the column.  Items may be dragged from one ItemViewColumn into another.
+
+There are two basic types of columns: free-form and cursor-based.  The two types have different behaviors and are visually distinguished in the interface.
+
+h4. Free-form columns may be freely manipulated by the user.  Items may be dragged into a free-form column from other columns, and each item view contains a "close" control which removes it from the column.
+
+h4. Cursor columns are based on a well-defined ordered list of items.  The item views in a cursor column are not closeable, and the column does not accept dragged items from other columns.  Cursor columns may contain a "cursor next" widget at the top of the item view stack and/or a "cursor previous" widget at the bottom of the item view stack.  Clicking on either of these widgets will cause the list of items to be extended in either direction.  Instead of a "cursor next" widget, a cursor column may contain an "real-time update" widget which causes items to be added to the top of the stack automatically.
 
 h3. ItemViewColonnade
 
@@ -24,8 +30,8 @@ h3. FileMenu
 
 h3. ViewMenu
 # *New column*
-## *Keyword search*
-## *Edit items* allows an item's data fields to be manually updated
+## *Keyword search* creates a read-only column
+## *Edit items* creates a column whose items' data fields can be edited inline
 
 h3. HelpMenu
 # *About MyOtherBrain*
