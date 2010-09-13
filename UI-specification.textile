@@ -4,6 +4,7 @@ h1. Design principles
 
 # *no "z" dimension*: apart from menus and modal popups, the user interface is a purely two-dimensional space.  Ordinary widgets may not overlap one another (apart from the containment of child widgets in parent widgets).
 # *"passive" vs. "active" widgets*: the informational content of the interface is visually distinguished from controls which, when clicked, perform some action: "active" widgets are rendered in a three-dimensional style which gives them a subtle illusion of depth (like buttons and knobs on a physical interface), whereas passive widgets are rendered in a completely flat style (like markings on a piece of paper).
+# *explicit updates*: any action which triggers a change in the MyOtherBrain knowledge base requires a deliberate action on the part of the user and has a clearly visible effect on the state of the interface.  For example, changing an item's description requires the user to hit a "save" button, which then changes its appearance when the save operation has succeeded.
 
 h1. Layout
 
@@ -39,9 +40,14 @@ A row of zero or more ItemViewColumns, side by side.  Columns occupy the entire 
 
 h1. Menus
 
+The labels of menus and submenus are noun phrases, while the labels of selectable menu items are verb phrases.
+
 h3. "File" menu
-# foo
-# bar
+# *"Connect"* triggers a modal dialog which an input field for the URL of a MyOtherBrain server (prepopulated with the URL of the current server, if the user is already connected), as well as visibility settings (prepopulated with current settings if the user is already connected, otherwise with default settings).
+
+h3. "Edit" menu
+# *"Undo"* allows the user to undo the last update operation.  It displays the name of the operation (e.g. "Undo change description") and is inactive when there are no actions to undo.
+# *"Redo"* allows the user to redo a previously undone operation.  Similar to Undo.
 
 h3. "View" menu
 # *"New column" submenu* allows the user to create a new column of a specific type, which then appears in a normal state on the far right of the colonnade.
@@ -55,3 +61,13 @@ h3. "Help" menu
 h3. ApplicationFooter
 
 A thin, unobtrusive bar at the bottom of the interface, containing informational Web links.
+
+h1. Interaction with the MOB server
+
+h3. Authentication
+
+h3. Session state
+
+h3. Cursors
+
+h3. Undo/redo support
