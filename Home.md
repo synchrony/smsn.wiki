@@ -1,5 +1,7 @@
-Welcome to the Extendo wiki!  As Extendo is a personal project and a research project,
-there isn't much documentation other than my PhD thesis (in progress).
+Extendo is a collection of knowledge-based, wearable, and ubiquitous computing components which bring together the principles of [Humanistic Intelligence](http://en.wikipedia.org/wiki/Humanistic_intelligence) and the [Semantic Web](http://en.wikipedia.org/wiki/Semantic_Web).
+
+It is a personal and research-oriented project,
+and there currently isn't much documentation other than my PhD thesis (in progress).
 However, here is an overview of the important stuff:
 
 * **Extend-o-Brain**: a personal knowledge base with a wiki-like interface.  Includes an Emacs client (think [Org-mode](http://en.wikipedia.org/wiki/Org-mode) with graph-based instead of a tree-based structure for notes).  Extend-o-Brain is the heart and soul of Extendo.  Or at least the brain.
