@@ -8,7 +8,7 @@ However, here is an overview of the important stuff:
 * **Extendo Events**: an event-handling framework for piping user actions into Semantic Web workflows, e.g. a SPARQL-based complex event processor
 * **Extendo Chrome Plugin**: bookmarks web pages into Extend-o-Brain and (optionally) logs web page visits into Extendo Events
 * **Monomanual Typeatron**: a particularly nifty wireless [chorded keyer](http://en.wikipedia.org/wiki/Chorded_keyboard) which is used in connection with Extend-o-Brain
-* **Omnisensory Monitron** and **Monitron Server**: a ubiquitous computing framework which combines Arduino tinkering and sensor-based time series data with the Semantic Web.  See my presentation, [Semantics and Sensors](http://www.slideshare.net/joshsh/semantics-and-sensors).
+* **Omnisensory Monitron** and **Monitron Server**: a ubiquitous computing framework which combines sensor-based time series data (via [Arduino](http://www.arduino.cc/)) with the Semantic Web.  See my presentation, [Semantics and Sensors](http://www.slideshare.net/joshsh/semantics-and-sensors).
 
 Other stuff:
 
