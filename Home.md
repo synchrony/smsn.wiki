@@ -14,7 +14,6 @@ However, here is an overview of the important stuff:
 
 Other stuff (in roughly descending order of maturity):
 * **Autotactile Fabric**: a gestural interface which acts as a "second skin", responding to the same touch sensations perceived by the wearer.  Used in an RPI research project, Intelligent Sensory Substitution.
-* **Flashcards**: a feedback mechanism which attempts to optimize rote learning.  Good for drilling Chinese characters on long Beijing subway rides.  A graphical Flashcards interface is included in Extendo Android.
 * **Extendo RFID extension**: adds UHF [RFID](http://en.wikipedia.org/wiki/Radio-frequency_identification) tag recognition powers via [Alien Technology](http://www.alientechnology.com/) readers
 * **Extendo Events**: an event-handling framework for piping user actions into Semantic Web workflows, e.g. a [SPARQL](http://en.wikipedia.org/wiki/SPARQL)-based complex event processor
 * **Droidspeak**: a minimal vocabulary of basic sounds for use with microcontrollers.  Yes, it's a [Star Wars reference](http://starwars.wikia.com/wiki/Binary).
