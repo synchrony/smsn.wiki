@@ -8,7 +8,7 @@ It contains:
 * **Extendo Server**: a collection of [Rexster](https://github.com/tinkerpop/rexster) extensions which connect Extend-o-Brain with its Emacs UI and the Brainstem.  Also contains the **Facilitator**, an event processor and message broker based on the [SesameStream](https://github.com/joshsh/sesamestream) continuous SPARQL query engine.
 * **Extendo P2P**: a simple framework for service discovery and data streaming
 * **Extendo RDF**: common vocabularies for exchange of metadata in [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework)
-* **Extendo Chrome Plugin**: bookmarks web pages into Extend-o-Brain and (optionally) logs web page visits into Extendo Events
+* **Extendo Chrome Plugin**: bookmarks web pages into Extend-o-Brain and (optionally) logs web page visits via Extendo Server
 
 See also:
 
