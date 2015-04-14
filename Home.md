@@ -12,4 +12,5 @@ Extendo is a collection of interrelated projects in hardware and software for co
 See also:
 
 * [Extendo Android](http://github.com/joshsh/extendo-android): contains the **Brainstem**, which controls and receives data from the Bluetooth devices, and a port of much of the Extendo stack to Android/Dalvik
+* [Extendo demos](https://github.com/joshsh/laboratory/tree/master/net/fortytwo/extendo/extendo-demos) a collection of demos, utilities, and scripts for analysis
 * [Extendo "extras"](https://github.com/joshsh/extendo-extras), which contain lightweight support for RFID tracking and speech recognition, among other things
