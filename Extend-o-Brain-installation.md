@@ -5,6 +5,7 @@ This page will show you how to build and install the back-end server (Java) and 
 Ah, the easy part:
 
 ```bash
+cd extendo
 git clone https://github.com/joshsh/extendo.git
 ```
 
@@ -62,7 +63,7 @@ Also in your initialization file, you will need to configure Brain-mode for your
 If you will synchronize your knowledge base with a GraphML file (for example, in a version-controlled directory), add a default location for the file:
 
 ```
-(defvar exo-default-graphml-file "/encrypted-volume/versioned-directory/joshkb.xml")
+(defvar exo-default-graphml-file "/Volumes/encrypted/personal-data/joshkb.xml")
 ```
 
 Additional file-related variables -- for export only -- include `exo-default-vertices-file` (for all notes in a tab-separated format), `exo-default-edges-file` (for an adjacency list of parent-child relationships), `exo-default-rdf-file` (for a full RDF inference dump), and `exo-default-webrdf-file` (for a Web of Data -safe RDF inference dump of all public information).
