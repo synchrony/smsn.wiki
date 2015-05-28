@@ -17,10 +17,10 @@ mvn clean install -DskipTests
 
 ## Install Rexster and Extendo Server
 
-[Download](https://github.com/tinkerpop/rexster/wiki/Downloads) Rexster Server 2.6.0, unzip it, and move it to a location like /usr/local from which you would like to run it.  Now we need to configure Rexster and add Extendo Server to its classpath.  Copy Extendo Server into Rexster's `ext` directory:
+[Download](https://github.com/tinkerpop/rexster/wiki/Downloads) Rexster Server 2.6.0, unzip it, and move it to the location from which you would like to run it.  Now we need to configure Rexster and add Extendo Server to its classpath.  Copy the Extendo Server standalone JAR into Rexster's `ext` directory:
 
 ```bash
-cp ~/projects/fortytwo/extendo/extendo-server/target/extendo-server-*-standalone.jar /usr/share/tinkerpop/rexster/rexster-server-2.6.0/ext
+cp ~/projects/fortytwo/extendo/extendo-server/target/extendo-server-*-standalone.jar /usr/share/rexster/rexster-server-2.6.0/ext
 ```
 
 Now modify the contents of [this file](https://github.com/joshsh/extendo/blob/master/doc/rexster-extendo-server-example.xml), replacing the `graph-name` value with the name you want Rexster to use for your knowledge base (I call mine "joshkb") and the `graph-location` value with the absolute path of a Neo4j directory which will be created for your data.
@@ -75,9 +75,9 @@ Also in your initialization file, you will need to configure Brain-mode to match
 If you will synchronize your knowledge base with a GraphML file (for example, in a version-controlled directory), add a default location for the file:
 
 ```
-(defvar exo-default-graphml-file "/Volumes/encrypted/personal-data/joshkb.xml")
+(defvar exo-default-graphml-file "/Volumes/encrypted/personal-git-repo/joshkb.xml")
 ```
 
 Additional file-related variables -- for export only -- include `exo-default-vertices-file` (for all notes in a tab-separated format), `exo-default-edges-file` (for an adjacency list of parent-child relationships), `exo-default-rdf-file` (for a full RDF inference dump), and `exo-default-webrdf-file` (for a Web of Data -safe RDF inference dump of all public information).
 
-Provided that Rexster is up and running, and serving the graph you specified, you should be able to use Brain-mode key bindings, all of which begin with `C-c`, to interact with your knowledge base as soon as you start Emacs.
+Provided that Rexster is running, you should be able to use Brain-mode key bindings, all of which begin with `C-c`, to interact with your knowledge base as soon as you start Emacs.
