@@ -47,21 +47,25 @@ Emacs 23 or higher is required for use with Extend-o-Brain.  [Download](http://w
 
 Brain-mode is the Emacs Lisp library which acts as a user interface to your graph of notes and properties, stored in Neo4j and made accessible by Extendo Server.  It is contained in the file [brain-mode.el](https://github.com/joshsh/extendo/blob/master/extendo-brain/src/main/lisp/brain-mode.el) and has a [directory](https://github.com/joshsh/extendo/tree/master/extendo-brain/src/main/lisp/required) of dependencies which must also be included.
 
-One ways to add these to your Emacs environment is to create a convenient directory under `~/.emacs.d` and with a symbolic link to the libraries you need, including Brain-mode:
+One way to add these to your Emacs environment is to create a convenient directory under `~/.emacs.d`, and within this, create symbolic links to the libraries you need, including Brain-mode:
 
 ```
 mkdir ~/.emacs.d/elisp
 ln -s ~/projects/fortytwo/extendo/extendo-brain/src/main/lisp ~/.emacs.d/elisp/extendo
 ```
 
-Then in your `~/.emacs` initialization file:
+Now all you need is some configuration in your `~/.emacs` initialization file.  You can copy and modify the contents of [this example file](https://github.com/joshsh/extendo/blob/master/doc/brain-mode-init-example.el) or follow along below.
+
+To add the library directory and load Brain-mode:
 
 ```
 (let ((default-directory "~/.emacs.d/elisp/"))
       (normal-top-level-add-subdirs-to-load-path))
+
+(require 'brain-mode)
 ```
 
-Also in your initialization file, you will need to configure Brain-mode for your environment, including telling Brain-mode where Rexster is and what you named your graph in the step above.
+Also in your initialization file, you will need to configure Brain-mode to match your Rexster configuration:
 
 ```
 (defvar exo-rexster-url "http://localhost:8182")
@@ -75,11 +79,5 @@ If you will synchronize your knowledge base with a GraphML file (for example, in
 ```
 
 Additional file-related variables -- for export only -- include `exo-default-vertices-file` (for all notes in a tab-separated format), `exo-default-edges-file` (for an adjacency list of parent-child relationships), `exo-default-rdf-file` (for a full RDF inference dump), and `exo-default-webrdf-file` (for a Web of Data -safe RDF inference dump of all public information).
-
-Last but not least, don't forget to load Brain-mode with `require`:
-
-```
-(require 'brain-mode)
-```
 
 Provided that Rexster is up and running, and serving the graph you specified, you should be able to use Brain-mode key bindings, all of which begin with `C-c`, to interact with your knowledge base as soon as you start Emacs.
