@@ -17,7 +17,7 @@ mvn clean install -DskipTests
 
 ## Install Rexster and Extendo Server
 
-[Download](https://github.com/tinkerpop/rexster/wiki/Downloads) Rexster Server 2.6.0, unzip it, and move it to a location like /usr/local from which you would like to run it.  Now we need to configure Rexster and add Extendo Server to its classpath.  Copy Extendo Server into Rexter's `ext` directory:
+[Download](https://github.com/tinkerpop/rexster/wiki/Downloads) Rexster Server 2.6.0, unzip it, and move it to a location like /usr/local from which you would like to run it.  Now we need to configure Rexster and add Extendo Server to its classpath.  Copy Extendo Server into Rexster's `ext` directory:
 
 ```bash
 cp ~/projects/fortytwo/extendo/extendo-server/target/extendo-server-*-standalone.jar /usr/share/tinkerpop/rexster/rexster-server-2.6.0/ext
@@ -25,13 +25,19 @@ cp ~/projects/fortytwo/extendo/extendo-server/target/extendo-server-*-standalone
 
 Now modify the contents of [this file](https://github.com/joshsh/extendo/blob/master/doc/rexster-extendo-server-example.xml), replacing the `graph-name` value with the name you want Rexster to use for your knowledge base (I call mine "joshkb") and the `graph-location` value with the absolute path of a Neo4j directory which will be created for your data.
 
-Assuming you have named the file `extendo-rexster.xml` and placed it in Rexster's directory, start Rexster with:
+Assuming you have named the file `extendo-rexster.xml` and placed it in Rexster's directory, you can start Rexster with:
 
 ```bash
 bin/rexster.sh -s -c extendo-rexster.xml
 ```
 
-Rexster should now be running and serving the graph you have configured.
+It is best to start Rexster, which should now be running and serving the graph you have configured, in a screen session or as a background process.  You should see some output like this:
+
+```
+[INFO] HttpRexsterServer - Rexster Server running on: [http://localhost:8182]
+[INFO] RexProRexsterServer - RexPro Server bound to [0.0.0.0:8184]
+[INFO] ShutdownManager$ShutdownSocketListener - Bound shutdown socket to /127.0.0.1:8183. Starting listener thread for shutdown requests.
+```
 
 ## Install Emacs
 
