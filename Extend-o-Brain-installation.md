@@ -2,7 +2,33 @@ This page will show you how to build and install the back-end server (Java) and 
 
 ## Get Extendo
 
+Ah, the easy part:
+
+```bash
+git clone https://github.com/joshsh/extendo.git
+```
+
+To build Extendo, you will need a Java compiler (version 1.6 or 1.7) and [Apache Maven](http://maven.apache.org) (version 3.x).  To quickly build the entire project:
+
+```
+mvn clean install -DskipTests
+```
+
 ## Install Rexster and Extendo Server
+
+[Download](https://github.com/tinkerpop/rexster/wiki/Downloads) Rexster Server 2.6.0 and unzip it.  Now we need to configure Rexster and add Extendo Server to its classpath.  Copy Extendo Server into Rexter's `ext` directory:
+
+```bash
+cp /usr/local/share/fortytwo/extendo/extendo-server/target/extendo-server-*-standalone.jar /usr/share/tinkerpop/rexster/rexster-server-2.6.0/ext
+```
+
+Now modify [this file](https://github.com/joshsh/extendo/blob/master/doc/rexster-extendo-server-example.xml), replacing `graph-name` with the name you want Rexster to use for your knowledge base (I call mine "joshkb") and `graph-location` with the location on disk where you want the Neo4j graph directory to reside.
+
+Assuming you have named the file `extendo-rexster.xml`, start Rexster with:
+
+```bash
+bin/rexster.sh -s -c config/extendo-rexster.xml
+```
 
 ## Install Emacs
 
@@ -26,7 +52,7 @@ Then in your `~/.emacs` initialization file:
       (normal-top-level-add-subdirs-to-load-path))
 ```
 
-Also in your initialization file, you will need to configure Brain-mode for your environment, including telling Brain-mode where Rexster is and what your graph is called.  I call my knowledge base "joshkb", which is the name Rexster assigns to the graph.
+Also in your initialization file, you will need to configure Brain-mode for your environment, including telling Brain-mode where Rexster is and what you named your graph in the step above.
 
 ```
 (defvar exo-rexster-url "http://localhost:8182")
