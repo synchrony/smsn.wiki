@@ -54,9 +54,9 @@ mkdir ~/.emacs.d/elisp
 ln -s ~/projects/fortytwo/extendo/extendo-brain/src/main/lisp ~/.emacs.d/elisp/extendo
 ```
 
-Now all you need is some configuration in your `~/.emacs` initialization file.  You can copy and modify the contents of [this example file](https://github.com/joshsh/extendo/blob/master/doc/brain-mode-init-example.el) or follow along below.
+Now all you need is to add a few lines to your `~/.emacs` initialization file.  You can copy and modify the contents of [this example file](https://github.com/joshsh/extendo/blob/master/doc/brain-mode-init-example.el) or follow along below.
 
-To add the library directory and load Brain-mode:
+To add the library directory to the Emacs load-path and load Brain-mode:
 
 ```
 (let ((default-directory "~/.emacs.d/elisp/"))
