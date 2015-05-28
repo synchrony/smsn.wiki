@@ -17,19 +17,21 @@ mvn clean install -DskipTests
 
 ## Install Rexster and Extendo Server
 
-[Download](https://github.com/tinkerpop/rexster/wiki/Downloads) Rexster Server 2.6.0 and unzip it.  Now we need to configure Rexster and add Extendo Server to its classpath.  Copy Extendo Server into Rexter's `ext` directory:
+[Download](https://github.com/tinkerpop/rexster/wiki/Downloads) Rexster Server 2.6.0, unzip it, and move it to a location like /usr/local from which you would like to run it.  Now we need to configure Rexster and add Extendo Server to its classpath.  Copy Extendo Server into Rexter's `ext` directory:
 
 ```bash
-cp /usr/local/share/fortytwo/extendo/extendo-server/target/extendo-server-*-standalone.jar /usr/share/tinkerpop/rexster/rexster-server-2.6.0/ext
+cp ~/projects/fortytwo/extendo/extendo-server/target/extendo-server-*-standalone.jar /usr/share/tinkerpop/rexster/rexster-server-2.6.0/ext
 ```
 
-Now modify [this file](https://github.com/joshsh/extendo/blob/master/doc/rexster-extendo-server-example.xml), replacing `graph-name` with the name you want Rexster to use for your knowledge base (I call mine "joshkb") and `graph-location` with the location on disk where you want the Neo4j graph directory to reside.
+Now modify the contents of [this file](https://github.com/joshsh/extendo/blob/master/doc/rexster-extendo-server-example.xml), replacing the `graph-name` value with the name you want Rexster to use for your knowledge base (I call mine "joshkb") and the `graph-location` value with the absolute path of a Neo4j directory which will be created for your data.
 
-Assuming you have named the file `extendo-rexster.xml`, start Rexster with:
+Assuming you have named the file `extendo-rexster.xml` and placed it in Rexster's directory, start Rexster with:
 
 ```bash
-bin/rexster.sh -s -c config/extendo-rexster.xml
+bin/rexster.sh -s -c extendo-rexster.xml
 ```
+
+Rexster should now be running and serving the graph you have configured.
 
 ## Install Emacs
 
