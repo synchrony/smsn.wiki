@@ -1,4 +1,4 @@
-Extendo is a collection of interrelated projects in hardware and software for context-aware computing with semantics.  It contains:
+Semantic Synchrony is a collection of interrelated projects in hardware and software for context-aware computing with semantics.  It contains:
 
 * **Extend-o-Brain**: a [personal knowledge base](http://en.wikipedia.org/wiki/Personal_knowledge_base) with a wiki interface and [Semantic Web](http://en.wikipedia.org/wiki/Semantic_Web) interoperability.  It connects to a [Blueprints](https://github.com/tinkerpop/blueprints) graph database and includes an [Emacs](http://www.gnu.org/software/emacs/) front-end (think [Org-mode](http://en.wikipedia.org/wiki/Org-mode) with a [graph](http://en.wikipedia.org/wiki/Graph_%28mathematics%29) of notes instead of a hierarchy).  See [Extend-o-Brain installation](https://github.com/joshsh/extendo/wiki/Extend-o-Brain-installation).
 * **Extend-o-Hand**: a Bluetooth-enabled gestural data glove with programming for handshakes, hand-offs (a virtual give-take interaction), and simple gestures including waves and taps
