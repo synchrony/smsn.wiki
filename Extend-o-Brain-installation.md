@@ -1,4 +1,4 @@
-This page will show you how to build and install the back-end server (Java) and front-end UI (Emacs Lisp) components of MyOtherBrain.  The code examples assume a Unix-like environment.
+This page will show you how to build and install the back-end server (Java) and front-end UI (Emacs Lisp) components of Extend-o-Brain.  The code examples assume a Unix-like environment.
 
 ## Get Semantic Synchrony
 
@@ -41,11 +41,11 @@ It is best to start Rexster, which should now be running and serving the graph y
 
 ## Install Emacs
 
-Emacs 23 or higher is required for use with MyOtherBrain.  [Download](http://www.gnu.org/software/emacs/#Obtaining) and install the appropriate distribution for your environment.
+Emacs 23 or higher is required for use with Extend-o-Brain.  [Download](http://www.gnu.org/software/emacs/#Obtaining) and install the appropriate distribution for your environment.
 
 ## Install Brain-mode
 
-Brain-mode is the Emacs Lisp library which acts as a user interface to your graph of notes and properties, stored in Neo4j and made accessible by SmSn Server.  It is contained in the file [brain-mode.el](https://github.com/joshsh/smsn/blob/master/brain/src/main/lisp/brain-mode.el) and has a [directory](https://github.com/joshsh/smsn/tree/master/brain/src/main/lisp/required) of dependencies which must also be included.
+Brain-mode is the Emacs [major mode](https://www.gnu.org/software/emacs/manual/html_node/emacs/Major-Modes.html) which acts as a user interface to your graph of notes and properties, stored in Neo4j and made accessible by SmSn Server.  It is contained in the file [brain-mode.el](https://github.com/joshsh/smsn/blob/master/brain/src/main/lisp/brain-mode.el) and has a [directory](https://github.com/joshsh/smsn/tree/master/brain/src/main/lisp/required) of dependencies which must also be included.
 
 One way to add these to your Emacs environment is to create a convenient directory under `~/.emacs.d`, and within this, create symbolic links to the libraries you need, including Brain-mode:
 
