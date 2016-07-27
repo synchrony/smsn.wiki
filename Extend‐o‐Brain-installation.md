@@ -58,7 +58,7 @@ mkdir ~/.emacs.d/elisp
 ln -s ~/projects/brain-mode ~/.emacs.d/elisp/brain-mode
 ```
 
-Now all you need is to add a few lines to your `~/.emacs` initialization file.  You can copy and modify the contents of [this example file](https://github.com/joshsh/smsn/blob/master/doc/brain-mode-init-example.el) or follow along below.
+Now all you need is to add a few lines to your `~/.emacs` initialization file.  You can copy and modify the contents of [this example file](https://github.com/joshsh/brain-mode/blob/master/doc/brain-mode-init-example.el) or follow along below.
 
 To add the library directory to the Emacs load-path and load Brain-mode:
 
@@ -72,17 +72,17 @@ To add the library directory to the Emacs load-path and load Brain-mode:
 Also in your initialization file, you will need to configure Brain-mode to match your Rexster configuration:
 
 ```
-(defvar smsn-rexster-url "http://localhost:8182")
-(defvar smsn-rexster-graph "joshkb")
+(defvar brain-rexster-url "http://localhost:8182")
+(defvar brain-rexster-graph "joshkb")
 ```
 
 If you will synchronize your knowledge base with a GraphML file (for example, in a version-controlled directory), add a default location for the file:
 
 ```
-(defvar smsn-default-graphml-file "/Volumes/encrypted/personal-git-repo/joshkb.xml")
+(defvar brain-default-graphml-file "/Volumes/encrypted/personal-git-repo/joshkb.xml")
 ```
 
-Additional file-related variables -- for export only -- include `smsn-default-vertices-file` (for all notes in a tab-separated format), `smsn-default-edges-file` (for an adjacency list of parent-child relationships), `smsn-default-rdf-file` (for a full RDF inference dump), and `smsn-default-webrdf-file` (for a Web of Data -safe RDF inference dump of all public information).
+Additional file-related variables -- for export only -- include `brain-default-vertices-file` (for all notes in a tab-separated format), `brain-default-edges-file` (for an adjacency list of parent-child relationships), `brain-default-rdf-file` (for a full RDF inference dump), and `brain-default-webrdf-file` (for a Web of Data -safe RDF inference dump of all public information).
 
 Provided that Rexster is running, you should be able to use Brain-mode key bindings, all of which begin with `C-c`, to interact with your knowledge base as soon as you start Emacs and type
 
