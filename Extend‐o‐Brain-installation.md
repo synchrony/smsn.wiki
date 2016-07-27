@@ -9,10 +9,10 @@ git clone https://github.com/joshsh/smsn.git
 cd smsn
 ```
 
-To build SmSn, you will need a Java compiler (version 1.8) and [Apache Maven](http://maven.apache.org) (version 3.x).  To quickly build the entire project:
+To build SmSn, you will need a Java compiler (version 1.8) and [Apache Maven](http://maven.apache.org) (version 3.x).  To build the entire project:
 
 ```
-mvn clean install -DskipTests
+mvn clean install
 ```
 
 ## Install Rexster and SmSn Server
@@ -20,10 +20,10 @@ mvn clean install -DskipTests
 [Download](https://github.com/tinkerpop/rexster/wiki/Downloads) Rexster Server 2.6.0, unzip it, and move it to the location from which you would like to run it.  Now we need to configure Rexster and add SmSn Server to its classpath.  Copy the Extendo Server standalone JAR into Rexster's `ext` directory:
 
 ```bash
-cp ~/projects/fortytwo/smsn/smsn-server/target/smsn-server-*-standalone.jar /usr/share/rexster/rexster-server-2.6.0/ext
+cp ~/projects/smsn/smsn-server/target/smsn-server-*-standalone.jar /usr/share/rexster/rexster-server-2.6.0/ext
 ```
 
-Now modify the contents of [this file](https://github.com/joshsh/smsn/blob/master/doc/rexster-smsn-server-example.xml), replacing the `graph-name` value with the name you want Rexster to use for your knowledge base (I call mine "joshkb") and the `graph-location` value with the absolute path of a Neo4j directory which will be created for your data.
+Now modify the contents of [this file](https://github.com/joshsh/smsn/blob/master/doc/rexster-smsn-server-example.xml), replacing the `graph-name` value with the short name you want Rexster to use for your knowledge base and the `graph-location` value with the absolute path of a Neo4j directory which will be created for your data.
 
 Assuming you have named the file `smsn-rexster.xml` and placed it in Rexster's directory, you can start Rexster with:
 
@@ -45,13 +45,17 @@ Emacs 23 or higher is required for use with Extend-o-Brain.  [Download](http://w
 
 ## Install Brain-mode
 
-Brain-mode is the Emacs [major mode](https://www.gnu.org/software/emacs/manual/html_node/emacs/Major-Modes.html) which acts as a user interface to your graph of notes and properties, stored in Neo4j and made accessible by SmSn Server.  It is contained in the file [brain-mode.el](https://github.com/joshsh/smsn/blob/master/brain/src/main/lisp/brain-mode.el) and has a [directory](https://github.com/joshsh/smsn/tree/master/brain/src/main/lisp/required) of dependencies which must also be included.
+Brain-mode is the Emacs [major mode](https://www.gnu.org/software/emacs/manual/html_node/emacs/Major-Modes.html) which acts as a user interface to your graph of notes and properties, stored in Neo4j and made accessible by SmSn Server.  It can be found in its own GitHub repository [here](https://github.com/joshsh/brain-mode) and downloaded with
 
-One way to add these to your Emacs environment is to create a convenient directory under `~/.emacs.d`, and within this, create symbolic links to the libraries you need, including Brain-mode:
+```bash
+git clone https://github.com/joshsh/brain-mode.git
+```
+
+One way to add Brain-mode and its dependencies to your Emacs environment is to create a directory under `~/.emacs.d`, and within this, create a symbolic link to Brain-mode:
 
 ```
 mkdir ~/.emacs.d/elisp
-ln -s ~/projects/fortytwo/smsn/brain/src/main/lisp ~/.emacs.d/elisp/smsn-lisp
+ln -s ~/projects/brain-mode ~/.emacs.d/elisp/brain-mode
 ```
 
 Now all you need is to add a few lines to your `~/.emacs` initialization file.  You can copy and modify the contents of [this example file](https://github.com/joshsh/smsn/blob/master/doc/brain-mode-init-example.el) or follow along below.
