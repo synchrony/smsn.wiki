@@ -17,7 +17,7 @@ mvn clean install
 
 ## Install Rexster and SmSn Server
 
-[Download](https://github.com/tinkerpop/rexster/wiki/Downloads) Rexster Server 2.6.0, unzip it, and move it to the location from which you would like to run it.  Now we need to configure Rexster and add SmSn Server to its classpath.  Copy the Extendo Server standalone JAR into Rexster's `ext` directory:
+[Download](https://github.com/tinkerpop/rexster/wiki/Downloads) Rexster Server 2.6.0, unzip it, and move it to the location from which you would like to run it.  Depending on your environment, you may need to build Rexster [from source](https://github.com/tinkerpop/rexster).  Now we need to configure Rexster and add SmSn Server to its classpath.  Copy the SmSn Server standalone JAR into Rexster's `ext` directory:
 
 ```bash
 cp ~/projects/smsn/smsn-server/target/smsn-server-*-standalone.jar /usr/share/rexster/rexster-server-2.6.0/ext
