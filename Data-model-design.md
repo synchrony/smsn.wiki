@@ -35,12 +35,19 @@ As in a typical wiki, it must be possible to link to a topic -- an atom -- from 
 
 ### Headings
 
-Headings in wiki pages, such as the section title "Headings" above this text, not only help to break up the text into understandable pieces, but ideally tell us how the section content relates to the topic, as well.  Going forward, Extend-o-Brain will make use of section headings which are identified, like every line of textual content, with an atom.  Atoms which are frequently re-used as headings will take on a certain semantics, such as the heading "Languages" under the atom for a country such as France or Germany.  Extend-o-Brain will have the equivalent of a "header" section with no heading, followed by labeled headings, each of which contains its own header content and any subsections.  The semantics of the topic-heading-content relationship are not predefined, but it must be possible to specify semantics in terms of the identities of each element.
+Headings in wiki pages, such as the section title "Headings" above this text, not only help to break up the text into understandable pieces, but ideally tell us how the section content relates to the topic, as well.  Going forward, Extend-o-Brain will make use of section headings which are identified, like every line of textual content, with an atom.  Atoms which are frequently re-used as headings will take on a certain semantics, such as the heading _Languages_ under the atom for a country such as _France_ or _Germany_; _Languages_ provides a link between a country and its languages.
+
+Extend-o-Brain will have the equivalent of a topmost section with no heading, followed by labeled sections.  Each section contains its own text and subsections.  The semantics of the topic-heading-content relationship are not predefined, but it will be possible to specify semantics in terms of the identities of each element.
 
 ### Section contexts
 
-Another major change to the data model includes the notion of a context, or section, as well as a line-by-line approach to free-form atom content.  Currently, an atom has a simple list of children.  The child atoms may themselves have children, and so on, but an atom has no special relationship with its grandchildren.  A grandchild is simply a child of a child.  The new model is to include context-specific grandchildren.  For example, the country of _France_ may have a section with the heading _Languages_, under which the concepts of _French_, _German dialects_, and _Celtic languages_ are provided as sub-sections.  The relationship between _France_ and _French_ also involves the concept of _Languages_; _French_ is subordinate to _Languages_ in the context of _France_, rather than being a proper child of _Languages_.  The concept of _Languages_ or _Language_ will have its own content, perhaps including a description of the concept as well as topics like _Linguistics_ which are specifically related to language as opposed to France.
-If we suppose that the sub-section _German dialects_ has a further sub-section, _Alsatian_, then we have a chain _France->Languages->German dialects->Alsatian_, and it is up to the content owner to define the semantics, if any, of that chain.  Again, the concept _German dialects_ may have its own content independent of the section context _France->Languages_, and may or may not include _Alsatian_.
+Another major change to the data model includes the notion of a context, or section, as well as a line-by-line approach to free-form atom content.
+
+Currently, an atom has a simple list of children.  The child atoms may themselves have children, and so on, but an atom has no special relationship with its grandchildren.  A grandchild is simply a child of a child.  The new model is to include context-specific grandchildren.
+
+For example, the country of _France_ may have a section with the heading _Languages_, under which the concepts of _French_, _German dialects_, and _Celtic languages_ are provided as sub-sections.  The relationship between _France_ and _French_ involves the concept of _Languages_, while _French_ is not necessarily a child of the concept of _Languages_ or _Language_.  _Language_ will have its own content, such as links to concepts like _Linguistics_ and _History of language_.
+
+If we suppose that the sub-section _German dialects_ has a further sub-section, _Alsatian_, then we have a chain _France->Languages->German dialects->Alsatian_.  It is up to the content owner to define the semantics, if any, of that type of chain.  Again, the concept _German dialects_ may have its own content independent of the section context _France->Languages_, and may or may not include _Alsatian_.
 
 Each context contains:
 * a title (see above)
@@ -51,7 +58,7 @@ Each context contains:
 
 ## Revision history
 
-Ideally, the entire revision history of an atom should be accessible for the purpose of audit and rollback.  As in a source control system, it should be possible to work with history as line diffs including metadata for time, author, and even commit messages of a change.  This should go hand in hand with a graph versioning solution specific to the data model.
+Ideally, the entire revision history of an atom should be accessible for the purpose of audit and rollback.  As in a version control system, it should be possible to work with history in the form of line diffs, including metadata for time, author, and even commit messages.  This should go hand in hand with a graph versioning solution tailored to the data model.
 
 ## Linking and importing external content
 
@@ -64,7 +71,7 @@ Linked Data principles should be used to seamlessly merge one's own content with
 With the ability to give atoms a PKB-independent identity, it will be possible to converge on vocabulary for common patterns of interest.  Such vocabulary might deal with:
 * source and attribution -- for the sake of giving or retaining credit, and respecting copyright
 * emphasis, sharing, and priority -- augmenting or replacing the simple properties for these dimensions
-* purpose
+* intention -- indicate the purpose of the information, such as notes for own use vs. a tutorial page
 * belief and trust -- what is the author's attitude toward the information?  Is it trusted?  Is it believed to be true, and if so, by whom?  Is it to be understood as a hypothesis, an opinion one disagrees with, a zany idea, or a fairy tale?
 
 ## Domain-specific syntaxes
