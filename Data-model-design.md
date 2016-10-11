@@ -8,7 +8,6 @@ As in the current Extend-o-Brain, concepts or topics will be "atoms", each of wh
 
 Required properties:
 * atom @title -- attached to an atom, a title provides a universal name for the atom.  It does not need to be unique.  This is the title of the atom's dedicated view, seen as a wiki page.
-* contextual title -- an atom's title can be overridden in a particular context, seen as a section heading in another atom's view.
 * atom @weight -- a basic indication of emphasis or importance.  An atom's weight influences how it is displayed, as well as its ranking in search results.
 * atom @sharabililty -- a basic visibility control, similar to a security classification level.  Atoms which are less sharable than the current view are not seen in that view.
 
@@ -16,6 +15,7 @@ Optional properties:
 * atom @alias -- an identifier, in an unstated scheme, for the atom in some other database or data set.  For example, Web URLs and Semantic Web IRIs are used to link atoms to web pages or non-information resources.
 * atom @priority -- a TODO marker and indication of urgency
 * atom @shortcut -- a short name for an atom, used for quick retrieval.  For example, the @shortcut for John Doe might be "jd", or even "me".
+* section title -- an atom's title can be overridden in a particular context, seen as a section heading in another atom's view.
 
 ## Wiki-like interface
 
