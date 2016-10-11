@@ -31,7 +31,7 @@ No special treatment is currently planned for ordered lists; the way to express 
 
 ### Embedded references
 
-As in a typical wiki, it must be possible to link to a topic -- an atom -- from within a line of text.  External web links will also be supported.  The link can further be annotated with a "predicate" which defines the relationship between the parent and the object of the link.  Whereas in the current model, such predicates are inferred automatically, in the new model they are to be suggested and then accepted, or simply added manually.
+As in a typical wiki, it must be possible to link to a topic -- an atom -- from within a line of text.  External web links will also be supported.  The link can further be annotated with a "predicate" which defines the relationship between the parent and the object of the link.  Whereas in the current model such predicates are inferred automatically, in the new model they are to be suggested and then accepted, or simply added manually.
 
 ### Headings
 
@@ -41,13 +41,13 @@ Extend-o-Brain will have the equivalent of a topmost section with no heading, fo
 
 ### Section contexts
 
-Another major change to the data model includes the notion of a context, or section, as well as a line-by-line approach to free-form atom content.
+A major change to the data model includes the notion of a section, or context, as well as a line-by-line approach to free-form atom content.
 
 Currently, an atom has a simple list of children.  The child atoms may themselves have children, and so on, but an atom has no special relationship with its grandchildren.  A grandchild is simply a child of a child.  The new model is to include context-specific grandchildren.
 
-For example, the country of _France_ may have a section with the heading _Languages_, under which the concepts of _French_, _German dialects_, and _Celtic languages_ are provided as sub-sections.  The relationship between _France_ and _French_ involves the concept of _Languages_, while _French_ is not necessarily a child of the concept of _Languages_ or _Language_.  _Language_ will have its own content, such as links to concepts like _Linguistics_ and _History of language_.
+For example, the country of _France_ may have a section with the heading _Languages_, under which the concepts of _French_, _German dialects_, and _Celtic languages_ are provided as sub-sections.  The relationship between _France_ and _French_ involves the concept of _Languages_, while _French_ is not necessarily a child of the concept of _Languages_.  _Languages_, or _language_, will have its own content, such as links to concepts like _linguistics_ and _history of language_.
 
-If we suppose that the sub-section _German dialects_ has a further sub-section, _Alsatian_, then we have a chain _France->Languages->German dialects->Alsatian_.  It is up to the content owner to define the semantics, if any, of that type of chain.  Again, the concept _German dialects_ may have its own content independent of the section context _France->Languages_, and may or may not include _Alsatian_.
+If we suppose that the sub-section _German dialects_ has a further sub-section, _Alsatian_, then we have a chain _France->Languages->German dialects->Alsatian_.  It is up to the content owner to define the semantics, if any, of that type of chain.  Again, the concept _German dialects_ may have its own content independent of the section context _France->Languages_, which may or may not include _Alsatian_.
 
 Each context contains:
 * a title (see above)
@@ -58,7 +58,7 @@ Each context contains:
 
 ## Revision history
 
-Ideally, the entire revision history of an atom should be accessible for the purpose of audit and rollback.  As in a version control system, it should be possible to work with history in the form of line diffs, including metadata for time, author, and even commit messages.  This should go hand in hand with a graph versioning solution tailored to the data model.
+Ideally, the entire revision history of an atom should be accessible for the purpose of audit and rollback.  As in a collaborative version control system, it should be possible to work with history in the form of line diffs, including metadata for time, author, and even commit messages.  This should go hand in hand with a graph versioning solution tailored to the data model.
 
 ## Linking and importing external content
 
@@ -72,10 +72,12 @@ With the ability to give atoms a PKB-independent identity, it will be possible t
 * source and attribution -- for the sake of giving or retaining credit, and respecting copyright
 * emphasis, sharing, and priority -- augmenting or replacing the simple properties for these dimensions
 * intention -- indicate the purpose of the information, such as notes for own use vs. a tutorial page
-* belief and trust -- what is the author's attitude toward the information?  Is it trusted?  Is it believed to be true, and if so, by whom?  Is it to be understood as a hypothesis, an opinion one disagrees with, a zany idea, or a fairy tale?
+* belief and trust -- what is the author's attitude toward the information?  Is it trusted?  Is it believed to be true, and if so, by whom?  Is it to be understood as a hypothesis, an opinion one disagrees with, or just a funny idea?
 
 ## Domain-specific syntaxes
 
-Rather than treating atom text as opaque (disregarding embedded links), some users may wish to enter and view text in a particular shorthand or controlled format.  In this case, the text is to be parsed when it changes, with corresponding graph structures constructed from it.  Conversely, text may be generated as a representation of the graph structure.  A framework for expressing and maintaining such text/graph correspondences, or for deriving them on the fly, is needed.
+Rather than treating atom text as opaque (disregarding embedded links), some users may wish to enter and view text in a particular shorthand or controlled format.  In this case, the text is to be parsed whenever it changes, translating it to corresponding graph structures.  Conversely, text may be generated as a representation of the graph structure.  A framework for expressing and maintaining such text/graph correspondences, or for deriving them on the fly, is needed.
 
 # Other ideas
+
+...
