@@ -19,7 +19,7 @@ Optional properties:
 
 ## Wiki-like interface
 
-It must be possible to edit an atom as a textual buffer using wiki syntax.  Minimal restrictions are to be placed on the format of the content, but there must be a straightforward mapping from wiki content to structured content.  Headings, links, ordered lists, and free-form text will appear similar to a wiki format such as Markdown, with an easy transition between editable text and HTML markup.  However, these syntax elements are to be given special significance (as in the current model), with headings, parent-child, and sibling relationships foremost.
+It must be possible to edit an atom as a textual buffer using wiki syntax.  Minimal restrictions are to be placed on the format of the content, but there must be a straightforward mapping from wiki content to structured content.  Headings, links, and free-form text will appear similar to a wiki format such as Markdown, with an easy transition between editable text and HTML markup.  However, these syntax elements are to be given special significance (as in the current model), with headings, parent-child, and sibling relationships foremost.
 
 ### Simple content
 
