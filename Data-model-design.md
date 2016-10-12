@@ -31,7 +31,7 @@ No special treatment is currently planned for ordered lists; the way to express 
 
 ### Embedded references
 
-As in a typical wiki, it must be possible to link to a topic -- an atom -- from within a line of text.  External web links will also be supported.  The link can further be annotated with a "predicate" which defines the relationship between the parent and the object of the link.  Whereas in the current model such predicates are inferred automatically, in the new model they are to be suggested and then accepted, or simply added manually.
+As in a typical wiki, it is possible to link to a topic -- an atom -- from within a line of text.  External web links will also be supported.  The link can further be annotated with a "predicate" which defines the relationship between the parent and the object of the link.  Whereas in the current model such predicates are inferred automatically, in the new model they are to be suggested and then accepted, or simply added manually.
 
 ### Headings
 
@@ -64,7 +64,15 @@ Ideally, the entire revision history of an atom should be accessible for the pur
 
 Linked Data principles should be used to seamlessly merge one's own content with external content made available on the Web.  It should be possible to link from own atoms to atoms with a Web identity, and to add to or modify their content while preserving a clear distinction between own content and inherited content.  See "revision history" above.
 
+## View and update language
+
+Currently, data views are specified in terms of a few simple variables: view direction (forward or backward), view depth, and filter thresholds.  In the new data model, an atom can act as a leaf node in any number of trees, and also as a root node in any number of trees.  Many different kinds of views/lenses are possible, but a new language is needed to read from and write to them.
+
 # Nice-to-haves
+
+## Transactions/undo/redo
+
+In connection with revision history (see above), it would be very useful if groups of graph changes could be undone and redone.  This will become especially important if batch updates are supported, as these will be difficult to recover from manually.
 
 ## Standardized vocabulary
 
