@@ -1,5 +1,7 @@
 This page describes a planned 2.0 revision of the Extend-o-Brain data model and protocol, as well as related changes to the Brain-mode UI.  The high-level goals of this revision are to make the interface more wiki-like while also increasing semantic expressiveness.  In particular, the new model should be particularly friendly to free-form text and wiki-like formatting, and it should make it easier to map wiki content to statements and meta-statements in structured vocabularies.
 
+![Extend-o-Brain data model v2|width=413px|height=161px](https://github.com/joshsh/smsn/wiki/graphics/data-model-v2.png)
+
 # Must-haves
 
 ## Basic data model
