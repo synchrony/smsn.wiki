@@ -1,3 +1,5 @@
+This is largely a response to the page [SMSN data model design](https://github.com/joshsh/smsn/wiki/Data-model-design). The RSLT is described [here](https://github.com/JeffreyBenjaminBrown/digraphs-with-text/blob/master/introduction/the_rslt%2C_why_and_how/it.pdf).
+
 Node types include text, (relationship) template, relationship, partial relationships and|or relationship tests, lens, and branchFold. (Lenses and branchFolds are not yet part of the RSLT spec. Relationship tests are partly implemented, as the RelSpec type.)
 
 Some pages are explicitly constructed|curated in the wiki markup format. Other pages, automatically constructed with no human curation, can look the same.
