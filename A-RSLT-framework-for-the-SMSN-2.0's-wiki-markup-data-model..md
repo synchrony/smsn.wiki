@@ -8,12 +8,18 @@ Wiki headings are reusable partial relationships. For instance, suppose France i
 
 The contents of a heading (including the root) are "about" that root. For instance, for a page that displayed like this:
 
-..France
-....The French make great cheese!
-....The French make lousy pineapple!
-....Languages
-......French
-......Klingon
+
+....France (heading)
+
+........The French make great cheese!
+
+........The French make lousy pineapple!
+
+........Languages (heading)
+
+............French (heading)
+
+............Klingon (heading)
 
 the sentence "The French make great cheese!" is about France. It could be represented as "France /about The French make great cheese!" (The / is like the $, but indicates direction; France is the parent.) 
 
