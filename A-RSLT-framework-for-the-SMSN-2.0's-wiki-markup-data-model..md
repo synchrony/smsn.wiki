@@ -1,6 +1,6 @@
 (This is largely a response to the page [SMSN data model design](https://github.com/joshsh/smsn/wiki/Data-model-design). The RSLT is described [here](https://github.com/JeffreyBenjaminBrown/digraphs-with-text/blob/master/introduction/the_rslt%2C_why_and_how/it.pdf).)
 
-Node types include text, (relationship) template, relationship, partial relationships and|or relationship tests, lens, and branchFold = (Show a => Node -> a). (Lenses and branchFolds are not yet part of the RSLT spec. Relationship tests are partly implemented, as the RelSpec type.)
+Node types include text, (relationship) template, relationship, partial relationship = relationship test = (Relationship Node -> Bool), lens = (Node -> ?), and branchFold = (Show a => Node -> a). Relationship tests are implemented, as the RelSpec type. Lenses and branchFolds are not yet part of the RSLT spec.
 
 Some pages are explicitly constructed|curated in the wiki markup format. Other pages, automatically constructed with no human curation, can look the same.
 
@@ -9,7 +9,6 @@ Explicitly wiki-formatted pages
 Wiki headings are reusable partial relationships. For instance, suppose France is a page with a heading that displays as "Languages". That heading is represented as the partial relationship "languages $of _". It is partial in the sense that the first argument is supplied but not the second.
 
 The contents of a heading (including the root) are "about" that root. For instance, for a page that displayed like this:
-
 
 ....France (heading)
 
@@ -23,9 +22,11 @@ The contents of a heading (including the root) are "about" that root. For instan
 
 ............Klingon (heading)
 
-the sentence "The French make great cheese!" is about France. It could be represented as "France /about The French make great cheese!" (The / is like the $, but indicates direction; France is the parent.) 
+the sentence "The French make great cheese!" is about France. It could be represented as "France $view-under The French make great cheese!"
 
-To reduce the number of edges in the graph, the "_ $about _" relationship can be inferred from a list. For instance, from "(The French make lousy pineapple!) $follows (The French make great cheese!) $(in the article about) France", one can infer that the pineapple statement is about France, without having to spend another edge on that relationship.
+To save space, relationships can imply other relationships. For instance, above, if "Klingon $follows French $view-under France / Languages"(where the $ symbol binds after the /, which is like $ except it is always binary and transitive), we can infer that French and Klingon are both view-under France / Languages. (In that example, the / and the view-under relationship are the same relationship, but in general they could be separated.)
+
+[I made some edits above and now the rest probably uses slightly worse terminology.] To reduce the number of edges in the graph, the "_ $about _" relationship can be inferred from a list. For instance, from "(The French make lousy pineapple!) $follows (The French make great cheese!) $(in the article about) France", one can infer that the pineapple statement is about France, without having to spend another edge on that relationship.
 
 Thus the link from a heading to its first child is binary, while the link between successive children is ternary. The list of headings is handled similarly.
 
