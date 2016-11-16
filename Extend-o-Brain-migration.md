@@ -15,7 +15,7 @@ Download [Gremlin Console](https://tinkerpop.apache.org/) and execute `bin/greml
 
 Now restart Gremlin Console with `bin/gremlin.sh`.
 
-### Step 3: transform you PKB in Gremlin Console
+### Step 3: transform your PKB in Gremlin Console
 
 We just need to add an "__id" property for each element.  Change the file names below as needed.
 
@@ -26,7 +26,7 @@ for (v in graph.traversal().V()) v.property("__id", v.id())
 graph.io(IoCore.graphml()).writeGraph("/tmp/joesbrain-with-ids.xml")
 ```
 
-### Step 4: load the new PKB into Neo4j
+### Step 4: load the transformed PKB into Neo4j
 
 Using a directory that does not yet exist, execute:
 
