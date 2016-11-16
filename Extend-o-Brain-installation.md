@@ -39,12 +39,16 @@ This assumes that you have already built SmSn as in Step #1.
 
 ## Step 4: configure Gremlin Server for use with SmSn
 
-TODO
-Now we need to tell Gremlin Server about your graph and how you want to access it.  Modify the contents of [this file](https://github.com/joshsh/smsn/blob/master/doc/rexster-smsn-server-example.xml), replacing the `graph-name` value with the short name you want Rexster to use for your knowledge base and the `graph-location` value with the absolute path of a Neo4j directory which will be created for your data.
+Now we need to tell Gremlin Server about your graph and how you want to access it.  There will be one configuration file for the graph, and another for the plugin.
+
+Modify the the file [neo4j-joshkb.yaml](https://raw.githubusercontent.com/joshsh/smsn/tinkerpop3/smsn-server/doc/neo4j-joshkb.properties) and place it in Gremlin Server's `conf` directory, replacing the value of `gremlin.neo4j.directory` with the file system location of your graph.  If this directory does not already exist, it will be created.
+
+Next, modify the file [gremlin-server-smsn.yaml](https://raw.githubusercontent.com/joshsh/smsn/tinkerpop3/smsn-server/doc/gremlin-server-smsn.yaml), replacing the `graph` value with the location of the graph configuration file created above.
+
 
 ## Step 5: start Gremlin Server
 
-Assuming you have named the configuration file `gremlin-server-smsn.yaml` and placed it in Gremlin Server's `conf` directory, you can start the server with:
+Assuming you have named the server configuration file `gremlin-server-smsn.yaml` and placed it in Gremlin Server's `conf` directory, you can start the server with:
 
 ```bash
 bin/gremlin-server.sh conf/gremlin-server-smsn.yaml
