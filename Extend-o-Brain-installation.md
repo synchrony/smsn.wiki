@@ -34,7 +34,7 @@ mkdir -p ext/smsn/plugin
 cp $SMSN_DIR/smsn-server/target/smsn-server-*-standalone.jar ext/smsn/plugin
 ```
 
-This assumes that you have already built SmSn as in Step #1.
+...where `SMSN_DIR` is the SmSn source directory. This assumes that you have already built SmSn as in Step #1.
 
 
 ## Step 4: configure Gremlin Server for use with SmSn
