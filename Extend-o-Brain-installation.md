@@ -1,6 +1,6 @@
 This page will show you how to build and install the back-end server (Java) and front-end UI (Emacs Lisp) components of Extend-o-Brain.  The code examples assume a Unix-like environment.
 
-## Get Semantic Synchrony
+## Step 1: get Semantic Synchrony
 
 Ah, the easy part:
 
@@ -15,37 +15,66 @@ To build SmSn, you will need a Java compiler (version 1.8) and [Apache Maven](ht
 mvn clean install
 ```
 
-## Install Rexster and SmSn Server
+## Step 2: install Gremlin Server
 
-[Download](https://github.com/tinkerpop/rexster/wiki/Downloads) Rexster Server 2.6.0, unzip it, and move it to the location from which you would like to run it.  Depending on your environment, you may need to build Rexster [from source](https://github.com/tinkerpop/rexster).  Now we need to configure Rexster and add SmSn Server to its classpath.  Copy the SmSn Server standalone JAR into Rexster's `ext` directory:
+Download [Gremlin Server](https://www.apache.org/dyn/closer.lua/tinkerpop/3.2.3/apache-tinkerpop-gremlin-server-3.2.3-bin.zip), unzip it, and move it to the location from which you would like to run it.
 
-```bash
-cp ~/projects/smsn/smsn-server/target/smsn-server-*-standalone.jar /usr/share/rexster/rexster-server-2.6.0/ext
-```
+## Step 3: install the Neo4j and SmSn plugins
 
-Now modify the contents of [this file](https://github.com/joshsh/smsn/blob/master/doc/rexster-smsn-server-example.xml), replacing the `graph-name` value with the short name you want Rexster to use for your knowledge base and the `graph-location` value with the absolute path of a Neo4j directory which will be created for your data.
-
-Assuming you have named the file `smsn-rexster.xml` and placed it in Rexster's directory, you can start Rexster with:
+For Neo4j support, cd into Gremlin Server's directory and execute:
 
 ```bash
-bin/rexster.sh -s -c smsn-rexster.xml
+bin/gremlin-server.sh -i org.apache.tinkerpop neo4j-gremlin 3.2.3
 ```
 
-It is best to start Rexster, which should now be running and serving the graph you have configured, in a screen session or as a background process.  You should see some output like this:
+For SmSn support, you must create the appropriate directory and copy the SmSn Server standalone JAR into it:
+
+```bash
+mkdir -p ext/smsn/plugin
+cp $SMSN_DIR/smsn-server/target/smsn-server-*-standalone.jar ext/smsn/plugin
+```
+
+This assumes that you have already built SmSn as in Step #1.
+
+
+## Step 4: configure Gremlin Server for use with SmSn
+
+TODO
+Now we need to tell Gremlin Server about your graph and how you want to access it.  Modify the contents of [this file](https://github.com/joshsh/smsn/blob/master/doc/rexster-smsn-server-example.xml), replacing the `graph-name` value with the short name you want Rexster to use for your knowledge base and the `graph-location` value with the absolute path of a Neo4j directory which will be created for your data.
+
+## Step 5: start Gremlin Server
+
+Assuming you have named the configuration file `gremlin-server-smsn.yaml` and placed it in Gremlin Server's `conf` directory, you can start the server with:
+
+```bash
+bin/gremlin-server.sh conf/gremlin-server-smsn.yaml
+```
+
+It is best to start Gremlin Server, which should now be running and serving the graph you have configured, in a screen session or as a background process.  You should see some output like this:
 
 ```
-[INFO] HttpRexsterServer - Rexster Server running on: [http://localhost:8182]
-[INFO] RexProRexsterServer - RexPro Server bound to [0.0.0.0:8184]
-[INFO] ShutdownManager$ShutdownSocketListener - Bound shutdown socket to /127.0.0.1:8183. Starting listener thread for shutdown requests.
+[INFO] GremlinServer - 
+         \,,,/
+         (o o)
+-----oOOo-(3)-oOOo-----
+
+[INFO] GremlinServer - Configuring Gremlin Server from conf/gremlin-server-smsn.yaml
+[...]
+[INFO] GraphManager - Graph [graph] was successfully configured via [conf/neo4j-joesbrain.properties].
+[INFO] ServerGremlinExecutor - Initialized Gremlin thread pool.  Threads in pool named with pattern gremlin-*
+[...]
+[INFO] ServerGremlinExecutor - A GraphTraversalSource is now bound to [g] with graphtraversalsource[neo4jgraph[Community [/tmp/neo4j]], standard]
+[...]
+[INFO] GremlinServer$1 - Channel started at port 8182.
 ```
 
-## Install Emacs
+## Step 6: install Emacs
 
 Emacs 23 or higher is required for use with Extend-o-Brain.  [Download](http://www.gnu.org/software/emacs/#Obtaining) and install the appropriate distribution for your environment.
 
-## Install Brain-mode
+## Step 7: install Brain-mode
 
-Brain-mode is the Emacs [major mode](https://www.gnu.org/software/emacs/manual/html_node/emacs/Major-Modes.html) which acts as a user interface to your graph of notes and properties, stored in Neo4j and made accessible by SmSn Server.  It can be found in its own GitHub repository [here](https://github.com/joshsh/brain-mode) and downloaded with
+Brain-mode is the Emacs [major mode](https://www.gnu.org/software/emacs/manual/html_node/emacs/Major-Modes.html) which acts as a user interface to your graph of notes and properties, stored in Neo4j and made accessible by Gremlin Server and the SmSn extension.  It can be found in its own GitHub repository [here](https://github.com/joshsh/brain-mode) and downloaded with
 
 ```bash
 git clone https://github.com/joshsh/brain-mode.git
@@ -83,6 +112,8 @@ If you will synchronize your knowledge base with a GraphML file (for example, in
 ```
 
 Additional file-related variables -- for export only -- include `brain-default-vertices-file` (for all notes in a tab-separated format), `brain-default-edges-file` (for an adjacency list of parent-child relationships), `brain-default-rdf-file` (for a full RDF inference dump), and `brain-default-webrdf-file` (for a Web of Data -safe RDF inference dump of all public information).
+
+## Step 8: profit!
 
 Provided that Rexster is running, you should be able to use Brain-mode key bindings, all of which begin with `C-c`, to interact with your knowledge base as soon as you start Emacs and type
 
