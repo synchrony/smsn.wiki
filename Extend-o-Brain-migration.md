@@ -1,4 +1,4 @@
-This page will explain how to migrate your knowledge base from Extend-o-Brain 1.x to Extend-o-Brain 2.0.
+This page will explain how to migrate your knowledge base from Extend-o-Brain 1.1 to Extend-o-Brain 1.2.
 
 ### Step 1: export your PKB to GraphML
 
