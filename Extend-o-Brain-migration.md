@@ -11,7 +11,7 @@ You can now shut down Rexster and move the contents of your Neo4j directory to a
 Download [this XSLT](https://gist.github.com/joshsh/e4927dfe024be70ba45337579e959231), then apply it to the GraphML dump you have just created:
 
 ```bash
-xsltproc tp2-to-tp3-smsn.xsl /tmp/joesbrain.xml > /tmp/joesbrain-tp3.xml
+xsltproc tp2-to-tp3-smsn.xslt /tmp/joesbrain.xml > /tmp/joesbrain-tp3.xml
 ```
 
 The result is another GraphML file which is compatible with Apache TinkerPop and SmSn 1.2.
