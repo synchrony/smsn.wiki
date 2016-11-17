@@ -22,6 +22,6 @@ Install and configure Gremlin Server as described in [[Extend-o-Brain installati
 
 ### Step 4: import the new GraphML dump
 
-Once Gremlin Server and the SmSn plugin are running, execute "C-s C-r g" in Brain-mode to import the TP3-compatible GraphML file into your new, empty Neo4j graph.  You may not simply load the file in Gremlin Console, as Extend-o-Brain needs to index the data in application-specific ways.
+Once Gremlin Server and the SmSn plugin are running, execute "C-c C-r g" in Brain-mode to import the TP3-compatible GraphML file into your new, empty Neo4j graph.  You may not simply load the file in Gremlin Console, as Extend-o-Brain needs to index the data in application-specific ways.
 
 At this point, migration is complete.
