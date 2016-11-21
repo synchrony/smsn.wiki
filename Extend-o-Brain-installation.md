@@ -48,9 +48,10 @@ Next, modify the file [gremlin-server-smsn.yaml](https://raw.githubusercontent.c
 
 ## Step 5: start Gremlin Server
 
-Assuming you have named the server configuration file `gremlin-server-smsn.yaml` and placed it in Gremlin Server's `conf` directory, you can start the server with:
+Assuming you have named the server configuration file `gremlin-server-smsn.yaml` and placed it in Gremlin Server's `conf` directory, you can start the server (while giving it some extra heap space) with:
 
 ```bash
+export JAVA_OPTIONS="-Xmx500M"
 bin/gremlin-server.sh conf/gremlin-server-smsn.yaml
 ```
 
