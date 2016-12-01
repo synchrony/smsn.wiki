@@ -1,6 +1,6 @@
 This page will explain how to query over an Extend-o-Brain knowledge base at the command line using [Gremlin](https://en.wikipedia.org/wiki/Gremlin_(programming_language)).
 
-# Step 1: get Gremlin Console
+## Step 1: get Gremlin Console
 
 Download Gremlin Console by clicking the link near the top of the [Apache TinkerPop homepage](https://tinkerpop.apache.org/) and choosing a mirror.  This assumes that you are serving your brain with the latest release of Gremlin Server.
 
@@ -11,7 +11,7 @@ unzip apache-tinkerpop-gremlin-console-*-bin.zip
 cd apache-tinkerpop-gremlin-console-*
 ```
 
-# Step 3: install the Neo4j plugin
+## Step 3: install the Neo4j plugin
 
 Start Gremlin Console with:
 
@@ -27,11 +27,11 @@ At the Gremlin-Groovy prompt, first install the Neo4j plugin, then quit:
 ```
 This only needs to be done once, but be sure to use Gremlin Server's current version number.
 
-# Step 4: stop Gremlin Server
+## Step 4: stop Gremlin Server
 
 For the following, we will connect directly to Neo4j, rather than going through a Gremlin Server remote.  To keep Gremlin Server and Gremlin Console from fighting over the graph directory, stop Gremlin Server by killing its process.  You can restart it later after you exit Gremlin Console.
 
-# Step 5: connect to your graph
+## Step 5: connect to your graph
 
 Start Gremlin Console again.  At the Gremlin-Groovy prompt, copy and paste the following, using the actual path to your Neo4j directory:
 
@@ -41,7 +41,7 @@ graph = Neo4jGraph.open("/Volumes/encrypted/joshkb/joshkb-neo4j")
 g = graph.traversal()
 ```
 
-# Step 6: query!
+## Step 6: query!
 
 Now you can execute Gremlin queries over your graph.  Try:
 
