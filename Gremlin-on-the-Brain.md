@@ -59,7 +59,7 @@ g.V().order().by(inE('first').count(), decr).limit(10).values('value')
 
 or
 ```groovy
-// look up a specific atom by id (use "C-c r" in Brain-mode to copy an atoms' id to the clipboard)
+// look up a specific atom by id (use "C-c r" in Brain-mode to copy an atom's id to the clipboard)
 g.V().has('idV', 'SBZFumn').properties()
 
 // show the children of that atom, in order
