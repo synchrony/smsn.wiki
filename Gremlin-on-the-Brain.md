@@ -54,7 +54,7 @@ or
 
 ```groovy
 // find the atoms with the highest in-degree
-g.V().order().by(inE('first').count(), decr).limit(10)  
+g.V().order().by(inE('first').count(), decr).limit(10).values('value')  
 ```
 
 or
