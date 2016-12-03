@@ -19,16 +19,16 @@ Start Gremlin Console with:
 bin/gremlin.sh
 ```
 
-At the Gremlin-Groovy prompt, first install the Neo4j plugin, then quit:
+At the Gremlin-Groovy prompt, first install the Neo4j plugin, then quit. Rather than the 3.2.3 below, use Gremlin Server's current version number.
 
 ```groovy
 :install org.apache.tinkerpop neo4j-gremlin 3.2.3
 :q
 ```
-This only needs to be done once, but be sure to use Gremlin Server's current version number.
+This only needs to be done once.
 
 ## Step 4: stop Gremlin Server
-
+=
 For the following, we will connect directly to Neo4j, rather than going through a Gremlin Server remote.  To keep Gremlin Server and Gremlin Console from fighting over the graph directory, stop Gremlin Server by killing its process.  You can restart it later after you exit Gremlin Console.
 
 ## Step 5: connect to your graph
