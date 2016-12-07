@@ -41,9 +41,9 @@ cp $SMSN_DIR/smsn-server/target/smsn-server-*-standalone.jar ext/smsn/plugin
 
 Now we need to tell Gremlin Server about your graph and how you want to access it.  There will be one configuration file for the graph, and another for the plugin.
 
-Modify the the file [neo4j-joshkb.yaml](https://raw.githubusercontent.com/joshsh/smsn/tinkerpop3/smsn-server/doc/neo4j-joshkb.properties) and place it in Gremlin Server's `conf` directory, replacing the value of `gremlin.neo4j.directory` with the file system location of your graph.  If this directory does not already exist, it will be created.
+Modify the the file [neo4j-joshkb.yaml](https://raw.githubusercontent.com/joshsh/smsn/develop/smsn-server/doc/neo4j-joshkb.properties) and place it in Gremlin Server's `conf` directory, replacing the value of `gremlin.neo4j.directory` with the file system location of your graph.  If this directory does not already exist, it will be created.
 
-Next, modify the file [gremlin-server-smsn.yaml](https://raw.githubusercontent.com/joshsh/smsn/tinkerpop3/smsn-server/doc/gremlin-server-smsn.yaml), replacing the `graph` value with the location of the graph configuration file created above.
+Next, modify the file [gremlin-server-smsn.yaml](https://raw.githubusercontent.com/joshsh/smsn/develop/smsn-server/doc/gremlin-server-smsn.yaml), replacing the `graph` value with the location of the graph configuration file created above.
 
 
 ## Step 5: start Gremlin Server
