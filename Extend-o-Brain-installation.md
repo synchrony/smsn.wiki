@@ -105,20 +105,19 @@ To add the library directory to the Emacs load-path and load Brain-mode:
 (require 'brain-mode)
 ```
 
-Also in your initialization file, you will need to configure Brain-mode to match your Rexster configuration:
+If Gremlin Server is not accessible at the default `http://localhost:8182`, override the `brain-rexster-url` variable:
 
 ```
-(defvar brain-rexster-url "http://localhost:8182")
-(defvar brain-rexster-graph "joshkb")
+(defvar brain-rexster-url "http://example.org/brain:8182")
 ```
 
-If you will synchronize your knowledge base with a GraphML file (for example, in a version-controlled directory), add a default location for the file:
+If you plan to keep your knowledge base in sync with a GraphML file, add a default location for the file:
 
 ```
-(defvar brain-default-graphml-file "/Volumes/encrypted/personal-git-repo/joshkb.xml")
+(defvar brain-default-graphml-file "/Volumes/encrypted/my_stuff/brain.xml")
 ```
 
-Additional file-related variables -- for export only -- include `brain-default-vertices-file` (for all notes in a tab-separated format), `brain-default-edges-file` (for an adjacency list of parent-child relationships), `brain-default-rdf-file` (for a full RDF inference dump), and `brain-default-webrdf-file` (for a Web of Data -safe RDF inference dump of all public information).
+Additional file-related variables -- for export only -- include `brain-default-vertices-file` (for all notes in a tab-separated format), `brain-default-edges-file` (for an adjacency list of parent-child relationships), and others for advanced or experimental features.
 
 ## Step 8: profit!
 
