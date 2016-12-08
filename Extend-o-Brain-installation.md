@@ -105,7 +105,7 @@ To add the library directory to the Emacs load-path and load Brain-mode:
 (require 'brain-mode)
 ```
 
-If Gremlin Server is not accessible at the default `http://localhost:8182`, override the `brain-server-url` variable:
+If Gremlin Server is not accessible at the default `http://127.0.0.1:8182`, override the `brain-server-url` variable:
 
 ```
 (defvar brain-server-url "http://example.org/brain:8182")
@@ -121,8 +121,10 @@ Additional file-related variables -- for export only -- include `brain-default-v
 
 ## Step 8: profit!
 
-Provided that Rexster is running, you should be able to use Brain-mode key bindings, all of which begin with `C-c`, to interact with your knowledge base as soon as you start Emacs and type
+Provided that Gremlin Server is running, you should be able to use Brain-mode key bindings, all of which begin with `C-c`, to interact with your knowledge base as soon as you start Emacs and type
 
 ```
 M-x brain-mode
 ```
+
+To start, you can either create a root atom with `C-c n` or import an existing graph from GraphML with `C-c C-r g`.  See [Brain-mode command reference](https://github.com/joshsh/brain-mode/wiki/Brain-mode-command-reference).
