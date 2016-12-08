@@ -105,10 +105,10 @@ To add the library directory to the Emacs load-path and load Brain-mode:
 (require 'brain-mode)
 ```
 
-If Gremlin Server is not accessible at the default `http://localhost:8182`, override the `brain-rexster-url` variable:
+If Gremlin Server is not accessible at the default `http://localhost:8182`, override the `brain-server-url` variable:
 
 ```
-(defvar brain-rexster-url "http://example.org/brain:8182")
+(defvar brain-server-url "http://example.org/brain:8182")
 ```
 
 If you plan to keep your knowledge base in sync with a GraphML file, add a default location for the file:
