@@ -94,7 +94,7 @@ mkdir ~/.emacs.d/elisp
 ln -s ~/projects/brain-mode/lisp ~/.emacs.d/elisp/brain-mode-lisp
 ```
 
-Now all you need is to add a few lines to your `~/.emacs` initialization file.  You can copy and modify the contents of [this example file](https://github.com/joshsh/brain-mode/blob/master/doc/brain-mode-init-example.el) or follow along below.
+Now all you need is to add a few lines to your `~/.emacs` initialization file.  You can copy and modify the contents of [this example file](https://github.com/joshsh/brain-mode/blob/develop/doc/brain-mode-init-example.el) or follow along below.
 
 To add the library directory to the Emacs load-path and load Brain-mode:
 
