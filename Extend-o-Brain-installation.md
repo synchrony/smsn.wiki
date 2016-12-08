@@ -41,18 +41,20 @@ cp $SMSN_DIR/smsn-server/target/smsn-server-*-standalone.jar ext/smsn/plugin
 
 Now we need to tell Gremlin Server about your graph and how you want to access it.  There will be one configuration file for the graph, and another for the plugin.
 
-Modify the the file [neo4j-joshkb.yaml](https://raw.githubusercontent.com/joshsh/smsn/develop/smsn-server/doc/neo4j-joshkb.properties) and place it in Gremlin Server's `conf` directory, replacing the value of `gremlin.neo4j.directory` with the file system location of your graph.  If this directory does not already exist, it will be created.
+Modify the file [neo4j-example.properties](https://raw.githubusercontent.com/joshsh/smsn/develop/smsn-server/doc/neo4j-example.properties) and place it in Gremlin Server's `conf` directory, replacing the value of `gremlin.neo4j.directory` with the file system location of your graph.  If this directory does not already exist, it will be created.
 
-Next, modify the file [gremlin-server-smsn.yaml](https://raw.githubusercontent.com/joshsh/smsn/develop/smsn-server/doc/gremlin-server-smsn.yaml), replacing the `graph` value with the location of the graph configuration file created above.
+Next, modify the file [smsn-example.properties](https://raw.githubusercontent.com/joshsh/smsn/develop/smsn-server/doc/smsn-example.properties), replacing the value of `net.fortytwo.smsn.activityLog`; this is a flat file to which a stream of view and edit operations will be recorded.  Configuration properties for other SmSn features can also be set here.
+
+Finally, modify the file [gremlin-server-smsn-example.yaml](https://raw.githubusercontent.com/joshsh/smsn/develop/smsn-server/doc/gremlin-server-smsn-example.yaml), replacing the `graph` value with the location of the graph configuration file created above.
 
 
 ## Step 5: start Gremlin Server
 
-Assuming you have named the server configuration file `gremlin-server-smsn.yaml` and placed it in Gremlin Server's `conf` directory, you can start the server (while giving it some extra heap space) with:
+Assuming you have placed `gremlin-server-smsn-example.yaml` in Gremlin Server's `conf` directory, you can start the server (while giving it some extra heap space) with:
 
 ```bash
 export JAVA_OPTIONS="-Xmx500M"
-bin/gremlin-server.sh conf/gremlin-server-smsn.yaml
+bin/gremlin-server.sh conf/gremlin-server-smsn-example.yaml
 ```
 
 It is best to start Gremlin Server, which should now be running and serving the graph you have configured, in a screen session or as a background process.  You should see some output like this:
