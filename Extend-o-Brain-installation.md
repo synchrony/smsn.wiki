@@ -81,7 +81,7 @@ Emacs 23 or higher is required for use with Extend-o-Brain.  [Download](http://w
 
 ## Step 7: install Brain-mode
 
-Brain-mode is the Emacs [major mode](https://www.gnu.org/software/emacs/manual/html_node/emacs/Major-Modes.html) which acts as a user interface to your graph of notes and properties, stored in Neo4j and made accessible by Gremlin Server and the SmSn extension.  It can be found in its own GitHub repository [here](https://github.com/joshsh/brain-mode) and downloaded with
+Brain-mode is the Emacs [major mode](https://www.gnu.org/software/emacs/manual/html_node/emacs/Major-Modes.html) which acts as a user interface to your graph of notes and properties, stored in Neo4j and made accessible by Gremlin Server and the SmSn script engine.  It can be found in its own GitHub repository [here](https://github.com/joshsh/brain-mode) and downloaded with
 
 ```bash
 git clone https://github.com/joshsh/brain-mode.git
