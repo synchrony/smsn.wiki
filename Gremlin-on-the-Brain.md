@@ -2,7 +2,7 @@ This page will explain how to query over an Extend-o-Brain knowledge base at the
 
 ## Step 1: get Gremlin Console
 
-Download Gremlin Console by clicking the link near the top of the [Apache TinkerPop homepage](https://tinkerpop.apache.org/) and choosing a mirror.  This assumes that you are serving your brain with the latest release of Gremlin Server.
+Download Gremlin Console by clicking the link near the top of the [Apache TinkerPop homepage](https://tinkerpop.apache.org/) and choosing a mirror.  This assumes that you are serving your brain using the latest release of Gremlin Server.
 
 Copy the ZIP file to an appropriate location and uncompress it:
 
