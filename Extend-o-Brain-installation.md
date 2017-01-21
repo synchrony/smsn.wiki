@@ -27,6 +27,8 @@ For Neo4j support, cd into Gremlin Server's directory and execute:
 bin/gremlin-server.sh -i org.apache.tinkerpop neo4j-gremlin 3.2.3
 ```
 
+If you encounter any issues during this process, be sure to read the TinkerPop [documentation](http://tinkerpop.apache.org/docs/current/reference/#gremlin-applications) on Grape configuration for Gremlin.
+
 For SmSn support, you must create the appropriate directory and copy the SmSn Server standalone JAR into it:
 
 ```bash
