@@ -29,7 +29,7 @@ bin/gremlin-server.sh -i org.apache.tinkerpop neo4j-gremlin 3.2.3
 
 If you encounter any issues during this process, be sure to read the TinkerPop [documentation](http://tinkerpop.apache.org/docs/current/reference/#gremlin-applications) on Grape configuration for Gremlin.
 
-For SmSn support, you must create the appropriate directory and copy the SmSn Server standalone JAR into it:
+For SmSn support, you must create a smsn directory under gremlin-server/ext and copy the SmSn Server standalone JAR into it:
 
 ```bash
 mkdir -p ext/smsn/plugin
