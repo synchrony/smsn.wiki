@@ -17,7 +17,7 @@ mvn clean install
 
 ## Step 2: install Gremlin Server
 
-Download [Gremlin Server](https://www.apache.org/dyn/closer.lua/tinkerpop/3.2.3/apache-tinkerpop-gremlin-server-3.2.3-bin.zip), unzip it, and move it to the location from which you would like to run it.
+Download [Gremlin Server](https://www.apache.org/dyn/closer.lua/tinkerpop/3.2.4/apache-tinkerpop-gremlin-console-3.2.4-bin.zip), unzip it, and move it to the location from which you would like to run it.
 
 ## Step 3: install the Neo4j and SmSn plugins
 
