@@ -24,7 +24,7 @@ Download [Gremlin Server](https://www.apache.org/dyn/closer.lua/tinkerpop/3.2.4/
 For Neo4j support, cd into Gremlin Server's directory and execute:
 
 ```bash
-bin/gremlin-server.sh -i org.apache.tinkerpop neo4j-gremlin 3.2.3
+bin/gremlin-server.sh -i org.apache.tinkerpop neo4j-gremlin 3.2.4
 ```
 
 If you encounter any issues during this process, be sure to read the TinkerPop [documentation](http://tinkerpop.apache.org/docs/current/reference/#gremlin-applications) on Grape configuration for Gremlin.
