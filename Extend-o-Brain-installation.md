@@ -19,7 +19,7 @@ mvn clean install
 
 Download [Gremlin Server](https://www.apache.org/dyn/closer.lua/tinkerpop/3.2.4/apache-tinkerpop-gremlin-console-3.2.4-bin.zip), unzip it, and move it to the location from which you would like to run it.
 
-## Step 3: install the Neo4j and SmSn plugins
+## Step 3: install the Neo4j and SmSn plugins in Gremlin Server
 
 For Neo4j support, cd into Gremlin Server's directory and execute:
 
@@ -81,7 +81,7 @@ It is best to start Gremlin Server, which should now be running and serving the 
 
 Emacs 23 or higher is required for use with Extend-o-Brain.  [Download](http://www.gnu.org/software/emacs/#Obtaining) and install the appropriate distribution for your environment.
 
-## Step 7: install Brain-mode
+## Step 7: install Brain-mode for Emacs
 
 Brain-mode is the Emacs [major mode](https://www.gnu.org/software/emacs/manual/html_node/emacs/Major-Modes.html) which acts as a user interface to your graph of notes and properties, stored in Neo4j and made accessible by Gremlin Server and the SmSn script engine.  It can be found in its own GitHub repository [here](https://github.com/joshsh/brain-mode) and downloaded with
 
