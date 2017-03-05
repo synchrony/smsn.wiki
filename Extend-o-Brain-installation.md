@@ -1,6 +1,6 @@
 This page will show you how to build and install the back-end server (Java) and front-end UI (Emacs Lisp) components of Extend-o-Brain.  The code examples assume a Unix-like environment.
 
-There's a shortcut! If you run [SmSn in a Docker container](https://hub.docker.com/r/jeffreybbrown/smsn.2017-03-03/), then after doing that you can skip on this page to step 6: installing Emacs.
+There's a shortcut! If you run [SmSn in a Docker container](https://hub.docker.com/r/jeffreybbrown/smsn.2017-03-04/), then after doing that you can skip on this page to step 6: installing Emacs.
 
 ## Step 1: get Semantic Synchrony
 
