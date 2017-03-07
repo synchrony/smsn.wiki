@@ -88,6 +88,16 @@ With the ability to give atoms a PKB-independent identity, it will be possible t
 
 Rather than treating atom text as opaque (disregarding embedded links), some users may wish to enter and view text in a particular shorthand or controlled format.  In this case, the text is to be parsed whenever it changes, translating it to corresponding graph structures.  Conversely, text may be generated as a representation of the graph structure.  A framework for expressing and maintaining such text/graph correspondences, or for deriving them on the fly, is needed.
 
+# Identifiers and namespaces
+
+How IDs, IRIs, URLs and pages will work:
+
+* every topic has an ID.  In the new model, a topic is nothing more than the ID, e.g. `qAnrxm0gmzccMsYz` for the concept of Komodo dragon.  This is the identifier of the topic in a SmSn context.
+* for every ID, there is an associated IRI, e.g. `smsn:qAnrxm0gmzccMsYz` (IRI scheme or namespace to be determined; the example assumes a "smsn" scheme).  This is the identifier of the topic in a Semantic Web context.
+* topics are described by pages, which have URLs based on the topic ID and a title.  E.g. `http://fortytwo.net/things/qAnrxm0gmzccMsYz/Komodo_dragon`.  As I have suggested, the title is not essential to the URL, and other titles are equivalent for the purpose of retrieving the page.  This way, the title is free to change over time, while the ID remains constant.  Page URLs are the identifier of a topic in a Web browsing context.
+* pages are contained in namespaces, e.g. `http://fortytwo.net/things`, which correspond to Git repositories or other SmSn datasets.
+* datasets are sets of pages. A dataset can be published in more than one namespace, but you can't have more than one dataset per namespace, nor more than one page for a given topic in a given namespace.
+
 # Other ideas
 
 ...
