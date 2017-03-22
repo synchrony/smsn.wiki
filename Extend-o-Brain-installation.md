@@ -1,6 +1,6 @@
 # What Semantic Synchrony is
 
-## Want some intro videos?
+## We've got videos!
 
 * The advantages of [nonlinear data](https://www.youtube.com/watch?v=J7cGWr_hgiE&t=1s).
 * [Search, proerties and sharing](https://www.youtube.com/watch?v=Cv-GShiZfAo&t=3s) in Semantic Synchrony.
