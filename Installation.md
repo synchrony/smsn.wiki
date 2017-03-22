@@ -2,7 +2,7 @@ This page will show you how to build and install the back-end server (Java) and 
 
 There's a shortcut! If you [run SmSn in a Docker container](https://hub.docker.com/r/jeffreybbrown/smsn/), then after doing that you can skip on this page to step 6: installing Emacs.
 
-# Step 1: get Semantic Synchrony
+## Step 1: get Semantic Synchrony
 
 Ah, the easy part:
 
@@ -17,11 +17,11 @@ To build SmSn, you will need a Java compiler (version 1.8) and Apache Maven (ver
 mvn clean install
 ```
 
-# Step 2: install Gremlin Server
+## Step 2: install Gremlin Server
 
 Download [Gremlin Server](https://www.apache.org/dyn/closer.lua/tinkerpop/3.2.4/apache-tinkerpop-gremlin-server-3.2.4-bin.zip), unzip it, and move it to the location from which you would like to run it.
 
-# Step 3: install the Neo4j and SmSn plugins in Gremlin Server
+## Step 3: install the Neo4j and SmSn plugins in Gremlin Server
 
 For [Neo4j](https://neo4j.com/) support, cd into Gremlin Server's directory and execute:
 
@@ -40,7 +40,7 @@ cp $SMSN_DIR/smsn-server/target/smsn-server-*-standalone.jar ext/smsn/plugin
 
 ...where `SMSN_DIR` is the SmSn source directory. This assumes that you have already built SmSn as in Step #1.
 
-# Step 4: configure Gremlin Server for use with SmSn
+## Step 4: configure Gremlin Server for use with SmSn
 
 Now we need to tell Gremlin Server about your graph and how you want to access it. There will be one configuration file for the graph, and another for the plugin.
 
@@ -50,7 +50,7 @@ Next, modify the file [smsn-example.properties](https://github.com/synchrony/sms
 
 Finally, modify the file [gremlin-server-smsn-example.yaml](https://github.com/synchrony/smsn/blob/master/smsn-server/doc/gremlin-server-smsn-example.yaml) and put it in Gremlin Server's `conf` directory, replacing the `graphs/graph` and `scriptEngines/smsn/scripts` values with the names of the two files created above, if different.
 
-# Step 5: start Gremlin Server
+## Step 5: start Gremlin Server
 
 Assuming you have placed `gremlin-server-smsn-example.yaml` in Gremlin Server's conf directory, you can start the server (while giving it some extra heap space) with:
 
@@ -77,11 +77,11 @@ It is best to start Gremlin Server, which should now be running and serving the 
 [INFO] GremlinServer$1 - Channel started at port 8182.
 ```
 
-# Step 6: install Emacs
+## Step 6: install Emacs
 
 [Emacs 23](https://www.gnu.org/software/emacs/) or higher is required for use with Semantic Synchrony. Download and install the appropriate distribution for your environment.
 
-# Step 7: install SmSn-mode for Emacs
+## Step 7: install SmSn-mode for Emacs
 
 [SmSn-mode](https://github.com/synchrony/smsn-mode) is the Emacs major mode which acts as a user interface to your graph of notes and properties, stored in Neo4j and made accessible by Gremlin Server and the SmSn script engine. It can be found in its own GitHub repository here and downloaded with
 
@@ -107,9 +107,10 @@ To add the library directory to the Emacs load-path and load SmSn-mode:
 (require 'smsn-mode)
 ```
 
-If Gremlin Server is not accessible at the default `http://127.0.0.1:8182`, override the `smsn-server-host` and/or `smsn-server-port` variables:
+If Gremlin Server is not accessible at the default `http://127.0.0.1:8182`, override the `smsn-server-protocol`, `smsn-server-host`, and/or `smsn-server-port` variables:
 
 ```Lisp
+(defvar smsn-server-protocol "websocket")  ;; use "http" or "websocket"
 (defvar smsn-server-host "example.org")
 (defvar smsn-server-port 8182)
 ```
@@ -122,7 +123,7 @@ If you plan to keep your knowledge base in sync with a [GraphML](http://graphml.
 
 Additional file-related variables -- for export only -- include `smsn-default-vertices-file` (for all notes in a tab-separated format), `smsn-default-edges-file` (for an adjacency list of parent-child relationships), and others for advanced or experimental features.
 
-# Step 8: profit!
+## Step 8: profit!
 
 Provided that Gremlin Server is running, you should be able to use SmSn-mode key bindings, all of which begin with `C-c`, to interact with your knowledge graph as soon as you start Emacs and type:
 
