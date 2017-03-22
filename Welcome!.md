@@ -1,0 +1,16 @@
+## What it is
+
+Semantic Synchrony is a way to create semantic data, share it, and integrate it with the internet. It is a nonlinear word processor, allowing the represenation and quick traversal of highly connected data.
+
+Semantic Synchrony is among the easier Docker programs to [install](https://github.com/synchrony/smsn/wiki/Extend-o-Brain-installation).
+
+These are its [Components](https://github.com/synchrony/smsn/wiki/Components).
+
+# Some introductory videos
+
+The advantages of [nonlinear data](https://www.youtube.com/watch?v=J7cGWr_hgiE&t=1s).
+[Search, proerties and sharing](https://www.youtube.com/watch?v=Cv-GShiZfAo&t=3s) in Semantic Synchrony.
+
+# Some subjective claims 
+
+Using Semantic Synchrony is the art of creating and meditating on mandalas -- practical ones like grocery lists, or deep ones like notes about the self. Semantic Synchrony is a video game for creating wisdom. It is a diary, a notebook for studies,
