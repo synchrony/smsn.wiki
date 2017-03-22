@@ -1,13 +1,14 @@
 # What Semantic Synchrony is
 
+## We've got videos!
+
+* The advantages of [nonlinear data](https://www.youtube.com/watch?v=J7cGWr_hgiE&t=1s).
+* [Search, proerties and sharing](https://www.youtube.com/watch?v=Cv-GShiZfAo&t=3s) in Semantic Synchrony.
+
 Semantic Synchrony is a way to create semantic data, share it, and integrate it with the internet. It is a nonlinear word processor, allowing the represenation and quick traversal of highly connected data.
 
 Semantic Synchrony is among the easier Docker programs to [install](https://github.com/synchrony/smsn/wiki/Extend-o-Brain-installation) -- just run the Docker container, add a few lines to your .emacs config file, and start Emacs. You don't need to be good at Emacs.
 
-## Some introductory videos
-
-The advantages of [nonlinear data](https://www.youtube.com/watch?v=J7cGWr_hgiE&t=1s).
-[Search, proerties and sharing](https://www.youtube.com/watch?v=Cv-GShiZfAo&t=3s) in Semantic Synchrony.
 
 # It's amazing! Some subjective claims
 
