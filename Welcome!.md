@@ -9,7 +9,6 @@ Semantic Synchrony is a way to create semantic data, share it, and integrate it 
 
 Semantic Synchrony is among the easier Docker programs to [install](https://github.com/synchrony/smsn/wiki/Extend-o-Brain-installation) -- just run the Docker container, add a few lines to your .emacs config file, and start Emacs. You don't need to be good at Emacs.
 
-
 # It's amazing! Some subjective claims
 
-Using Semantic Synchrony is the art of creating and meditating on mandalas -- practical ones like grocery lists, or deep ones like notes about the self. It is a diary, an artist's sketchpad, a book with multiple overlapping tables of contents, a notebook for studies. Semantic Synchrony is a video game for creating wisdom.
+Semantic Synchrony is a calendar, a notebook for studies, a web of quotations, a diary, an artist's sketchpad, a book or filesystem with multiple overlapping tables of contents, a video game for creating wisdom. Using Semantic Synchrony is the art of creating and meditating on mandalas -- practical ones like grocery lists, or deep ones like notes about the self. If you choose, Semantic Synchrony lets you and others join your plans, your studies, your philosophy, logic, art -- any expressible thing.
