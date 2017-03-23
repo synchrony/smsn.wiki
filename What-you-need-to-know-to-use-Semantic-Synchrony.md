@@ -14,9 +14,13 @@ Each arrow starts at one note and ends at another. If there is an edge from x to
 
 Each note can be a child of any of the other notes. A note can be its own child. A note can have many parents and many children.
 
-In contrast to a traditional table of contents or filesystem, the notes in the graph can, by having multiple parents, "be" in more than one "place" at once. Whereas in a traditional filesystem, files can become so far apart that they get lost, in a graph, any two things that should be neighbors can be neighbors. There is no red shift, no rule of entropy, no universal expansion ripping the data apart.
+In contrast to a traditional table of contents or filesystem, the notes in the graph can, by having multiple parents, effectively "be" in more than one "place" at once. Whereas in a traditional filesystem, files can become so far apart that they get lost, in a graph, any two things that should be neighbors can be neighbors, forever ever. There is no red shift, no rule of entropy, no universal expansion ripping the data apart.
 
-# Emacs uses buffers
+# In Emacs, each window shows you a buffer
+
+A buffer in Emacs is a collection of text. A buffer can represent a file, or a folder in your hard drive, or a list of messages (e.g. warnings and errors) from Emacs to the user -- Emacs is very flexible that way. It also lets you keep the same buffer open in two separate windows, which is handy for comparing two distant parts of the same buffer.
+
+Each view of the graph generated in smsn-mode is assigned its own buffer. If you view the buffer list (C-x C-b), it can look like you've got a lot of files open, but they're all just views onto the same graph. When you run a search in smsn, its search results are presented in a new buffer.
 
 # Notes are views and members of views
 
@@ -45,5 +49,3 @@ A user can have multiple buffers (they're like windows) open at once, with unsav
 # sharing
 
 # buffers and windows
-
-# getting help
