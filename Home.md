@@ -1,4 +1,7 @@
 # Welcome!
+
+Chat with us on [Gitter](https://gitter.im/synchrony/Lobby)!
+
 ## What Semantic Synchrony is
 
 You might enjoy the [video introduction to Semantic Synchrony](https://github.com/synchrony/smsn/wiki/A-video-introduction-to-Semantic-Synchrony).
