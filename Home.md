@@ -3,9 +3,9 @@
 
 You might enjoy the [video introduction to Semantic Synchrony](https://github.com/synchrony/smsn/wiki/A-video-introduction-to-Semantic-Synchrony).
 
-Semantic Synchrony is a way to create (and import) semantic data, share it, and integrate it with the internet. It is a nonlinear word processor, allowing the representation and quick traversal of highly connected data.
+Semantic Synchrony is a way to create (and import) semantic data, traverse it, share it, and integrate it with the internet. It is a nonlinear word processor, allowing the representation and quick traversal of highly connected data.
 
-Semantic Synchrony is among the easier Docker applications to [install](https://github.com/synchrony/smsn/wiki/Extend-o-Brain-installation) -- just run the Docker container, add a few lines to your .emacs config file, start Emacs, and run the `brain-mode` command. You don't need to be good at Emacs.
+Semantic Synchrony is among the easier Docker applications to [install](https://github.com/synchrony/smsn/wiki/installation) -- just run the Docker container, add a few lines to your .emacs config file, start Emacs, and run the `smsn-mode` command. You don't need to be good at Emacs.
 
 ## It's amazing! Some subjective claims from a convert
 
