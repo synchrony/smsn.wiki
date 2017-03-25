@@ -12,8 +12,7 @@ This [introduction](https://github.com/synchrony/smsn/wiki/What-you-need-to-know
 
 For a complete list of commands, see the [smsn-mode command reference](https://github.com/synchrony/smsn-mode/wiki/Command-reference).
 
-Chat with us on [Gitter](https://gitter.im/synchrony/Lobby)!
-
+## Chat with us on [Gitter](https://gitter.im/synchrony/Lobby)!
 
 ## It's amazing! Some subjective claims from a convert
 
