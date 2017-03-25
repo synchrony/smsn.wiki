@@ -1,7 +1,5 @@
 # Welcome!
 
-Chat with us on [Gitter](https://gitter.im/synchrony/Lobby)!
-
 ## What Semantic Synchrony is
 
 You might enjoy the [video introduction to Semantic Synchrony](https://github.com/synchrony/smsn/wiki/A-video-introduction-to-Semantic-Synchrony).
@@ -13,6 +11,9 @@ Semantic Synchrony is among the easier Docker applications to [install](https://
 This [introduction](https://github.com/synchrony/smsn/wiki/What-you-need-to-know-to-use-Semantic-Synchrony) explains everything you will need to know to use Semantic Synchrony.
 
 For a complete list of commands, see the [smsn-mode command reference](https://github.com/synchrony/smsn-mode/wiki/Command-reference).
+
+Chat with us on [Gitter](https://gitter.im/synchrony/Lobby)!
+
 
 ## It's amazing! Some subjective claims from a convert
 
