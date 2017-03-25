@@ -1,4 +1,4 @@
-(This is largely a response to the page [SMSN data model design](https://github.com/joshsh/smsn/wiki/Data-model-design). The RSLT is described [here](https://github.com/JeffreyBenjaminBrown/digraphs-with-text/blob/master/introduction/the_rslt%2C_why_and_how/it.pdf).)
+(This is largely a response to the page [SmSn data model design](https://github.com/joshsh/smsn/wiki/Data-model-design). The RSLT is described [here](https://github.com/JeffreyBenjaminBrown/digraphs-with-text/blob/master/introduction/the_rslt%2C_why_and_how/it.pdf).)
 
 Node types include text, (relationship) template, relationship, partial relationship = relationship test = (Relationship Node -> Bool), lens = (Node -> ?), and branchFold = (Show a => Node -> a). Relationship tests are implemented, as the RelSpec type. Lenses and branchFolds are not yet part of the RSLT spec.
 
