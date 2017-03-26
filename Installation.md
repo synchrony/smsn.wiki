@@ -77,6 +77,22 @@ It is best to start Gremlin Server, which should now be running and serving the 
 [INFO] GremlinServer$1 - Channel started at port 8182.
 ```
 
+If using HTTP, you can test that Gremlin Server is running with:
+
+```bash
+host=localhost
+port=8182
+curl http://$host:$port/gremlin
+```
+
+If using WebSocket (note that this will soon become the default), use:
+
+```bash
+host=localhost
+port=8182
+curl -i -N -vv -H "Connection: Upgrade" -H "Upgrade: websocket" -H "Host: $host" -H "Origin: http://$host" -k "http://$host:$port/gremlin"
+```
+
 ## Step 6: install Emacs
 
 [Emacs 23](https://www.gnu.org/software/emacs/) or higher is required for use with Semantic Synchrony. Download and install the appropriate distribution for your environment.
@@ -113,22 +129,6 @@ If Gremlin Server is not accessible at the default `127.0.0.1:8182`, or does not
 (defvar smsn-server-protocol "websocket")  ;; use "http" or "websocket"
 (defvar smsn-server-host "example.org")
 (defvar smsn-server-port 8182)
-```
-
-If using HTTP, you can test that Gremlin Server is running with:
-
-```bash
-host=localhost
-port=8182
-curl http://$host:$port/gremlin
-```
-
-If using WebSocket (note that this will soon become the default), use:
-
-```bash
-host=localhost
-port=8182
-curl -i -N -vv -H "Connection: Upgrade" -H "Upgrade: websocket" -H "Host: $host" -H "Origin: http://$host" -k "http://$host:$port/gremlin"
 ```
 
 If you plan to keep your knowledge base in sync with a [GraphML](http://graphml.graphdrawing.org/) file, add a default location for the file:
