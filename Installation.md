@@ -1,6 +1,6 @@
 This page will show you how to build and install the back-end server (Java) and front-end UI (Emacs Lisp) components of Semantic Synchrony. The code examples assume a Unix-like environment.
 
-There's a shortcut! If you [run SmSn in a Docker container](https://hub.docker.com/r/jeffreybbrown/smsn/), then after doing that you can skip on this page to step 6: installing Emacs.
+There's a shortcut! If you [run SmSn in a Docker container](https://hub.docker.com/r/jeffreybbrown/smsn/), then after doing that you can skip on this page to Step 5.1: test Gremlin Server.
 
 ## Step 1: get Semantic Synchrony
 
@@ -76,6 +76,8 @@ It is best to start Gremlin Server, which should now be running and serving the 
 [...]
 [INFO] GremlinServer$1 - Channel started at port 8182.
 ```
+
+### Step 5.1: test Gremlin Server
 
 If using HTTP, you can test that Gremlin Server is running with:
 
