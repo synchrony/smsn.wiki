@@ -107,12 +107,28 @@ To add the library directory to the Emacs load-path and load SmSn-mode:
 (require 'smsn-mode)
 ```
 
-If Gremlin Server is not accessible at the default `http://127.0.0.1:8182`, override the `smsn-server-protocol`, `smsn-server-host`, and/or `smsn-server-port` variables:
+If Gremlin Server is not accessible at the default `127.0.0.1:8182`, or does not use the default HTTP protocol, override the `smsn-server-host`, `smsn-server-port`, and/or `smsn-server-protocol` variables:
 
 ```Lisp
 (defvar smsn-server-protocol "websocket")  ;; use "http" or "websocket"
 (defvar smsn-server-host "example.org")
 (defvar smsn-server-port 8182)
+```
+
+If using HTTP, you can test that Gremlin Server is running with:
+
+```bash
+host=localhost
+port=8182
+curl http://$host:$port/gremlin
+```
+
+If using WebSocket (note that this will soon become the default), use:
+
+```bash
+host=localhost
+port=8182
+curl -i -N -vv -H "Connection: Upgrade" -H "Upgrade: websocket" -H "Host: $host" -H "Origin: http://$host" -k "http://$host:$port/gremlin"
 ```
 
 If you plan to keep your knowledge base in sync with a [GraphML](http://graphml.graphdrawing.org/) file, add a default location for the file:
