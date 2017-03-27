@@ -8,4 +8,4 @@ Semantic Synchrony knowledge graphs can be selectively merged. The [data-univers
 
 Semantic Synchrony imports to GraphML, Freeplane, VCS (roughly one plain-text file per note), and exports to those plus RDF and LaTeX. The author, Joshua Shinavier, rendered his PhD thesis in LaTeX from part of his graph.
 
-Semantic Synchrony (the server) runs in Docker, which makes it easy to install.
+Semantic Synchrony (the server) [runs in Docker](https://github.com/synchrony/docker-smsn), which makes it easy to install.
