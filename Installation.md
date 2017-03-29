@@ -1,6 +1,14 @@
-This page will show you how to build and install the back-end server (Java) and front-end UI (Emacs Lisp) components of Semantic Synchrony. The code examples assume a Unix-like environment.
+This page will show you how to build and install Semantic Synchrony's front-end UI (Emacs in smsn-mode) and, if necessary, its back-end server (smsn).
 
-There's a shortcut! If you [run SmSn in a Docker container](https://hub.docker.com/r/jeffreybbrown/smsn/), then after doing that you can skip on this page to Step 5.1: test Gremlin Server.
+There are three ways to install:
+
+* The easiest way: Install Emacs, then install smsn-mode for Emacs, then access the community graph hosted at fortytwo.net. This way you don't have to install the server at all -- but it means you can't keep your own graph. It's a great way to test how Semantic Synchrony works. To install this way, skip to step 6 (Install Emacs).
+* The next easiest way: First, [run SmSn in a Docker container](https://hub.docker.com/r/jeffreybbrown/smsn/). Then skip on this page to Step 5.1 (Test Gremlin Server), and work your way down.
+* The hard way: Install SmSn natively. Follow this page from the beginning.
+
+There is no disadvantage to running in a Docker container versus running natively.
+
+The code examples assume a Unix-like environment (including Linux and Mac OS). If you use Windows, the first and second installation methods should work fine, but they are untested; let us know how it goes!
 
 ## Step 1: get Semantic Synchrony
 
@@ -124,6 +132,15 @@ To add the library directory to the Emacs load-path and load SmSn-mode:
 
 (require 'smsn-mode)
 ```
+
+### To use the community graph at fortytwo.net
+
+Add the following line to your .emacs file:
+```Lisp
+(defvar smsn-server-host "fortytwo.net")
+```
+
+### Optional tweaks | Troubleshooting
 
 If Gremlin Server is not accessible at the default `127.0.0.1:8182`, or does not use the default HTTP protocol, override the `smsn-server-host`, `smsn-server-port`, and/or `smsn-server-protocol` variables:
 
