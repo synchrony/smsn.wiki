@@ -119,8 +119,10 @@ One way to add SmSn-mode and its dependencies to your Emacs environment is to cr
 
 ```bash
 mkdir ~/.emacs.d/elisp
-ln -s ~/projects/smsn-mode/lisp ~/.emacs.d/elisp/smsn-mode-lisp
+ln -s WHERE/IT/IS/smsn-mode/lisp ~/.emacs.d/elisp/smsn-mode-lisp
 ```
+
+(Rather than WHERE/IT/IS, substitute the path to the smsn-mode folder you created when you ran `git clone`.)
 
 Now all you need is to add a few lines to your `~/.emacs` initialization file. You can copy and modify the contents of [this example file](https://github.com/synchrony/smsn-mode/blob/master/doc/smsn-mode-init-example.el) or follow along below.
 
