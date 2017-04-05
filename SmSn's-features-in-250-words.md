@@ -1,6 +1,6 @@
 [Semantic Synchrony](https://github.com/synchrony/smsn) is a knowledge graph editor. The front end (client) is Emacs in [smsn-mode](https://github.com/synchrony/smsn). The back end runs on Gremlin Server, part of Apache Tinkerpop, a graph meta language -- by default Semantic Synchrony uses Neo4j, but that can be easily changed.
 
-Notes in the graph contain text. Semantic Synchrony requires adherence to no fixed schema; ontology is emergent, with the user inventing categories as needed. Note can contain markdown text (currently a beta feature). Hyperlinks in markdown can point to other notes in the graph, or to anything else with a URL. Note references in markdown allow for reusable user-defined relationship labels.
+Notes in the graph contain text. Semantic Synchrony requires adherence to no fixed schema; ontology is emergent, with the user inventing categories as needed. Notes can contain markdown text (currently a beta feature). Hyperlinks in markdown can point to other notes in the graph, or to anything else with a URL. Note references in markdown allow for reusable user-defined relationship labels.
 
 Notes carry optional "priority", "weight" (mass) and "sharability" properties. The graph can be traversed stepwise along edges, or through text search using the Apache Lucene query language. Shorter notes, and notes with higher priority and weight, rank higher in search results.
 
