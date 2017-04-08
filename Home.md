@@ -6,6 +6,8 @@ You might enjoy the [video introduction](https://github.com/synchrony/smsn/wiki/
 
 Semantic Synchrony is a tool for expressing, investigating, and sharing knowledge. It has many uses: It can be a calendar, a notebook for studies, a web of quotations, a diary, an artist's sketchpad, a set of overlapping tables of contents, a filesystem with overlapping hierarchies. Using Semantic Synchrony is the art of creating and meditating on mandalas -- practical ones like grocery lists, or deep ones like notes about the self. If you choose, Semantic Synchrony lets you and others join your plans, your studies, your philosophy, logic, art, thoughts -- any expressible thing.
 
+Join us, let us grow (what|how we know about) the world for each other.
+
 ## The software | How
 
 Semantic Synchrony is a semantic graph database, a nonlinear word processor, allowing the expression and quick traversal of highly connected data.
