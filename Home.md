@@ -6,7 +6,7 @@ You might enjoy the [video introduction](https://github.com/synchrony/smsn/wiki/
 
 Semantic Synchrony is a tool for expressing, investigating, and sharing knowledge. It has many uses: It can be a calendar, a notebook for studies, a web of quotations, a diary, an artist's sketchpad, a set of overlapping tables of contents, a filesystem with overlapping hierarchies. Using Semantic Synchrony is the art of creating and meditating on mandalas -- practical ones like grocery lists, or deep ones like notes about the self. If you choose, Semantic Synchrony lets you and others join your plans, your studies, your philosophy, logic, art, thoughts -- any expressible thing.
 
-Join us, let us grow (what|how we know about) the world for each other.
+We are collecting more [arguments for why](https://github.com/synchrony/smsn-why) smsn, the semantic web, and knowledge mapping are valuable, 
 
 ## The software | How
 
@@ -17,3 +17,5 @@ Semantic Synchrony is among the easier Docker applications to [install](https://
 This brief [howto](https://github.com/synchrony/smsn/wiki/What-you-need-to-know-to-use-Semantic-Synchrony) explains everything you will need to know to use Semantic Synchrony. It assumes no prior familiarity with Emacs, knowledge graphs, or any other technology. (For a complete list of commands, see the [smsn-mode command reference](https://github.com/synchrony/smsn-mode/wiki/Command-reference).)
 
 ## Find us on [Gitter](https://gitter.im/synchrony/Lobby) and [Facebook](https://www.facebook.com/pg/semanticsynchrony/)!
+
+Join us, let us grow (what|how we know about) the world for each other.
