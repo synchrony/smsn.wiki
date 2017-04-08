@@ -18,4 +18,4 @@ This brief [howto](https://github.com/synchrony/smsn/wiki/What-you-need-to-know-
 
 ## Find us on [Gitter](https://gitter.im/synchrony/Lobby) and [Facebook](https://www.facebook.com/pg/semanticsynchrony/)!
 
-Join us, let us grow (what|how we know about) the world for each other.
+Join us. Let us grow (what|how we know about) the world for each other.
