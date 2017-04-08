@@ -1,8 +1,8 @@
 # Welcome to Semantic Synchrony!
 
-## The experience | Why
-
 You might enjoy the [video introduction](https://github.com/synchrony/smsn/wiki/A-video-introduction-to-Semantic-Synchrony).
+
+## The experience | Why
 
 Semantic Synchrony is a tool for expressing, investigating, and sharing knowledge. It has many uses: It can be a calendar, a notebook for studies, a web of quotations, a diary, an artist's sketchpad, a set of overlapping tables of contents, a filesystem with overlapping hierarchies. Using Semantic Synchrony is the art of creating and meditating on mandalas -- practical ones like grocery lists, or deep ones like notes about the self. If you choose, Semantic Synchrony lets you and others join your plans, your studies, your philosophy, logic, art, thoughts -- any expressible thing.
 
