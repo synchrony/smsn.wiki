@@ -8,7 +8,7 @@ Semantic Synchrony is a tool for expressing, investigating, and sharing knowledg
 
 ## The software | How
 
-Semantic Synchrony is a semantic graph database. It is a nonlinear word processor, allowing the representation and quick traversal of highly connected data.
+Semantic Synchrony is a semantic graph database, a nonlinear word processor, allowing the expression and quick traversal of highly connected data.
 
 Semantic Synchrony is among the easier Docker applications to [install](https://github.com/synchrony/smsn/wiki/installation) -- just run the Docker container, add a few lines to your .emacs config file, start Emacs, and run the `smsn-mode` command. You don't need to be good at Emacs.
 
