@@ -2,7 +2,7 @@ This page will show you how to build and install Semantic Synchrony's front-end 
 
 There are three ways to install:
 
-* The easiest way: Install Emacs, then install smsn-mode for Emacs, then access the shared graph hosted at fortytwo.net. This way you don't have to install the server at all -- but it means you can't keep your own graph. It's a great way to test how Semantic Synchrony works. To install this way, skip to step 6 (Install Emacs).
+* The easiest way: This way you don't have to install the server at all. Install Emacs, then install smsn-mode for Emacs, then use the shared graph hosted at fortytwo.net. (You can download ("export") a copy of the data if you want.) To install this way, skip to step 6 (Install Emacs).
 * The next easiest way: First, [run SmSn in a Docker container](https://hub.docker.com/r/jeffreybbrown/smsn/). Then skip on this page to Step 5.1 (Test Gremlin Server), and work your way down.
 * The hard way: Install SmSn natively. Follow this page from the beginning.
 
