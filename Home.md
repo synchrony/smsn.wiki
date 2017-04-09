@@ -17,7 +17,7 @@ Semantic Synchrony is among the easier Docker applications to [install](https://
 ### Use Semantic Synchrony
 This brief [howto](https://github.com/synchrony/smsn/wiki/What-you-need-to-know-to-use-Semantic-Synchrony) explains everything you will need to know to use Semantic Synchrony. It assumes no prior familiarity with Emacs, knowledge graphs, or any other technology. (For a complete list of commands, see the [smsn-mode command reference](https://github.com/synchrony/smsn-mode/wiki/Command-reference).)
 
-### Modify and extend Semantic Synchrony
+### Hack Semantic Synchrony
 Coming soon: Guidance for coders.
 
 ## Contact us through Github, [Gitter](https://gitter.im/synchrony/Lobby) or [Facebook](https://www.facebook.com/pg/semanticsynchrony/)
