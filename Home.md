@@ -20,6 +20,6 @@ This brief [howto](https://github.com/synchrony/smsn/wiki/What-you-need-to-know-
 ### Hack Semantic Synchrony
 Coming soon: Guidance for coders.
 
-## Contact us through Github, [Gitter](https://gitter.im/synchrony/Lobby) or [Facebook](https://www.facebook.com/pg/semanticsynchrony/)
+## Contact us through Github (here), [Gitter](https://gitter.im/synchrony/Lobby) or [Facebook](https://www.facebook.com/pg/semanticsynchrony/)
 
 Join us! Let us grow (what|how we know about) the world for each other.
