@@ -11,14 +11,14 @@ Semantic Synchrony is for expressing, investigating, and sharing knowledge. It h
 We are [collecting more arguments for why](https://github.com/synchrony/smsn-why) smsn, the semantic web, and knowledge mapping are valuable.
 
 ## The software | How
-### Install Semantic Synchrony
+### Installing it
 Semantic Synchrony is among the easier Docker applications to [install](https://github.com/synchrony/smsn/wiki/installation) -- just run the Docker container, add a few lines to your .emacs config file, start Emacs, and run the `smsn-mode` command. You don't need to be good at Emacs.
 
-### Use Semantic Synchrony
+### Using it
 This brief [howto](https://github.com/synchrony/smsn/wiki/What-you-need-to-know-to-use-Semantic-Synchrony) explains everything you will need to know to use Semantic Synchrony. It assumes no prior familiarity with Emacs, knowledge graphs, or any other technology. (For a complete list of commands, see the [smsn-mode command reference](https://github.com/synchrony/smsn-mode/wiki/Command-reference).)
 
-### Hack Semantic Synchrony
-Coming soon: Guidance for coders.
+### Hacking it
+Please see the [invitation to coders](https://github.com/synchrony/smsn-why/blob/master/invitations/to-coders.md).
 
 ## Contact us through Github (here), [Gitter](https://gitter.im/synchrony/Lobby) or [Facebook](https://www.facebook.com/pg/semanticsynchrony/)
 
