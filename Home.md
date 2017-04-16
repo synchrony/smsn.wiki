@@ -6,7 +6,7 @@ You might enjoy the [video introduction](https://github.com/synchrony/smsn/wiki/
 
 ## The experience | Why
 
-Semantic Synchrony is for expressing, connecting, exploring, and sharing knowledge. It has many uses: It can be a calendar, a notebook for studies, a web of quotations, a diary, an artist's sketchpad, a set of overlapping tables of contents, a filesystem with overlapping hierarchies. Using it can feel like using the internet: things are linked, and there is a search engine. Using it can also feel like creating and meditating on mandalas -- practical ones like grocery lists, or deep ones like notes about the self. If you choose, Semantic Synchrony lets you and others join your plans, your studies, your philosophy, your art -- any expressible thing.
+Semantic Synchrony is for expressing, connecting, exploring, and sharing knowledge. It has as many uses as paper: It can be a calendar, a notebook for studies, a web of quotations, a diary, an artist's sketchpad, a set of overlapping tables of contents, a filesystem with overlapping hierarchies. Maybe not origami. Using Semantic Synchrony can feel like using the Internet: Things are linked, and there is a search engine. It can also feel like creating and meditating on mandalas -- practical ones like grocery lists, or deep ones like notes about the self. If you choose, Semantic Synchrony lets you and others join your plans, your studies, your philosophy, your art -- any expressible thing. You can force yourself to share everything with someone (untested), or you can share only what you choose.
 
 We are [collecting more arguments for why](https://github.com/synchrony/smsn-why) smsn, the semantic web, and knowledge mapping are valuable.
 
