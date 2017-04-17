@@ -1,5 +1,7 @@
 We recommend viewing these videos in order.
 
+* [A whirlwind tour](https://www.youtube.com/watch?v=AIDHWEoPAPY)
+
 * [Nonlinearity in Semantic Synchrony](https://www.youtube.com/watch?v=J7cGWr_hgiE) (6 minutes)
 
 * [Semantic Synchrony: search, properties, and sharing](https://www.youtube.com/watch?v=Cv-GShiZfAo&t=3s) (6 minutes)
