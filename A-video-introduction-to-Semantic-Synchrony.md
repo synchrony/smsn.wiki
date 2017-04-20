@@ -1,5 +1,5 @@
 # Why to use Semantic Synchrony
-* [A whirlwind tour](https://www.youtube.com/watch?v=AIDHWEoPAPY)
+* [A whirlwind tour](https://www.youtube.com/watch?v=AIDHWEoPAPY) (8 minutes)
 
 # How (and why) to use Semantic Synchrony
 We recommend viewing the following videos in order.
