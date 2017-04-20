@@ -1,6 +1,8 @@
-We recommend viewing these videos in order.
-
+# Why to use Semantic Synchrony
 * [A whirlwind tour](https://www.youtube.com/watch?v=AIDHWEoPAPY)
+
+# How (and why) to use Semantic Synchrony
+We recommend viewing the following videos in order.
 
 * [Nonlinearity in Semantic Synchrony](https://www.youtube.com/watch?v=J7cGWr_hgiE) (6 minutes)
 
