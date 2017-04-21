@@ -1,14 +1,10 @@
 # Welcome to Semantic Synchrony!
 
-Semantic Synchrony is a nonlinear word processor -- a shareable semantic graph database, allowing the expression and quick traversal of highly connected data.
-
-You might enjoy the [video introduction](https://github.com/synchrony/smsn/wiki/A-video-introduction-to-Semantic-Synchrony).
-
 ## The experience | Why
 
-Semantic Synchrony is for expressing, connecting, exploring, and sharing knowledge. It has as many uses as paper: It can be a calendar, a notebook for studies, a web of quotations, a diary, an artist's sketchpad, a set of overlapping tables of contents, a filesystem with overlapping hierarchies. Maybe not origami. Using Semantic Synchrony can feel like using the Internet: Things are linked, and there is a search engine. It can also feel like creating and meditating on mandalas -- practical ones like grocery lists, or deep ones like notes about the self. If you choose, Semantic Synchrony lets you and others join your plans, your studies, your philosophy, your art -- any expressible thing. You can force yourself to share everything with someone (untested), or you can share only what you choose.
+Semantic Synchrony lets anyone edit and use a knowledge graph. That's what Google, Siri, Alexa and others use to answer questions about the world. Semantic Synchrony, however, is easy: There are only about 25 commands you need to know, and the entire [introductory video course](https://github.com/synchrony/smsn/wiki/A-video-introduction-to-Semantic-Synchrony) takes less than 45 minutes.
 
-We are [collecting more arguments for why](https://github.com/synchrony/smsn-why) smsn, the semantic web, and knowledge mapping are valuable.
+Some essays on the benefits of personal knowledge mapping have been collected at [smsn-why](https://github.com/synchrony/smsn-why).
 
 ## The software | How
 ### Installing it
