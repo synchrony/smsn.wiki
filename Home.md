@@ -7,6 +7,8 @@ Semantic Synchrony lets anyone edit and use a knowledge graph. That's what Googl
 Some essays on the benefits of personal knowledge mapping have been collected at [smsn-why](https://github.com/synchrony/smsn-why).
 
 ## The software | How
+Disclaimer: Semantic Synchrony is [evolving](https://github.com/synchrony/smsn-why/blob/master/caution-this-is-beta.md).
+
 ### Installing it
 Semantic Synchrony is among the easier Docker applications to [install](https://github.com/synchrony/smsn/wiki/installation) -- just run the Docker container, add a few lines to your .emacs config file, start Emacs, and run the `smsn-mode` command. You don't need to be good at Emacs.
 
