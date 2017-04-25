@@ -13,7 +13,7 @@ Disclaimer (and good news!): Semantic Synchrony is [evolving](https://github.com
 Semantic Synchrony is among the easier Docker applications to [install](https://github.com/synchrony/smsn/wiki/installation) -- just run the Docker container, add a few lines to your .emacs config file, start Emacs, and run the `smsn-mode` command. You don't need to be good at Emacs.
 
 ### Using it
-This brief [howto](https://github.com/synchrony/smsn/wiki/What-you-need-to-know-to-use-Semantic-Synchrony) explains everything you will need to know to use Semantic Synchrony. It assumes no prior familiarity with Emacs, knowledge graphs, or any other technology. (For a complete list of commands, see the [smsn-mode command reference](https://github.com/synchrony/smsn-mode/wiki/Command-reference).)
+This brief [howto](https://github.com/synchrony/smsn/wiki/What-you-need-to-know-to-use-Semantic-Synchrony) explains everything you will need to know to use Semantic Synchrony. It assumes no prior familiarity with Emacs, knowledge graphs, or any other technology. (For a brief list of critical commands, or the complete list, see the [smsn-mode wiki](https://github.com/synchrony/smsn-mode/wiki).
 
 ### Hacking it
 Please see the [invitation to coders](https://github.com/synchrony/smsn-why/blob/master/invitations/to-coders.md).
