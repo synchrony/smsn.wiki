@@ -168,4 +168,6 @@ Provided that Gremlin Server is running, you should be able to use SmSn-mode key
 M-x smsn
 ```
 
-To start, you can either create a root atom with `C-c n` or import an existing graph from GraphML with `C-c C-r g`. See the [SmSn-mode command reference](https://github.com/synchrony/smsn-mode/wiki/Command-reference).
+To start, you can either create a root atom with `C-c n` or import an existing graph from GraphML with `C-c C-r g`. 
+
+This brief [howto](https://github.com/synchrony/smsn/wiki/What-you-need-to-know-to-use-Semantic-Synchrony) explains everything you will need to know to use Semantic Synchrony. It assumes no prior familiarity with Emacs, knowledge graphs, or any other technology. (For a brief list of critical commands, or the complete list, see the [smsn-mode wiki](https://github.com/synchrony/smsn-mode/wiki).
