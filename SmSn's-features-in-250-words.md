@@ -4,7 +4,7 @@ Notes in the graph contain text. Semantic Synchrony requires adherence to no fix
 
 Notes carry optional "priority", "weight" (importance) and "sharability" properties, which affect how they are displayed, and under what conditions. The graph can be traversed stepwise along edges, or through text search using the Apache Lucene query language. Shorter notes, and notes with higher priority and weight, rank higher in search results.
 
-Knowledge graphs can be selectively merged. The [data-universal](https://github.com/synchrony/data-universal) and [data-public](https://github.com/synchrony/data-public) repositories were created that way; they contain the public and universal, but not the personal or private, notes from the contributing users. The graph contains its own git history -- enabling, for instance, a view of all commits by date, indicating authorship, which under each commit shows every modified note.
+Knowledge graphs can be selectively merged. The [data-universal](https://github.com/synchrony/data-universal) and [data-public](https://github.com/synchrony/data-public) repositories were created that way; they contain the public and universal, but not the personal or private, notes from the contributing users. The git history of the graph is itself a (read-only) part of the graph.
 
 Semantic Synchrony imports from GraphML, Freeplane, and VCS (roughly one plain-text file per note). It exports to GraphML, VCS, RDF and LaTeX. The first author rendered his PhD thesis in LaTeX from part of his graph.
 
