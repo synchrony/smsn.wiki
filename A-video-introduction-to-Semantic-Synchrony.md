@@ -1,7 +1,7 @@
 # Why to use Semantic Synchrony
 
 If you already know you want it, you can skip this one.
-* [A whirlwind tour](https://www.youtube.com/watch?v=AIDHWEoPAPY) (8 minutes)
+* [A whirlwind tour](https://www.youtube.com/watch?v=R2vX2oZmUUM&feature=youtu.be) (5 minutes)
 
 # How to use Semantic Synchrony
 The following videos build sequentially on each other.
