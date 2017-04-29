@@ -1,4 +1,4 @@
-This page describes a planned 2.0 revision of the Extend-o-Brain data model and protocol, as well as related changes to the Brain-mode UI.  The high-level goals of this revision are to make the interface more wiki-like while also increasing semantic expressiveness.  In particular, the new model should be particularly friendly to free-form text and wiki-like formatting, and it should make it easier to map wiki content to statements and meta-statements in structured vocabularies.
+This page describes a planned 2.0 revision of the Semantic Synchrony data model and protocol, as well as related changes to the SmSn-mode UI.  The high-level goals of this revision are to make the interface more wiki-like while also increasing semantic expressiveness.  In particular, the new model should be particularly friendly to free-form text and wiki-like formatting, and it should make it easier to map wiki content to statements and meta-statements in structured vocabularies.
 
 ![Extend-o-Brain data model v2|width=413px|height=161px](https://github.com/joshsh/smsn/wiki/graphics/data-model-v2.png)
 
@@ -6,7 +6,7 @@ This page describes a planned 2.0 revision of the Extend-o-Brain data model and 
 
 ## Basic data model
 
-As in the current Extend-o-Brain, concepts or topics will be "atoms", each of which has mandatory and optional properties, as well as optional links to other atoms.  Outbound links are to retain their well-defined order.
+As in the current SmSn, concepts or topics will be "atoms", each of which has mandatory and optional properties, as well as optional links to other atoms.  Outbound links are to retain their well-defined order.
 
 Required properties:
 * atom @title -- attached to an atom, a title provides a universal name for the atom.  It does not need to be unique.  This is the title of the atom's dedicated view, seen as a wiki page.
@@ -37,9 +37,9 @@ As in a typical wiki, it is possible to link to a topic -- an atom -- from withi
 
 ### Headings
 
-Headings in wiki pages, such as the section title "Headings" above this text, not only help to break up the text into understandable pieces, but ideally tell us how the section content relates to the topic, as well.  Going forward, Extend-o-Brain will make use of section headings which are identified, like every line of textual content, with an atom.  Atoms which are frequently re-used as headings will take on a certain semantics, such as the heading _Languages_ under the atom for a country such as _France_ or _Germany_; _Languages_ provides a link between a country and its languages.
+Headings in wiki pages, such as the section title "Headings" above this text, not only help to break up the text into understandable pieces, but ideally tell us how the section content relates to the topic, as well.  Going forward, SmSn will make use of section headings which are identified, like every line of textual content, with an atom.  Atoms which are frequently re-used as headings will take on a certain semantics, such as the heading _Languages_ under the atom for a country such as _France_ or _Germany_; _Languages_ provides a link between a country and its languages.
 
-Extend-o-Brain will have the equivalent of a topmost section with no heading, followed by labeled sections.  Each section contains its own text and subsections.  The semantics of the topic-heading-content relationship are not predefined, but it will be possible to specify semantics in terms of the identities of each element.
+SmSn will have the equivalent of a topmost section with no heading, followed by labeled sections.  Each section contains its own text and subsections.  The semantics of the topic-heading-content relationship are not predefined, but it will be possible to specify semantics in terms of the identities of each element.
 
 ### Section contexts
 
