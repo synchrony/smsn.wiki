@@ -1,4 +1,4 @@
-These documents were generated from Semantic Synchrony data using sed, specifically `sed 's/^ *. \:[a-zA-Z0-9]\{16\}\: /\n/' input.txt > output.txt`.
+These documents were generated from Semantic Synchrony. At the top of each document is an indicator of where to find it in the graph. Attached to each document in the graph are instructions for rendering it to markdown and getting it onto Github.
 
 [What you need to know to use Semantic Synchrony](https://github.com/synchrony/smsn/wiki/What-you-need-to-know-to-use-Semantic-Synchrony)
 
