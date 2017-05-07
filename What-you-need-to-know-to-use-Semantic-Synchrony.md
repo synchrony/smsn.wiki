@@ -1,10 +1,13 @@
+
+(Note to authors: Edit this document not in the wiki, but rather in the graph, at :JwGnhoHw23PfCIyp:.)
+
 The list of [critical keyboard shortcuts](https://github.com/synchrony/smsn-mode/wiki/Some-critical-shortcuts) (there are only 25!) might be helpful while you read this.
 
 # What it is, how it works
 
 SmSn lets you edit a `knowledge graph`.
 
-## What is a knowledge graph?
+## What is a knolwedge graph?
 
 A knowledge graph in SmSn consists of passages of writing called `notes`, connected by `relationships`. [It will be expanded to include other data types -- pictures, sound, ..]
 
