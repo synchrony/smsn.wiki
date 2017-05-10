@@ -1,5 +1,5 @@
 #### Warning: Too Cool for School
-Due to some quantum superposition of laziness, selectivity, cruelty and good intentions, the installation instruction are a little wrong. You've got to use the development branch of smsn-mode (and smsn, if you run smsn).
+Due to a superposition of laziness, selectivity, cruelty and good intentions, the installation instruction are a little wrong. You've got to use the development branch of smsn-mode (and smsn, if you run smsn).
 
 This page will show you how to build and install Semantic Synchrony's front-end UI (Emacs in smsn-mode) and, if necessary, its back-end server (smsn).
 
