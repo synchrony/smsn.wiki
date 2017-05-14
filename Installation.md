@@ -3,7 +3,7 @@ For both smsn and smsn-mode, there are two branches: "master" and "develop". Mas
 
 The latest master branch of smsn-mode dates back to a time when it was called brain-mode, not smsn-mode. These instructions are otherwise accurate, but to start smsn-mode (if you're using the master branch) you'll have to type `M-x brain-mode` instead of `M-x smsn-mode`.
 
-# The guide
+# Installing Semantic Synchrony
 
 This page will show you how to build and install Semantic Synchrony's front-end UI (Emacs in smsn-mode) and, if necessary, its back-end server (smsn).
 
