@@ -1,11 +1,15 @@
-#### Warning: Too Cool for School
-Due to a superposition of laziness, selectivity, cruelty and good intentions, the installation instruction are a little wrong: Rather than the master branch, currently you've got to use the development branch of smsn-mode (and of smsn, if you run smsn).
+#### Warning: The master and develop branches use different names for smsn-mode
+For both smsn and smsn-mode, there are two branches: "master" and "develop". Master is stable, develop is newer. If you use the master branch of smsn, you'll need to use the master branch of smsn-mode, and vice-versa. If you use the develop branch of smsn, you'll need to use the develop branch of smsn-mode, and vice-versa.
+
+The latest master branch of smsn-mode dates back to a time when it was called brain-mode, not smsn-mode. These instructions are otherwise accurate, but to start smsn-mode (if you're using the master branch) you'll have to type `M-x brain-mode` instead of `M-x smsn-mode`.
+
+# The guide
 
 This page will show you how to build and install Semantic Synchrony's front-end UI (Emacs in smsn-mode) and, if necessary, its back-end server (smsn).
 
 There are three ways to install:
 
-* The easiest way: Use the online graph. This way you don't have to run the server. Just install Emacs, then install smsn-mode for Emacs, then use the shared graph hosted at fortytwo.net. (You can download ("export") a copy of the data if you want.) To install this way, skip to step 6 (Install Emacs).
+* The easiest way: Use the online graph. This way you don't have to run the server. Just install Emacs, then install smsn-mode for Emacs, then use the shared graph hosted at fortytwo.net. (You can download ("export") a copy of the data if you want.) To install this way, skip to step 6 (Install Emacs). Note that the online graph uses the master branch of smsn, so you'll need to use the master branch of smsn-mode to access it.
 * The next easiest way: First, [run SmSn in a Docker container](https://hub.docker.com/r/jeffreybbrown/smsn/). Then skip on this page to Step 5.1 (Test Gremlin Server), and work your way down.
 * The hard way: Install SmSn natively. Follow this page from the beginning.
 
