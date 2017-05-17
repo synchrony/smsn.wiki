@@ -20,7 +20,7 @@ Very often, we put information in the graph which is of interest to individuals 
 
 Often I'll add a note N that is about X, Y and Z. I want it to be a child of all of them. Currently I have to search for X, put N there; search for Y, put N there; etc. I'd like to be able to write something like "(X & Y & Z) / N" and eschew the searching and copying.
 
-### Search within|outside of branch
+### Search within vs. outside of a branch
 
 The "comedy" branch for me contains the word "comedy" within it many times. If I want to collect all the comedy notes I've written into it, when I run a search for "comedy", I get a bunch of stuff that's already in there. It would be nice to be able to exclude that.
 
