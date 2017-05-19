@@ -25,3 +25,7 @@ Often I'll add a note N that is about X, Y and Z. I want it to be a child of all
 The "comedy" branch for me contains the word "comedy" within it many times. If I want to collect all the comedy notes I've written into it, when I run a search for "comedy", I get a bunch of stuff that's already in there. It would be nice to be able to exclude that.
 
 The reverse: I might have something labeled "goal" under "smsn". I can't search for "smsn AND goal" and find it, because both words aren't in the same note.
+
+### Tree views for nested, high-arity relationships
+
+I sketched this [here](https://github.com/JeffreyBenjaminBrown/digraphs-with-text/blob/master/tree%20view%20for%20rslt.md).
