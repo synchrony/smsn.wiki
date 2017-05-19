@@ -28,4 +28,6 @@ The reverse: I might have something labeled "goal" under "smsn". I can't search 
 
 ### Tree views for nested, high-arity relationships
 
+It would be great if we could type out complex relationships in single line of controlled natural language text, and let the back-end translate the text into a tree structure.
+
 I sketched this [here](https://github.com/JeffreyBenjaminBrown/digraphs-with-text/blob/master/tree%20view%20for%20rslt.md).
