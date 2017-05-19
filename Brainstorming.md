@@ -28,4 +28,4 @@ The reverse: I might have something labeled "goal" under "smsn". I can't search 
 
 ### Tree views for nested, high-arity relationships
 
-Once we can make relationships members of other relationships, we will want to be able to focus a view on a relationship. I sketched some ways to do that [here](https://github.com/JeffreyBenjaminBrown/digraphs-with-text/blob/master/tree%20view%20for%20rslt.md).
+Once we can make relationships members of other relationships, we will want to be able to focus a view on a relationship or family of relationships, and unfold recursively from the focus. I sketched some ways to do that [here](https://github.com/JeffreyBenjaminBrown/digraphs-with-text/blob/master/tree%20view%20for%20rslt.md).
