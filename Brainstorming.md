@@ -29,3 +29,9 @@ The reverse: I might have something labeled "goal" under "smsn". I can't search 
 ### Tree views for nested, high-arity relationships
 
 Once we can make relationships members of other relationships, we will want to be able to focus a view on a relationship or family of relationships, and unfold recursively from the focus. I sketched some ways to do that [here](https://github.com/JeffreyBenjaminBrown/digraphs-with-text/blob/master/tree%20view%20for%20rslt.md).
+
+### Support conflicting ontologies
+
+Currently, luckily, the authors of the shared graph at synchrony/data-public and synchrony/data-universal trust each other enough to not be too concerned about filing disagreements. At larger scales, though, it will become tricky. If Author1 wants to file X under Y, and Author2 wants it under Z, we might want a way to allow those two preferences to coexist. A reader could subscribe to one or the other, or program a way to view both when they conflict (e.g. "show both but put mine first and with an asterisk indicating another exists"). A reader might even want to invent their own categories of authors, and rank those author categories, so they don't have to handle each author individually. And we will surely want to handle some kinds of relationships differently than others, even if they were authored by the same person.
+
+I haven't tried to flatten these kinds of relationships; it's probably possible, but I am guessing a high-arity, nested relationships system, ala the RSLT, would make it easier to deal with.
