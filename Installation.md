@@ -1,17 +1,15 @@
-#### Warning: The master and develop branches use different names for smsn-mode
-For both smsn and smsn-mode, there are two branches: "master" and "develop". Master is stable, develop is newer. If you use the master branch of smsn, you'll need to use the master branch of smsn-mode, and vice-versa. If you use the develop branch of smsn, you'll need to use the develop branch of smsn-mode, and vice-versa.
-
-The latest master branch of smsn-mode dates back to a time when it was called brain-mode, not smsn-mode. These instructions are otherwise accurate, but to start smsn-mode (if you're using the master branch) you'll have to type `M-x brain-mode` instead of `M-x smsn-mode`.
 
 # Installing Semantic Synchrony
 
-This page will show you how to build and install Semantic Synchrony's front-end UI (Emacs in smsn-mode) and, if necessary, its back-end server (smsn).
+Semantic Synchrony comes in two parts. The "front end" is the application the user interacts with, and the "back end" is the application that takes care of the data.
 
-There are three ways to install:
+* The easiest way to use smsn is to [use the smsn-emacs-too Docker image](https://github.com/synchrony/smsn/wiki/Running-Semantic-Synchrony-and-Emacs-in-a-single-Docker-container).
 
-* The easiest way: Use the online graph. This way you don't have to run the server. Just install Emacs, then install smsn-mode for Emacs, then use the shared graph hosted at fortytwo.net. (You can download ("export") a copy of the data if you want.) To install this way, skip to step 6 (Install Emacs). Note that the online graph uses the master branch of smsn, so you'll need to use the master branch of smsn-mode to access it.
+* The next easiest way to try smsn is by using the online graph. This way you don't have to run the server, and you don't need Docker. You'll just install Emacs, then install smsn-mode for Emacs, then use the shared graph hosted at fortytwo.net. To install this way, skip to step 6 (Install Emacs) on this page.
+
 * The next easiest way: First, [run SmSn in a Docker container](https://hub.docker.com/r/jeffreybbrown/smsn/). Then skip on this page to Step 5.1 (Test Gremlin Server), and work your way down.
-* The hard way: Install SmSn natively. Follow this page from the beginning.
+
+* The hard way: Install SmSn natively. To do that, read the rest of this page.
 
 There is no disadvantage to running in a Docker container versus running natively.
 
@@ -77,11 +75,10 @@ bin/gremlin-server.sh conf/gremlin-server-smsn-example.yaml
 It is best to start Gremlin Server, which should now be running and serving the graph you have configured, in a screen session or as a background process. You should see some output like this:
 
 ```bash
-[INFO] GremlinServer - 
+[INFO] GremlinServer -
          \,,,/
          (o o)
 -----oOOo-(3)-oOOo-----
-
 [INFO] GremlinServer - Configuring Gremlin Server from conf/gremlin-server-smsn.yaml
 [...]
 [INFO] GraphManager - Graph [graph] was successfully configured via [conf/neo4j-joesgraph.properties].
@@ -138,13 +135,13 @@ To add the library directory to the Emacs load-path and load SmSn-mode:
 ```Lisp
 (let ((default-directory "~/.emacs.d/elisp/"))
       (normal-top-level-add-subdirs-to-load-path))
-
 (require 'smsn-mode)
 ```
 
 ### To use the shared graph at fortytwo.net
 
 This way you don't have to have smsn (the back end server) installed at all. Just add the following line to your .emacs file:
+
 ```Lisp
 (defvar smsn-server-host "fortytwo.net")
 ```
@@ -175,6 +172,6 @@ Provided that Gremlin Server is running, you should be able to use SmSn-mode key
 M-x smsn
 ```
 
-To start, you can either create a root atom with `C-c n` or import an existing graph from GraphML with `C-c C-r g`. 
+To start, you can either create a root atom with `C-c n` or import an existing graph from GraphML with `C-c C-r g`.
 
 This brief [howto](https://github.com/synchrony/smsn/wiki/What-you-need-to-know-to-use-Semantic-Synchrony) explains everything you will need to know to use Semantic Synchrony. It assumes no prior familiarity with Emacs, knowledge graphs, or any other technology. (For a brief list of critical commands, or the complete list, see the [smsn-mode wiki](https://github.com/synchrony/smsn-mode/wiki).
