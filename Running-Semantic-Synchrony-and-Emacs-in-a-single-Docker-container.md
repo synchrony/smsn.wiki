@@ -20,7 +20,7 @@ The last step is to start the front end. First, start a bash shell in the contai
 
 # Stopping it
 
-Exit Emacs by, from within it, running `M-x kill-emacs`. Exit the bash shell in the docker container by running `exit`. At this point you've still got one window open that's showing a lot of Semantic Synchrony messages. You can quit that window by pressing `Ctrl-C from within it.
+Exit Emacs by, from within it, running `M-x kill-emacs`. Exit the bash shell in the docker container by running `exit`. At this point you've still got one window open that's showing a lot of Semantic Synchrony messages. You can quit that window by pressing `Ctrl-C` from within it.
 
 # A limitation: No color
 
