@@ -14,7 +14,6 @@ becomes
 ```
 The Ultimate Answer is forty-two.
 ```
-in the document.
 
 ### Verbatim blocks
 
@@ -30,7 +29,6 @@ becomes
 This sentence is true.
 The last sentence is false.
 ```
-in the document.
 
 ### Comments
 
@@ -44,7 +42,6 @@ become
 % intro statement
 What follows is the greatest discovery of all time.
 ```
-in the document.
 
 ### Section headings
 
@@ -67,7 +64,6 @@ Oolon Colluphid was the author of the following series of philosophical blockbus
 
 \section{Who is this God Person Anyway?}
 ```
-in the document.
 
 ### Other keywords
 
