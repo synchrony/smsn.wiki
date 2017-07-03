@@ -1,4 +1,4 @@
-Semantic Synchrony includes basic support for exporting notes to a LaTeX document, which can then be compiled to a PDF.  Josh's PhD thesis was written entirely in SmSn; in all honesty, it probably didn't save much time or effort, but it can be done.
+Semantic Synchrony includes basic support for exporting notes to a LaTeX document, which can then be compiled to a PDF.  Josh's PhD thesis was written entirely in SmSn, not that this necessarily saved any time.  It can be done.
 
 To create a LaTeX document, choose a root node and then add a tree of notes beneath it, each of which must begin with one of a handful of LaTeX prefixes, enumerated below.  The graph of notes is still a graph, so you can link to LaTeX notes outside of the document, and also include non-LaTeX notes in the tree of LaTeX content.  These notes and links are simply ignored when SmSn generates the document.
 
