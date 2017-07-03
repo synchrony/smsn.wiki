@@ -60,9 +60,9 @@ Oolon Colluphid was the author of the following series of philosophical blockbus
 
 \subsection{Where God Went Wrong}
 
-\section{Some More of God's Greatest Mistakes}
+\subsection{Some More of God's Greatest Mistakes}
 
-\section{Who is this God Person Anyway?}
+\subsection{Who is this God Person Anyway?}
 ```
 
 ### Other keywords
