@@ -45,7 +45,7 @@ What follows is the greatest discovery of all time.
 
 ### Section headings
 
-Any of the keywords `\section`, `\subsection`, and `\subsubsection` are translated into the section hierarchy of the generated LaTeX document.  Rather than following the keyword literally, SmSn will use the section hierarchy in the graph.  For example, the notes
+Any of the keywords `\section`, `\subsection`, and `\subsubsection` are translated into the section hierarchy of the generated LaTeX document.  Rather than copying the keyword itself, SmSn will use the section hierarchy in the graph to output `\section`, `\subsection`, or `\subsubsection`.  For example, the notes
 ```
 * \section{Books by Oolon Colluphid}
     * "Oolon Colluphid was the author of the following series of philosophical blockbusters."
