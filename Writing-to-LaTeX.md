@@ -6,7 +6,7 @@ To use LaTeX import in SmSn-mode, open a view of the root of the document tree, 
 
 ### Quoted values
 
-Quoted values** start with the double-quote character ("), and become plain text in the document.  For example,
+Quoted values start with the double-quote character ("), and become plain text in the document.  For example,
 ```
 * "The Ultimate Answer is forty-two."
 ```
