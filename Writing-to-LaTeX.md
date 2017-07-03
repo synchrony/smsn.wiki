@@ -53,7 +53,7 @@ Any of the keywords `\section`, `\subsection`, and `\subsubsection` are translat
     * \section{Some More of God's Greatest Mistakes}
     * \section{Who is this God Person Anyway?}
 ```
-becomes
+become
 ```
 \section{Books by Oolon Colluphid}
 Oolon Colluphid was the author of the following series of philosophical blockbusters.
