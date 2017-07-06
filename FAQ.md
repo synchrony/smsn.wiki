@@ -10,7 +10,7 @@ Connections are used to construct the view the user wants. If I want a list of e
 
 Lists can overlap.
 
-Writing into a knowledge graph is only slightly more difficult than writing something on paper. The key difference is that to put it in the knowledge graph, you have to connect it to something else. More things if you want, but definitely one thing. (Actually you can leave things disconnected, but the resulting knowledge will be difficult to navigate -- like scraps of paper in a suitcase.)
+Writing into a knowledge graph is only slightly more difficult than writing something on paper. The key difference is that to put it in the knowledge graph, you have to connect it to something else. (Actually you can make disconnected things, but the resulting data is difficult to navigate -- a system equivalent to scraps of paper in a suitcase.)
 
 Graph databases can handle a lot of text fast. On a cheap 2014-era laptop, most views of a graph with more than 400,000 Notes are generated in less than ten milliseconds. 
 
