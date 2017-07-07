@@ -1,4 +1,4 @@
-# [What is a "knowledge graph"?](#what-is-a-knowledge-graph)
+# What is a "knowledge graph"?[](#what-is-a-knowledge-graph)
 
 It is a collection of Notes and connections between Notes. Notes can be about anything -- schedules, plans, feelings. Connections can be of whatever kind the user has words for: This is one of those, this requires that, do this by then, this could help me explain that to so-and-so ...
 
