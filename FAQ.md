@@ -1,10 +1,23 @@
-# What is a "knowledge graph"?
+<<< ignore this whitespace ... testing something ... >>>
+
+
+
+
+
+
+
+
+
+
+
+
+# [What is a "knowledge graph"?](#what-is-a-knowledge-graph)
 
 It is a collection of Notes and connections between Notes. Notes can be about anything -- schedules, plans, feelings. Connections can be of whatever kind the user has words for: This is one of those, this requires that, do this by then, this could help me explain that to so-and-so ...
 
 Each thing can have as many connections to anything else as reflects reality. Indeed, more.
 
-Connections can be classified and grouped together. This allows simplification -- just like using folders to separate many papers into fewer groups. (In fact, if papers could be in more than one place, then papers and folders would be equivalent to Semantic Synchrony.)
+Connections can be classified and grouped together. This allows simplification -- just like using folders to separate many papers into fewer groups. (In fact, if paper could be in more than one place -- quantum paper -- then paper and folders would be equivalent to Semantic Synchrony.)
 
 Connections are used to construct the view the user wants. If I want a list of everything my baby requires that I cannot afford, it is in principle automatically discoverable, and already manually discoverable, if the data is in the graph. Other useful kinds of lists are "some opportunities involving such-and-such," "some things helpful for understanding such-and-such," ...
 
