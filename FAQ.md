@@ -18,12 +18,12 @@ Knowledge graph is an inclusive concept. Google and Siri use knowledge graphs. A
 
 The Semantic Synchrony data model is becoming more general. Initially the graph was a collection of plain text notes. Now git repositories can also be data sources. More generalizations (images? equations?) are forthcoming.
 
-# What's the main use case?
+# What's are some important use cases?
 
 Organizing, studying, writing, and planning. Collecting, quickly traversing, and selectively sharing notes. 
 
 Trees generalize (flat) lists, and graphs generalize trees, so you could use a knowledge graph for anything you might use a list for. Semantic Synchrony integrates with google chrome, so surfing the graph and surfing the net are a unified experience. 
 
-# Is it like a semantic wiki? git for structured data? distributed mindmap?
+# Is Semantic Synchrony like a semantic wiki? git for structured data? distributed mindmap?
 
-So far, users need not commit to any fixed ontology; they can invent categories as they see the need arise. It is no replacement for git, but it will let you construct and view treelike representations of the data's git history.
+So far, Semantic Synchrony users need not commit to any fixed ontology; they can invent categories as they see the need arise. It is no replacement for git, but it will let you construct and view treelike representations of the data's git history.
