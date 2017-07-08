@@ -18,7 +18,7 @@ Knowledge graph is an inclusive concept. Google and Siri use knowledge graphs. A
 
 The Semantic Synchrony data model is becoming more general. Initially the graph was a collection of plain text notes. Now git repositories can also be data sources. We intend more generalizations -- images, equations, nonlinear audio and video, ...
 
-# What's are some important use cases?
+# What are some important use cases?
 
 Organizing, studying, writing, and planning. Collecting, quickly traversing, and selectively sharing notes. 
 
