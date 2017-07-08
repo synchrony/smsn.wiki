@@ -15,9 +15,6 @@ Semantic Synchrony is among the easier Docker applications to [install](https://
 ### Using it
 This brief [howto](https://github.com/synchrony/smsn/wiki/What-you-need-to-know-to-use-Semantic-Synchrony) explains everything you will need to know to use Semantic Synchrony. It assumes no prior familiarity with Emacs, knowledge graphs, or any other technology. (For a brief list of critical commands, or the complete list, see the [smsn-mode wiki](https://github.com/synchrony/smsn-mode/wiki).
 
-### Escaping it (is easy)
-Fear not the commitment! Semantic Synchrony exports to many formats, including plain text, with one file corresponding to each note in the graph. Even shared authorship is escapable, because the whole history of changes can be kept in Git.
-
 ### Hacking it
 Please see the [invitation to coders](https://github.com/synchrony/smsn-why/blob/master/invitations/to-coders.md).
 
