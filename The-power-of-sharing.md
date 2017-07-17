@@ -1,7 +1,0 @@
-If you have been part of a (good) study group, you know the power of sharing written knowledge with others. Studying the same body of knowledge makes it easier to communicate with your partners. Easier communication leads to faster processing of ideas, and with that speed, you can afford to consider more kinds of ideas. With each member contributing knowledge (notes), and each cooperatively helping to organize that knowledge, we can understand more material, more quickly.
-
-And that is only the power of sharing in *small* groups about *one* subject. Semantic Synchrony lets any number of people share any number* of notes about any number of things.
-
-A [knowledge graph](https://github.com/synchrony/smsn/wiki/FAQ#what-is-a-knowledge-graph), moreover, [makes it easier](https://github.com/synchrony/smsn-why/blob/master/nonlinear.md) to organize, easier to search through, and easier to read* the knowledge we collect. 
-
-It is not a very complex technical thing! Each note in the graph is ordinary text -- names, concepts, paragraphs, whole books even. The graph just lets us connect knowledge in a web, which lets us process and understand them better. Typical operation involves [only 30 commands](https://github.com/synchrony/smsn-mode/wiki/Some-critical-shortcuts), many of which are familiar ideas like up, down, let, right, copy, paste, search, switch windows, save, reload, undo ...
