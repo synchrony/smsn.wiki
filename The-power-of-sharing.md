@@ -1,3 +1,7 @@
 If you have been part of a (good) study group, you know the power of sharing written knowledge with others. Studying the same body of knowledge makes it easier to communicate with your partners. Easier communication leads to faster processing of ideas. With each member contributing knowledge (notes), and each cooperatively helping to organize that knowledge, we can understand more material, more quickly.
 
-And that is only the power of sharing in *small* groups. Semantic Synchrony lets any number of people share a graph.
+And that is only the power of sharing in *small* groups about *one* subject. Semantic Synchrony lets any number of people share any number* of notes about any number of things.
+
+And [a graph makes it easier](https://github.com/synchrony/smsn-why/blob/master/nonlinear.md) to organize, easier to search through, and easier to read* than linear text! (Each note is (so far) ordinary linear text; nonlinearity just describes how they are connected.)
+
+*It's easier to read with a graph if you like to skip around and control your own path -- "show me examples", "show me why this is important", "show me who disagrees", etc. Anything can be in your graph -- names of people, concepts like love and jets, paragraphs quoted from other people, even whole books can be notes. Reading within each note is no faster, because it's the same experience you're used to. But connecting and traveling between them is easier and faster in Semantic Synchrony.
