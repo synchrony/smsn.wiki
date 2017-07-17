@@ -1,5 +1,8 @@
 This is a stream-of-consciousness list of things we would like to see in upcoming releases.  Comments and contributions are welcome.  They do not need to refer to any specific component or existing feature.
 
+### Bury yourself: A VR task manager environment
+Attach reminders like "start the dishwasher before going to bed" to items like your bed. Seems more cognitively efficient than a time-based scheduler: No artificial sense of hurry, you'll get there when you get there.
+
 ### Application shortcuts
 
 When you have a thought, or want to do a search, it takes valuable time to locate Emacs, open it up, and then enter your SmSn command.  Let's add OS-specific shortcuts which will allow you to enter the command from anywhere... start typing instantly, without the use of the mouse.
