@@ -35,3 +35,7 @@ Once we can make relationships members of other relationships, we will want to b
 Currently, luckily, the authors of the shared graph at synchrony/data-public and synchrony/data-universal trust each other enough to not be too concerned about filing disagreements. At larger scales, though, it will become tricky. If Author1 wants to file X under Y, and Author2 wants it under Z, we might want a way to allow those two preferences to coexist. A reader could subscribe to one or the other, or program a way to view both when they conflict (e.g. "show both but put mine first and with an asterisk indicating another exists"). A reader might even want to invent their own categories of authors, and rank those author categories, so they don't have to handle each author individually. And we will surely want to handle some kinds of relationships differently than others, even if they were authored by the same person.
 
 I haven't tried to flatten these kinds of relationships; it's probably possible, but I am guessing a high-arity, nested relationships system, ala the RSLT, would make it easier to deal with.
+
+### Local full-text search
+
+Something that would be powerful: Mixed branch + text search. If you could say "show me (both sides of) any instance of *Python* within two hops of an instance of the word "file".
