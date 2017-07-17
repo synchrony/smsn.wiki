@@ -11,4 +11,4 @@ Semantic Synchrony lets any number of people share any number* of notes about an
 
 A [knowledge graph](https://github.com/synchrony/smsn/wiki/FAQ#what-is-a-knowledge-graph), moreover, [makes it easier](https://github.com/synchrony/smsn-why/blob/master/nonlinear.md) to organize, easier to search through, and easier to read the knowledge we collect. The connections empowers readers to choose their own path through knowledge -- "show me examples", "show me why this is important", "show me definitions of these things", "show me who disagrees", "show me the next thing in [wise person]'s syllabus", etc.
 
-And it's not a very complex application to use! The graph contains nothing but notes, and each note is `ordinary text` -- a name, a concept, a question, a paragraph, an email, a paper, even a whole book. The graph just lets you draw and follow connections between them.
+And it's not a very complex application to use! The graph contains nothing but notes, and each note is *ordinary text* -- a name, a concept, a question, a paragraph, an email, a paper, even a whole book. The graph just lets you draw and follow connections between them.
