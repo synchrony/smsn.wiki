@@ -20,4 +20,4 @@ Please see the [invitation to coders](https://github.com/synchrony/smsn-why/blob
 
 ## Contact us through Github (here), [Gitter](https://gitter.im/synchrony/Lobby) or [Facebook](https://www.facebook.com/pg/semanticsynchrony/)
 
-Join us! Let us grow (what|how we know about) the world for each other.
+Join us! Let us grow (what we know about) the world for each other!
