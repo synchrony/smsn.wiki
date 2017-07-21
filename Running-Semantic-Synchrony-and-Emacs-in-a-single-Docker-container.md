@@ -10,7 +10,6 @@ Next, "pull" the smsn-emacs-too image from DockerHub to your computer, by starti
 Before you can start a Docker "container" running the image, you'll need to create a folder where smsn should keep your graph. Suppose the path leading to that folder is `/PATH/TO/YOUR/KNOWLEDGE-BASE`. In that case, you would run `docker run -it -v /PATH/TO/YOUR/KNOWLEDGE-BASE:/mnt/smsn-data jeffreybbrown/smsn-emacs-too`. Now you are running a Docker container, and it's running the Semantic Synchrony server.
 
 The window you did that from is now dedicated to displaying Semantic Synchrony-related messages. Open a new terminal window, and find the name(s) of the process you just started, by running `docker ps`. You should see something like this:
-
 ```bash
 CONTAINER ID        IMAGE                        COMMAND                  CREATED             STATUS              PORTS                    NAMES
 c90aeafdfe3e        jeffreybbrown/smsn-develop   "/root/gremlin/sta..."   2 days ago          Up 2 days           0.0.0.0:8182->8182/tcp   pensive_northcutt
