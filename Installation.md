@@ -18,14 +18,12 @@ The code examples assume a Unix-like environment (including Linux and Mac OS). I
 ## Step 1: get Semantic Synchrony
 
 Ah, the easy part:
-
 ```bash
 git clone https://github.com/synchrony/smsn.git
 cd smsn
 ```
 
 To build SmSn, you will need a Java compiler (version 1.8) and Apache Maven (version 3.x). To build the entire project:
-
 ```bash
 mvn clean install
 ```
@@ -37,7 +35,6 @@ Download [Gremlin Server](https://www.apache.org/dyn/closer.lua/tinkerpop/3.2.4/
 ## Step 3: install the Neo4j and SmSn plugins in Gremlin Server
 
 For [Neo4j](https://neo4j.com/) support, cd into Gremlin Server's directory and execute:
-
 ```bash
 bin/gremlin-server.sh -i org.apache.tinkerpop neo4j-gremlin 3.2.4
 ```
@@ -45,7 +42,6 @@ bin/gremlin-server.sh -i org.apache.tinkerpop neo4j-gremlin 3.2.4
 If you encounter any issues during this process, be sure to read the TinkerPop documentation on [Grape configuration for Gremlin](http://tinkerpop.apache.org/docs/current/reference/#gremlin-applications).
 
 For SmSn support, you must create a smsn directory under gremlin-server/ext and copy the SmSn Server standalone JAR into it:
-
 ```bash
 mkdir -p ext/smsn/plugin
 cp $SMSN_DIR/smsn-server/target/smsn-server-*-standalone.jar ext/smsn/plugin
@@ -66,14 +62,12 @@ Finally, modify the file [gremlin-server-smsn-example.yaml](https://github.com/s
 ## Step 5: start Gremlin Server
 
 Assuming you have placed `gremlin-server-smsn-example.yaml` in Gremlin Server's conf directory, you can start the server (while giving it some extra heap space) with:
-
 ```bash
 export JAVA_OPTIONS="-Xmx500M"
 bin/gremlin-server.sh conf/gremlin-server-smsn-example.yaml
 ```
 
 It is best to start Gremlin Server, which should now be running and serving the graph you have configured, in a screen session or as a background process. You should see some output like this:
-
 ```bash
 [INFO] GremlinServer -
          \,,,/
@@ -92,7 +86,6 @@ It is best to start Gremlin Server, which should now be running and serving the 
 ### Step 5.1: test Gremlin Server
 
 If using HTTP, you can test that Gremlin Server is running with:
-
 ```bash
 host=localhost
 port=8182
@@ -100,7 +93,6 @@ curl http://$host:$port/gremlin
 ```
 
 If using WebSocket (note that this will soon become the default), use:
-
 ```bash
 host=localhost
 port=8182
@@ -114,13 +106,11 @@ curl -i -N -vv -H "Connection: Upgrade" -H "Upgrade: websocket" -H "Host: $host"
 ## Step 7: install SmSn-mode for Emacs
 
 [SmSn-mode](https://github.com/synchrony/smsn-mode) is the Emacs major mode which acts as a user interface to your graph of notes and properties, stored in Neo4j and made accessible by Gremlin Server and the SmSn script engine. It can be found in its own GitHub repository here and downloaded with
-
 ```bash
 git clone https://github.com/synchrony/smsn-mode.git
 ```
 
 One way to add SmSn-mode and its dependencies to your Emacs environment is to create a directory under ~/.emacs.d, and within this, create a symbolic link to SmSn-mode:
-
 ```bash
 mkdir ~/.emacs.d/elisp
 ln -s WHERE/IT/IS/smsn-mode/lisp ~/.emacs.d/elisp/smsn-mode-lisp
@@ -131,7 +121,6 @@ ln -s WHERE/IT/IS/smsn-mode/lisp ~/.emacs.d/elisp/smsn-mode-lisp
 Now all you need is to add a few lines to your `~/.emacs` initialization file. You can copy and modify the contents of the example .el file [here](https://github.com/synchrony/smsn-mode/blob/master/doc) or follow along below.
 
 To add the library directory to the Emacs load-path and load SmSn-mode:
-
 ```Lisp
 (let ((default-directory "~/.emacs.d/elisp/"))
       (normal-top-level-add-subdirs-to-load-path))
@@ -141,7 +130,6 @@ To add the library directory to the Emacs load-path and load SmSn-mode:
 ### To use the shared graph at fortytwo.net
 
 This way you don't have to have smsn (the back end server) installed at all. Just add the following line to your .emacs file:
-
 ```Lisp
 (defvar smsn-server-host "fortytwo.net")
 ```
@@ -149,7 +137,6 @@ This way you don't have to have smsn (the back end server) installed at all. Jus
 ### Optional tweaks | Troubleshooting
 
 If Gremlin Server is not accessible at the default `127.0.0.1:8182`, or does not use the default HTTP protocol, override the `smsn-server-host`, `smsn-server-port`, and/or `smsn-server-protocol` variables:
-
 ```Lisp
 (defvar smsn-server-protocol "websocket")  ;; use "http" or "websocket"
 (defvar smsn-server-host "example.org")
@@ -157,7 +144,6 @@ If Gremlin Server is not accessible at the default `127.0.0.1:8182`, or does not
 ```
 
 If you plan to keep your knowledge base in sync with a [GraphML](http://graphml.graphdrawing.org/) file, add a default location for the file:
-
 ```Lisp
 (defvar smsn-default-graphml-file "/data/my-graph.xml")
 ```
@@ -167,7 +153,6 @@ Additional file-related variables -- for export only -- include `smsn-default-ve
 ## Step 8: profit!
 
 Provided that Gremlin Server is running, you should be able to use SmSn-mode key bindings, all of which begin with `C-c`, to interact with your knowledge graph as soon as you start Emacs and type:
-
 ```
 M-x smsn
 ```
