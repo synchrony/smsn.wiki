@@ -2,7 +2,7 @@
 
 ## The experience | Why
 
-Semantic Synchrony lets anyone edit and use a knowledge graph. That's what Google, Siri, Alexa and others use to answer questions about the world. Semantic Synchrony, however, is easy: There are only about 25 commands you need to know, and the entire [introductory video course](https://github.com/synchrony/smsn/wiki/A-video-introduction-to-Semantic-Synchrony) takes less than 45 minutes.
+Semantic Synchrony lets anyone edit and use a [knowledge graph](https://github.com/synchrony/smsn/wiki/FAQ#what-is-a-knowledge-graph). A knowledge graph is what Google, Siri, Alexa and others use to answer questions about the world. Semantic Synchrony, however, is easy: There are only about 25 commands you need to know, and the entire [introductory video course](https://github.com/synchrony/smsn/wiki/A-video-introduction-to-Semantic-Synchrony) takes less than 45 minutes.
 
 Some essays on the benefits of personal knowledge mapping have been collected at [smsn-why](https://github.com/synchrony/smsn-why).
 
