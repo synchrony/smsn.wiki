@@ -77,7 +77,7 @@ This guide will describe only the most commonly used commands. (These are the on
 
 Move-submode is fast because it uses single-key commands, but that makes it impossible to type many words. For instance `f` in move-submode switches to forward view, so you cannot type the letter `f` while in move-submode. Edit mode is the mode to use when you want to write text.
 
-Edit-submode shortcuts begin with `C-c`, and are always available. If a comand involves a modifier key (`C` or `M`) and does not start with `C-c`, then it is built into Emacs, and works both in smsn-mode and in other modes. If a shortcut does not involve a modifier key, it is only available while in move-submode.
+Edit-submode shortcuts begin with `C-c`, and are always available. If a command involves a modifier key (`C` or `M`) and does not start with `C-c`, then it is built into Emacs, and works both in smsn-mode and in other modes. If a shortcut does not involve a modifier key, it is only available while in move-submode.
 
 ## Commands for editing, moving, copying, pasting
 
@@ -105,7 +105,7 @@ Start the highlight with `z`. Cut the highlight with `x`, copy it with `c`, past
 
 Search for text with `C-c s`. If you then type the word "cat" and press `enter`, every note containing the word "cat" will appear. Search for "cat*" and every word that begins with "cat", like "catch" or "category", will appear. There are more tricks like that; for details, check out the [Apache Lucene query syntax](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html#Wildcard).
 
-Search results are presented in a clever order. Notes with short text passages rank high in the search results. Notes with high priority, weight, or sharability properties also rank high. We'll talk about properties soon.
+Search results are presented in a clever order. Notes with short text passages rank high in the search results. Notes with high priority or weight properties also rank high. We'll talk about properties soon.
 
 ## Properties
 
@@ -129,7 +129,7 @@ Move-submode provides a faster way to change those three properties: Press `s` f
 
 The model will be expanded, but currently a note's sharability comes in four flavors. Sharability of 0.25 is called "private", and causes the note to appear red. Sharability of 0.5 is called "personal", and appears yellow. 0.75, "public", is green. 1.00, "universal", is blue.
 
-If you are in a public place and don't want your private notes visible, you can set a minimum sharability level (`C-c C-s C-m [nubmer]`). (The minimum sharability must be at least the sharability of the root of the current view, though; otherwise you would not be permitting yourself to see anything.)
+If you are in a public place and don't want your private notes visible, you can set a minimum sharability level (`C-c C-s C-m [number]`). (The minimum sharability must be at least the sharability of the root of the current view, though; otherwise you would not be permitting yourself to see anything.)
 
 If you are sharing a graph with someone else, their personal and private notes are invisible to you, and vice-versa. (Actually you could share the personal ones too; it depends how you set up your git repositories. See [git-smsn](https://github.com/synchrony/git-smsn).) If a public note has a private note as a child, that private note will be invisible to everyone except its owner. However, non-owners will still see an empty line in its place, indicating that something is there.
 

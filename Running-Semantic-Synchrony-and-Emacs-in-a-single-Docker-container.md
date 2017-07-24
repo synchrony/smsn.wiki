@@ -1,5 +1,7 @@
 
-NOTE: Depending on how you install Docker, you might have to append `sudo` to each of the docker commands below. For instance, if it says to run `docker ps`, you will have to run `sudo docker ps` instead.
+(Note to authors: Edit this document not in the wiki, but rather in the graph, at :JwGnhoHw23PfCIyp:.)
+
+Depending on how you install Docker, you might have to append `sudo` to each of the docker commands below. For instance, if it says to run `docker ps`, you will have to run `sudo docker ps` instead.
 
 # Starting it
 
