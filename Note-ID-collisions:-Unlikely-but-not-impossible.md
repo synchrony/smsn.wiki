@@ -11,9 +11,9 @@ Perhaps because it is [relevant to cryptography](https://en.wikipedia.org/wiki/B
 Setting `H = 62^16` and `p = 0.01% = 0.0001`, we obtain:
 ```
 n = sqrt (2 * (62^16) * (log ( 1 / (1 - 0.0001) ) ) )
-  = 3.087872584346358e12
+  = 3,087,872,584,346.358
 ```
 
-That is, a graph would have to have 3 trillion notes before there was a .01% probability of collisions.
+That is, a graph would have to have more than 3 trillion notes before there was a .01% probability that any pair of notes had collided.
 
 Currently Semantic Synchrony has 3 known users. Before we get anywhere close to that 3 trillion note threshold, we promise, we'll make the addresses longer.
