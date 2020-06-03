@@ -36,6 +36,8 @@ Download [Gremlin Server](https://www.apache.org/dyn/closer.lua/tinkerpop/3.2.4/
 
 ## Step 3: install the Neo4j and SmSn plugins in Gremlin Server
 
+* Note: The SmSn .jar file must be built with Gradle version 4. Version 5 is not yet supported.
+
 For [Neo4j](https://neo4j.com/) support, cd into Gremlin Server's directory and execute:
 ```bash
 bin/gremlin-server.sh -i org.apache.tinkerpop neo4j-gremlin 3.2.4
