@@ -42,6 +42,8 @@ bin/gremlin-server.sh install org.apache.tinkerpop neo4j-gremlin 3.6.4
 
 If you encounter any issues during this process, be sure to read the TinkerPop documentation on [Grape configuration for Gremlin](http://tinkerpop.apache.org/docs/current/reference/#gremlin-applications).
 
+Also note Groovy 4.x is expected. If your environment contains an older version of Groovy, it may be necessary to upgrade first (e.g. `brew update; brew upgrade groovy` on macOS) and/or delete your `~/.groovy` directory.
+
 ## Step 4: install the SmSn plugin
 
 For SmSn support, you must create a smsn directory under gremlin-server/ext and copy the SmSn Server standalone JAR into it:
