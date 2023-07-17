@@ -1,6 +1,3 @@
-
-(Note to authors: Edit this document not in the wiki, but rather in the graph, at :JwGnhoHw23PfCIyp:.)
-
 # Installing Semantic Synchrony
 
 Semantic Synchrony comes in two parts. The "front end" is the application the user interacts with, and the "back end" is the application that takes care of the data.
@@ -27,20 +24,21 @@ cd smsn
 
 To build SmSn, you will need a Java compiler (version 1.8) and Apache Maven (version 3.x). To build the entire project:
 ```bash
-mvn clean install
+gradle :smsn-server:shadowJar
 ```
+
+Note: this requires Gradle version 8.
+The result of a successful build is the file `smsn-server/build/libs/smsn-server-*-all.jar`, where `*` is the current SmSn version.
 
 ## Step 2: install Gremlin Server
 
-Download [Gremlin Server](https://www.apache.org/dyn/closer.lua/tinkerpop/3.2.4/apache-tinkerpop-gremlin-server-3.2.4-bin.zip), unzip it, and move it to the location from which you would like to run it.
+Download [Gremlin Server 3.6.4](https://www.apache.org/dyn/closer.lua/tinkerpop/3.6.4/apache-tinkerpop-gremlin-server-3.6.4-bin.zip), unzip it, and move it to the location from which you would like to run it.
 
 ## Step 3: install the Neo4j and SmSn plugins in Gremlin Server
 
-* Note: The SmSn .jar file must be built with Gradle version 4. Version 5 is not yet supported.
-
 For [Neo4j](https://neo4j.com/) support, cd into Gremlin Server's directory and execute:
 ```bash
-bin/gremlin-server.sh -i org.apache.tinkerpop neo4j-gremlin 3.2.4
+bin/gremlin-server.sh install org.apache.tinkerpop neo4j-gremlin 3.6.4
 ```
 
 If you encounter any issues during this process, be sure to read the TinkerPop documentation on [Grape configuration for Gremlin](http://tinkerpop.apache.org/docs/current/reference/#gremlin-applications).
@@ -48,7 +46,7 @@ If you encounter any issues during this process, be sure to read the TinkerPop d
 For SmSn support, you must create a smsn directory under gremlin-server/ext and copy the SmSn Server standalone JAR into it:
 ```bash
 mkdir -p ext/smsn/plugin
-cp $SMSN_DIR/smsn-server/target/smsn-server-*-standalone.jar ext/smsn/plugin
+cp $SMSN_DIR/smsn-server/build/libs/smsn-server-*-all.jar ext/smsn/plugin
 ```
 
 ...where `SMSN_DIR` is the SmSn source directory. This assumes that you have already built SmSn as in Step #1.
@@ -164,3 +162,10 @@ M-x smsn
 To start, you can either create a root atom with `C-c n` or import an existing graph from GraphML with `C-c C-r g`.
 
 This brief [howto](https://github.com/synchrony/smsn/wiki/What-you-need-to-know-to-use-Semantic-Synchrony) explains everything you will need to know to use Semantic Synchrony. It assumes no prior familiarity with Emacs, knowledge graphs, or any other technology. (For a brief list of critical commands, or the complete list, see the [smsn-mode wiki](https://github.com/synchrony/smsn-mode/wiki).
+
+
+# Meta
+
+Note to authors: a copy of this wiki page can be found in the graph at :JwGnhoHw23PfCIyp:. However, GitHub is currently the source of truth.
+
+
