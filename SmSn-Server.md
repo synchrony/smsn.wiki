@@ -19,7 +19,7 @@ def toGremlinRequestJson(action_json):
         "session":"undefined",
         "gremlin":json.dumps(action_json)}}
     
-async def issueSmSnRequest(actionJson):
+async def issueSmSnRequest(actionJson, callback):
     gremlinServerUrl = "ws://localhost:8182/gremlin"
 
     try:
@@ -31,23 +31,39 @@ async def issueSmSnRequest(actionJson):
 
             # Receive and print the response from the WebSocket server
             response = await websocket.recv()
-            print(f"Received response from server: {response}")
+            responseJson = json.loads(response)
+            if responseJson["status"]["code"] == 200:
+                callback(json.loads(responseJson["result"]["data"][0]))
+            else:
+                print("Error status:")
+                print(responseJson["status"])
+            
+            callback(response)
 
     except Exception as e:
         print(f"An error occurred: {e}")
 
-actionJson = {
-    "action":"net.fortytwo.smsn.server.actions.Search",
-    "filter":{
-        "minSource":"private",
-        "defaultSource":"private",
-        "minWeight":0.0,
-        "defaultWeight":0.5},
-    "titleCutoff":100,
-    "style":"forward",
-    "queryType":"FullText",
-    "query":"*hello*",
-    "height":1}
+def printResult(result):
+    print(f"Result from SmSn server: {result}")
 
-await issueSmSnRequest(actionJson)
+async def smsnSearch(searchTerm, callback=printResult):
+    actionJson = {
+        "action":"net.fortytwo.smsn.server.actions.Search",
+        "filter":{
+            "minSource":"private",
+            "defaultSource":"private",
+            "minWeight":0.0,
+            "defaultWeight":0.5},
+        "titleCutoff":100,
+        "style":"forward",
+        "queryType":"FullText",
+        "query":searchTerm,
+        "height":1}
+    await issueSmSnRequest(actionJson, lambda r: callback(r["view"]["children"]))
+```
+
+Now apply the above to a search term, e.g.
+
+```python3
+await smsnSearch("*hello*")
 ```
