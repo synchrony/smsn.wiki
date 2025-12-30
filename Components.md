@@ -1,16 +1,50 @@
-Semantic Synchrony is a collection of interrelated projects in hardware and software for context-aware computing with semantics.  It contains:
+# Components
 
-* **Extend-o-Brain**: a [personal knowledge base](http://en.wikipedia.org/wiki/Personal_knowledge_base) with a wiki interface and [Semantic Web](http://en.wikipedia.org/wiki/Semantic_Web) interoperability.  It connects to a [TinkerPop](https://tinkerpop.apache.org/)-compatible graph database and includes an [Emacs](http://www.gnu.org/software/emacs/) major mode called [Brain-mode](https://github.com/joshsh/brain-mode) (think [Org-mode](http://en.wikipedia.org/wiki/Org-mode) with a [graph](http://en.wikipedia.org/wiki/Graph_%28mathematics%29) of notes instead of a hierarchy).  See [Extend-o-Brain installation](https://github.com/joshsh/smsn/wiki/Extend-o-Brain-installation).
-* **Extend-o-Hand**: a Bluetooth-enabled gestural data glove with programming for handshakes, hand-offs (a virtual give-take interaction), and simple gestures including waves and taps.  An early version of Extend-o-Hand was used in a [keyboard-less typing system](http://fortytwo.net/share/qiJAriy/UbiKeyboard.mp4).
-* **Monomanual Typeatron**: a 3D-printed wireless [chorded keyer](http://en.wikipedia.org/wiki/Chorded_keyboard) with integrated laser pointer, 6-axis motion sensor, and haptic outputs
-* **Omnisensory Monitron**: a stationary [Arduino](http://www.arduino.cc/)-based device which gathers a variety of sensor data and produces a data stream using controlled vocabularies.  See [Semantics and Sensors](http://www.slideshare.net/joshsh/semantics-and-sensors)
-* **SmSn Server**: a Gremlin script engine which connects Extend-o-Brain with its Emacs UI, the Brainstem, and any number of context-aware clients with each other through the [Stream42](https://github.com/joshsh/stream42) continuous SPARQL query engine and gestural services. More information [here](https://github.com/synchrony/smsn/wiki/SmSn-Server).
-* **SmSn P2P**: a simple framework for service discovery and data streaming using [JSON](http://json.org/) and [OSC](http://opensoundcontrol.org/)
-* **SmSn RDF**: controlled [RDF](http://en.wikipedia.org/wiki/Resource_Description_Framework) vocabularies and utilities for modeling gestures and other events
-* **SmSn Chrome Plugin**: a bookmark tool for use with Extend-o-Brain
+Semantic Synchrony is a collection of interrelated projects in hardware and software for context-aware computing with semantics.
 
-See also:
+## Software Components
 
-* [SmSn Android](http://github.com/joshsh/extendo-android): contains the **Brainstem**, which controls and receives data from the Bluetooth devices, and a port of much of the Semantic Synchrony stack to Android/Dalvik
-* [SmSn demos](https://github.com/joshsh/laboratory/tree/master/net/fortytwo/smsn/smsn-demos) a collection of demos, utilities, and scripts for analysis
-* [SmSn "extras"](https://github.com/joshsh/extendo-extras), which contain lightweight support for RFID tracking and speech recognition, among other things
+| Component | Description |
+|-----------|-------------|
+| **brain** | Core knowledge graph abstractions, I/O formats (GraphML, RDF, Wiki, LaTeX, Markdown, JSON), and query operations |
+| **smsn-server** | Gremlin Server plugin with 23+ action classes for all graph operations |
+| **smsn-mode** | Emacs major mode frontend ([separate repository](https://github.com/synchrony/smsn-mode)) |
+| **smsn-models** | Hydra-generated data classes from Haskell type definitions |
+| **smsn-core** | Configuration and shared utilities |
+| **smsn-rdf** | RDF vocabularies (using Eclipse RDF4J) for semantic interoperability |
+| **smsn-services** | P2P communication framework using JSON and [OSC](http://opensoundcontrol.org/) |
+
+## Hardware Modules
+
+These modules support specialized input devices:
+
+| Module | Description |
+|--------|-------------|
+| **hand** | Extend-o-Hand: Bluetooth-enabled gestural data glove for handshakes, hand-offs, and gestures |
+| **typeatron** | Monomanual Typeatron: 3D-printed wireless [chorded keyer](http://en.wikipedia.org/wiki/Chorded_keyboard) with laser pointer, 6-axis motion sensor, and haptic outputs |
+| **monitron** | Omnisensory Monitron: Arduino-based sensor device producing semantic data streams |
+
+## Technology Stack
+
+- **Language**: Java 11
+- **Build**: Gradle 8.x
+- **Graph Database**: [Apache TinkerPop](https://tinkerpop.apache.org/) 3.6.4 with Neo4j backend
+- **Search**: Apache Lucene 5.5.5
+- **RDF**: Eclipse RDF4J 4.2.3
+- **Code Generation**: [Hydra](https://github.com/CategoricalData/hydra) (Haskell to Java)
+- **Protocol**: WebSocket (ws://localhost:8182/gremlin)
+
+## Related Repositories
+
+| Repository | Description |
+|------------|-------------|
+| [synchrony/smsn-mode](https://github.com/synchrony/smsn-mode) | Emacs frontend |
+| [synchrony/docker-smsn](https://github.com/synchrony/docker-smsn) | Docker deployment |
+| [synchrony/git-smsn](https://github.com/synchrony/git-smsn) | Git integration scripts |
+| [CategoricalData/hydra](https://github.com/CategoricalData/hydra) | Code generation framework |
+
+## See Also
+
+* [Installation](Installation.md) - How to set up SmSn
+* [SmSn Server](SmSn-Server.md) - Server API documentation
+* [What you need to know](What-you-need-to-know-to-use-Semantic-Synchrony.md) - User guide

@@ -22,9 +22,14 @@ git clone https://github.com/synchrony/smsn.git
 cd smsn
 ```
 
-To build SmSn, you will need a Java compiler (version 1.8+) and Gradle (version 8.x). To build the entire project:
+To build SmSn, you will need a Java compiler (version 11+) and Gradle (version 8.x). To build the server JAR:
 ```bash
-gradle :smsn-server:shadowJar
+./gradlew :smsn-server:shadowJar
+```
+
+To run all tests:
+```bash
+./gradlew test
 ```
 
 The result of a successful build is the file `smsn-server/build/libs/smsn-server-*-all.jar`, where `*` is the current SmSn version.
@@ -90,14 +95,7 @@ It is best to start Gremlin Server, which should now be running and serving the 
 
 ### Step 6.1: test Gremlin Server
 
-If using HTTP, you can test that Gremlin Server is running with:
-```bash
-host=localhost
-port=8182
-curl http://$host:$port/gremlin
-```
-
-If using WebSocket (note that this will soon become the default), use:
+WebSocket is the default protocol. Test that Gremlin Server is running with:
 ```bash
 host=localhost
 port=8182
@@ -141,9 +139,8 @@ This way you don't have to have smsn (the back end server) installed at all. Jus
 
 ### Optional tweaks | Troubleshooting
 
-If Gremlin Server is not accessible at the default `127.0.0.1:8182`, or does not use the default HTTP protocol, override the `smsn-server-host`, `smsn-server-port`, and/or `smsn-server-protocol` variables:
+If Gremlin Server is not accessible at the default `127.0.0.1:8182`, override the `smsn-server-host` and/or `smsn-server-port` variables:
 ```Lisp
-(defvar smsn-server-protocol "websocket")  ;; use "http" or "websocket"
 (defvar smsn-server-host "example.org")
 (defvar smsn-server-port 8182)
 ```
