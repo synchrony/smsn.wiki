@@ -87,3 +87,69 @@ The server supports the following action classes in `net.fortytwo.smsn.server.ac
 | `GetConfiguration` | Get server configuration |
 
 See the [Installation](Installation.md) guide for setup instructions.
+
+## Authentication
+
+SmSn Server supports optional authentication to control access to your knowledge base. When enabled, clients must provide a secret token to gain full access; otherwise they are treated as anonymous users with limited permissions.
+
+### Configuration
+
+Add an `authentication` section to your `smsn.yaml`:
+
+```yaml
+authentication:
+  enabled: true
+  token: "your-secret-token-here"
+  publicSources:
+    - public
+    - universal
+```
+
+| Field | Description |
+|-------|-------------|
+| `enabled` | Set to `true` to enable authentication (default: `false`) |
+| `token` | Secret token that clients must provide for full access |
+| `publicSources` | List of source names that anonymous users can read |
+
+### Connecting with Authentication
+
+To authenticate, include the token as a query parameter when connecting:
+
+```
+ws://localhost:8182/smsn?token=your-secret-token-here
+```
+
+Without a valid token (or with `authentication.enabled: false`), the connection is treated as anonymous.
+
+### Permission Model
+
+| Operation | Authenticated | Anonymous |
+|-----------|---------------|-----------|
+| Read from any source | ✓ | ✗ |
+| Read from public sources | ✓ | ✓ |
+| Search (all sources) | ✓ | ✗ |
+| Search (public sources only) | ✓ | ✓ |
+| Write operations (SetProperties, UpdateView, etc.) | ✓ | ✗ |
+| Import/Export | ✓ | ✗ |
+
+### Security Considerations
+
+- **Use TLS in production**: The token is sent in the URL query string. Without TLS, it can be intercepted. Use a reverse proxy (nginx, Caddy) to terminate TLS.
+- **Bind to localhost**: If not using a reverse proxy, consider binding the server to `127.0.0.1` instead of `0.0.0.0` to prevent remote access.
+- **Keep tokens secret**: Treat the token like a password. Don't commit it to version control.
+
+### Example: Reverse Proxy with Caddy
+
+For secure public access, use Caddy as a reverse proxy:
+
+```
+smsn.yourdomain.com {
+    reverse_proxy /smsn localhost:8182
+}
+```
+
+Caddy automatically obtains and renews TLS certificates. Clients connect via:
+
+```
+wss://smsn.yourdomain.com/smsn?token=your-secret-token-here
+```
