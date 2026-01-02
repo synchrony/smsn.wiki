@@ -2,9 +2,9 @@
 
 Semantic Synchrony comes in two parts. The "front end" is the application the user interacts with (smsn-mode for Emacs), and the "back end" is the server that manages and persists your knowledge graph.
 
-## Quick Start (Standalone Server)
+## Quick Start
 
-The SmSn server runs as a standalone Java application with file-based storage (SQLite + Lucene indices, plus `.smsn` text files for each note).
+The SmSn server is a Java application with file-based storage (SQLite + Lucene indices, plus `.smsn` text files for each note).
 
 ### Step 1: Build the Server
 
@@ -14,7 +14,7 @@ cd smsn
 ./gradlew :smsn-server:shadowJar
 ```
 
-The result is `smsn-server/build/libs/smsn-server-*-standalone.jar` (approximately 63MB).
+The result is `smsn-server/build/libs/smsn-server-*.jar` (approximately 63MB).
 
 ### Step 2: Create Configuration
 
@@ -54,13 +54,13 @@ Each source `location` should be a directory containing `.smsn` atom files (one 
 Using the helper scripts (run from the directory containing `smsn.yaml`):
 
 ```bash
-/path/to/smsn/bin/start-standalone-server.sh
+/path/to/smsn/bin/start-server.sh
 ```
 
 Or run directly:
 
 ```bash
-java -Xmx500M -jar /path/to/smsn-server/build/libs/smsn-server-*-standalone.jar
+java -Xmx500M -jar /path/to/smsn-server/build/libs/smsn-server-*.jar
 ```
 
 The server starts on `0.0.0.0:8182` and accepts WebSocket connections at `/smsn`. On first startup, it will build the index from your `.smsn` files (this may take a few minutes for large graphs).
@@ -68,7 +68,7 @@ The server starts on `0.0.0.0:8182` and accepts WebSocket connections at `/smsn`
 To stop the server:
 
 ```bash
-/path/to/smsn/bin/stop-standalone-server.sh
+/path/to/smsn/bin/stop-server.sh
 ```
 
 ### Step 4: Install Emacs and smsn-mode
