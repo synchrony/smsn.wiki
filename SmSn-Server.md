@@ -1,7 +1,7 @@
 SmSn follows a client-server pattern in which there are multiple potential clients, and a single server application called SmSn Server.
 This page assumes that you have already started SmSn server, and contains details on communicating with it.
 
-SmSn Server runs as a standalone Java application and listens on WebSocket port 8182 by default; connect to `ws://localhost:8182/gremlin`.
+SmSn Server runs as a standalone Java application and listens on WebSocket port 8182 by default; connect to `ws://localhost:8182/smsn`.
 
 The following is a simple program in Python (suitable for a Jupyter Notebook) which you can use to experiment with SmSn's WebSocket communication:
 
@@ -20,7 +20,7 @@ def toRequestJson(action_json):
         "gremlin":json.dumps(action_json)}}
 
 async def issueSmSnRequest(actionJson, callback):
-    serverUrl = "ws://localhost:8182/gremlin"
+    serverUrl = "ws://localhost:8182/smsn"
 
     try:
         async with websockets.connect(serverUrl) as websocket:

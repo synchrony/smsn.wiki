@@ -63,7 +63,7 @@ Or run directly:
 java -Xmx500M -jar /path/to/smsn-server/build/libs/smsn-server-*-standalone.jar
 ```
 
-The server starts on `0.0.0.0:8182` and accepts WebSocket connections at `/gremlin`. On first startup, it will build the index from your `.smsn` files (this may take a few minutes for large graphs).
+The server starts on `0.0.0.0:8182` and accepts WebSocket connections at `/smsn`. On first startup, it will build the index from your `.smsn` files (this may take a few minutes for large graphs).
 
 To stop the server:
 
