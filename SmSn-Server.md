@@ -1,7 +1,7 @@
 SmSn follows a client-server pattern in which there are multiple potential clients, and a single server application called SmSn Server.
 This page assumes that you have already started SmSn server, and contains details on communicating with it.
 
-SmSn Server normally piggybacks on Gremlin Server, and re-uses the latter's default WebSocket port of 8182; connect to `ws://localhost:8182/gremlin`.
+SmSn Server runs as a standalone Java application and listens on WebSocket port 8182 by default; connect to `ws://localhost:8182/gremlin`.
 
 The following is a simple program in Python (suitable for a Jupyter Notebook) which you can use to experiment with SmSn's WebSocket communication:
 
@@ -10,7 +10,7 @@ import asyncio
 import websockets
 import json
 
-def toGremlinRequestJson(action_json):
+def toRequestJson(action_json):
   return {
     "op":"eval",
     "processor":"session",
@@ -18,13 +18,13 @@ def toGremlinRequestJson(action_json):
         "language":"smsn",
         "session":"undefined",
         "gremlin":json.dumps(action_json)}}
-    
+
 async def issueSmSnRequest(actionJson, callback):
-    gremlinServerUrl = "ws://localhost:8182/gremlin"
+    serverUrl = "ws://localhost:8182/gremlin"
 
     try:
-        async with websockets.connect(gremlinServerUrl) as websocket:
-            jsonString = json.dumps(toGremlinRequestJson(actionJson))
+        async with websockets.connect(serverUrl) as websocket:
+            jsonString = json.dumps(toRequestJson(actionJson))
 
             # Send the JSON string to the WebSocket server
             await websocket.send(jsonString)
@@ -37,7 +37,7 @@ async def issueSmSnRequest(actionJson, callback):
             else:
                 print("Error status:")
                 print(responseJson["status"])
-            
+
             callback(response)
 
     except Exception as e:
@@ -67,3 +67,23 @@ Now apply the above to a search term, e.g.
 ```python3
 await smsnSearch("*hello*")
 ```
+
+## Available Actions
+
+The server supports the following action classes in `net.fortytwo.smsn.server.actions`:
+
+| Action | Description |
+|--------|-------------|
+| `Search` | Full-text search by title |
+| `GetView` | Get a tree view of a note and its children |
+| `UpdateView` | Update notes from a tree view |
+| `SetProperties` | Set properties on a note |
+| `FindRoots` | Find notes with no parents |
+| `FindIsolatedNotes` | Find notes with no parents or children |
+| `RemoveIsolatedNotes` | Delete isolated notes |
+| `FindDuplicates` | Find notes with duplicate titles |
+| `GetHistory` | Get VCS commit history |
+| `Ping` | Health check |
+| `GetConfiguration` | Get server configuration |
+
+See the [Installation](Installation.md) guide for setup instructions.

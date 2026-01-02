@@ -6,8 +6,8 @@ Semantic Synchrony is a collection of interrelated projects in hardware and soft
 
 | Component | Description |
 |-----------|-------------|
-| **brain** | Core knowledge graph abstractions, I/O formats (GraphML, RDF, Wiki, LaTeX, Markdown, JSON), and query operations |
-| **smsn-server** | Gremlin Server plugin with 23+ action classes for all graph operations |
+| **brain** | Core knowledge graph abstractions, I/O formats (RDF, Wiki, LaTeX, Markdown, JSON), and query operations |
+| **smsn-server** | Standalone WebSocket server with 20+ action classes for all graph operations |
 | **smsn-mode** | Emacs major mode frontend ([separate repository](https://github.com/synchrony/smsn-mode)) |
 | **smsn-models** | Hydra-generated data classes from Haskell type definitions |
 | **smsn-core** | Configuration and shared utilities |
@@ -28,8 +28,8 @@ These modules support specialized input devices:
 
 - **Language**: Java 11
 - **Build**: Gradle 8.x
-- **Graph Database**: [Apache TinkerPop](https://tinkerpop.apache.org/) 3.6.4 with Neo4j backend
-- **Search**: Apache Lucene 5.5.5
+- **Storage**: File-based (.smsn text files, one per note)
+- **Indexing**: SQLite (metadata) + Apache Lucene 8.x (full-text search)
 - **RDF**: Eclipse RDF4J 4.2.3
 - **Code Generation**: [Hydra](https://github.com/CategoricalData/hydra) (Haskell to Java)
 - **Protocol**: WebSocket (ws://localhost:8182/gremlin)
@@ -39,7 +39,6 @@ These modules support specialized input devices:
 | Repository | Description |
 |------------|-------------|
 | [synchrony/smsn-mode](https://github.com/synchrony/smsn-mode) | Emacs frontend |
-| [synchrony/docker-smsn](https://github.com/synchrony/docker-smsn) | Docker deployment |
 | [synchrony/git-smsn](https://github.com/synchrony/git-smsn) | Git integration scripts |
 | [CategoricalData/hydra](https://github.com/CategoricalData/hydra) | Code generation framework |
 
@@ -48,3 +47,4 @@ These modules support specialized input devices:
 * [Installation](Installation.md) - How to set up SmSn
 * [SmSn Server](SmSn-Server.md) - Server API documentation
 * [What you need to know](What-you-need-to-know-to-use-Semantic-Synchrony.md) - User guide
+* [Legacy TinkerPop Backend](archive/Legacy-TinkerPop-Backend.md) - Historical documentation for TinkerPop/Neo4j setup

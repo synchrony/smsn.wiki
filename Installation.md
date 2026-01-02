@@ -129,11 +129,9 @@ To rebuild the index from source files (useful after external edits to `.smsn` f
 2. Delete or move the index directory
 3. Start the server (it will rebuild automatically)
 
-## Docker
+## Legacy Documentation
 
-Docker images are also available. See:
-- [smsn-emacs-too](https://github.com/synchrony/smsn/wiki/Running-Semantic-Synchrony-and-Emacs-in-a-single-Docker-container) - server + Emacs in one container
-- [Docker Hub](https://hub.docker.com/r/jeffreybbrown/smsn/) - server only
+For historical documentation about the previous TinkerPop/Neo4j-based backend, see [Legacy TinkerPop Backend](archive/Legacy-TinkerPop-Backend.md).
 
 # Meta
 
