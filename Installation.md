@@ -1,167 +1,139 @@
 # Installing Semantic Synchrony
 
-Semantic Synchrony comes in two parts. The "front end" is the application the user interacts with, and the "back end" is the application that takes care of the data.
+Semantic Synchrony comes in two parts. The "front end" is the application the user interacts with (smsn-mode for Emacs), and the "back end" is the server that manages and persists your knowledge graph.
 
-* The easiest way to use smsn is to [use the smsn-emacs-too Docker image](https://github.com/synchrony/smsn/wiki/Running-Semantic-Synchrony-and-Emacs-in-a-single-Docker-container).
+## Quick Start (Standalone Server)
 
-* The next easiest way to try smsn is by using the online graph. This way you don't have to run the server, and you don't need Docker. You'll just install Emacs, then install smsn-mode for Emacs, then use the shared graph hosted at fortytwo.net. To install this way, skip to Step 7 (Install Emacs) on this page.
+The SmSn server runs as a standalone Java application with file-based storage (SQLite + Lucene indices, plus `.smsn` text files for each note).
 
-* The next easiest way: First, [run SmSn in a Docker container](https://hub.docker.com/r/jeffreybbrown/smsn/). Then skip on this page to Step 6.1 (Test Gremlin Server), and work your way down.
+### Step 1: Build the Server
 
-* The hard way: Install SmSn natively. To do that, read the rest of this page.
-
-There is no disadvantage to running in a Docker container versus running natively.
-
-The code examples assume a Unix-like environment (including Linux and Mac OS). If you use Windows, the first and second installation methods should work fine, but they are untested; let us know how it goes!
-
-## Step 1: get Semantic Synchrony
-
-Ah, the easy part:
 ```bash
 git clone https://github.com/synchrony/smsn.git
 cd smsn
-```
-
-To build SmSn, you will need a Java compiler (version 11+) and Gradle (version 8.x). To build the server JAR:
-```bash
 ./gradlew :smsn-server:shadowJar
 ```
 
-To run all tests:
-```bash
-./gradlew test
+The result is `smsn-server/build/libs/smsn-server-*-standalone.jar` (approximately 63MB).
+
+### Step 2: Create Configuration
+
+Create a `smsn.yaml` configuration file in the directory where you'll run the server:
+
+```yaml
+# Index directory for SQLite and Lucene indices
+indexDirectory: /path/to/index
+
+# Activity log (optional)
+activityLog: /path/to/activity.log
+
+# Data sources - each source is a directory of .smsn atom files
+sources:
+- location: /path/to/public-notes
+  name: public
+  code: s
+  color: 0x00e000
+- location: /path/to/personal-notes
+  name: personal
+  code: r
+  color: 0xffc000
+- location: /path/to/private-notes
+  name: private
+  code: a
+  color: 0xff0000
+
+# Optional settings
+verbose: false
+thingNamespace: http://example.org/things/
 ```
 
-The result of a successful build is the file `smsn-server/build/libs/smsn-server-*-all.jar`, where `*` is the current SmSn version.
+Each source `location` should be a directory containing `.smsn` atom files (one per note). These directories can be Git repositories for version control.
 
-## Step 2: install Gremlin Server
+### Step 3: Start the Server
 
-Download [Gremlin Server 3.6.4](https://www.apache.org/dyn/closer.lua/tinkerpop/3.6.4/apache-tinkerpop-gremlin-server-3.6.4-bin.zip), unzip it, and move it to the location from which you would like to run it.
+Using the helper scripts (run from the directory containing `smsn.yaml`):
 
-## Step 3: install the Neo4j plugin
-
-For [Neo4j](https://neo4j.com/) support, cd into Gremlin Server's directory and execute:
 ```bash
-bin/gremlin-server.sh install org.apache.tinkerpop neo4j-gremlin 3.6.4
+/path/to/smsn/bin/start-standalone-server.sh
 ```
 
-If you encounter any issues during this process, be sure to read the TinkerPop documentation on [Grape configuration for Gremlin](http://tinkerpop.apache.org/docs/current/reference/#gremlin-applications).
+Or run directly:
 
-Also note Groovy 4.x is expected. If your environment contains an older version of Groovy, it may be necessary to upgrade first (e.g. `brew update; brew upgrade groovy` on macOS) and/or delete your `~/.groovy` directory.
-
-## Step 4: install the SmSn plugin
-
-For SmSn support, you must create a smsn directory under gremlin-server/ext and copy the SmSn Server standalone JAR into it:
 ```bash
-mkdir -p ext/smsn/plugin
-cp $SMSN_DIR/smsn-server/build/libs/smsn-server-*-all.jar ext/smsn/plugin
+java -Xmx500M -jar /path/to/smsn-server/build/libs/smsn-server-*-standalone.jar
 ```
 
-...where `SMSN_DIR` is the SmSn source directory. This assumes that you have already built SmSn as in Step #1.
+The server starts on `0.0.0.0:8182` and accepts WebSocket connections at `/gremlin`. On first startup, it will build the index from your `.smsn` files (this may take a few minutes for large graphs).
 
-## Step 5: configure Gremlin Server for use with SmSn
+To stop the server:
 
-Now we need to tell Gremlin Server about your graph and how you want to access it. There will be one configuration file for the graph, and another for the plugin.
-
-Modify the file [neo4j-example.properties](https://github.com/synchrony/smsn/blob/master/smsn-server/doc/neo4j-example.properties) and put it in Gremlin Server's conf directory, replacing the value of `gremlin.neo4j.directory` with the file system location of your graph. If this directory does not already exist, it will be created.
-
-Next, modify the file [smsn-example.properties](https://github.com/synchrony/smsn/blob/master/smsn-server/doc/smsn-example.properties) and put it in Gremlin Server's `conf` directory, replacing the value of `net.fortytwo.smsn.activityLog`; this is a flat file to which a stream of view and edit operations will be recorded. Configuration properties for other SmSn features can also be set here.
-
-Finally, modify the file [gremlin-server-smsn-example.yaml](https://github.com/synchrony/smsn/blob/master/smsn-server/doc/gremlin-server-smsn-example.yaml) and put it in Gremlin Server's `conf` directory, replacing the `graphs/graph` and `scriptEngines/smsn/scripts` values with the names of the two files created above, if different.
-
-## Step 6: start Gremlin Server
-
-Assuming you have placed `gremlin-server-smsn-example.yaml` in Gremlin Server's conf directory, you can start the server (while giving it some extra heap space) with:
 ```bash
-export JAVA_OPTIONS="-Xmx500M"
-bin/gremlin-server.sh conf/gremlin-server-smsn-example.yaml
+/path/to/smsn/bin/stop-standalone-server.sh
 ```
 
-It is best to start Gremlin Server, which should now be running and serving the graph you have configured, in a screen session or as a background process. You should see some output like this:
-```bash
-[INFO] GremlinServer -
-         \,,,/
-         (o o)
------oOOo-(3)-oOOo-----
-[INFO] GremlinServer - Configuring Gremlin Server from conf/gremlin-server-smsn.yaml
-[...]
-[INFO] GraphManager - Graph [graph] was successfully configured via [conf/neo4j-joesgraph.properties].
-[INFO] ServerGremlinExecutor - Initialized Gremlin thread pool.  Threads in pool named with pattern gremlin-*
-[...]
-[INFO] ServerGremlinExecutor - A GraphTraversalSource is now bound to [g] with graphtraversalsource[neo4jgraph[Community [/tmp/neo4j]], standard]
-[...]
-[INFO] GremlinServer$1 - Channel started at port 8182.
-```
+### Step 4: Install Emacs and smsn-mode
 
-### Step 6.1: test Gremlin Server
+[Emacs 23](https://www.gnu.org/software/emacs/) or higher is required. Download and install it, then clone smsn-mode:
 
-WebSocket is the default protocol. Test that Gremlin Server is running with:
-```bash
-host=localhost
-port=8182
-curl -i -N -vv -H "Connection: Upgrade" -H "Upgrade: websocket" -H "Host: $host" -H "Origin: http://$host" -k "http://$host:$port/gremlin"
-```
-
-## Step 7: install Emacs
-
-[Emacs 23](https://www.gnu.org/software/emacs/) or higher is required for use with Semantic Synchrony. Download and install the appropriate distribution for your environment.
-
-## Step 8: install SmSn-mode for Emacs
-
-[SmSn-mode](https://github.com/synchrony/smsn-mode) is the Emacs major mode which acts as a user interface to your graph of notes and properties, stored in Neo4j and made accessible by Gremlin Server and the SmSn script engine. It can be found in its own GitHub repository here and downloaded with
 ```bash
 git clone https://github.com/synchrony/smsn-mode.git
 ```
 
-One way to add SmSn-mode and its dependencies to your Emacs environment is to create a directory under ~/.emacs.d, and within this, create a symbolic link to SmSn-mode:
+Add smsn-mode to your Emacs load path. Create a directory under `~/.emacs.d` and symlink to smsn-mode:
+
 ```bash
 mkdir ~/.emacs.d/elisp
-ln -s WHERE/IT/IS/smsn-mode/lisp ~/.emacs.d/elisp/smsn-mode-lisp
+ln -s /path/to/smsn-mode/lisp ~/.emacs.d/elisp/smsn-mode-lisp
 ```
 
-(Rather than WHERE/IT/IS, substitute the path to the smsn-mode folder you created when you ran `git clone`.)
+Add to your `~/.emacs`:
 
-Now all you need is to add a few lines to your `~/.emacs` initialization file. You can copy and modify the contents of the example .el file [here](https://github.com/synchrony/smsn-mode/blob/master/doc) or follow along below.
-
-To add the library directory to the Emacs load-path and load SmSn-mode:
-```Lisp
+```lisp
 (let ((default-directory "~/.emacs.d/elisp/"))
       (normal-top-level-add-subdirs-to-load-path))
 (require 'smsn-mode)
 ```
 
-### To use the shared graph at fortytwo.net
+If the server is not at the default `127.0.0.1:8182`:
 
-This way you don't have to have smsn (the back end server) installed at all. Just add the following line to your .emacs file:
-```Lisp
-(defvar smsn-server-host "fortytwo.net")
-```
-
-### Optional tweaks | Troubleshooting
-
-If Gremlin Server is not accessible at the default `127.0.0.1:8182`, override the `smsn-server-host` and/or `smsn-server-port` variables:
-```Lisp
+```lisp
 (defvar smsn-server-host "example.org")
 (defvar smsn-server-port 8182)
 ```
 
-If you plan to keep your knowledge base in sync with a [GraphML](http://graphml.graphdrawing.org/) file, add a default location for the file:
-```Lisp
-(defvar smsn-default-graphml-file "/data/my-graph.xml")
-```
+### Step 5: Start Using SmSn
 
-Additional file-related variables -- for export only -- include `smsn-default-vertices-file` (for all notes in a tab-separated format), `smsn-default-edges-file` (for an adjacency list of parent-child relationships), and others for advanced or experimental features.
+With the server running, start Emacs and type:
 
-## Step 9: nirvana
-
-Provided that Gremlin Server is running, you should be able to use SmSn-mode key bindings, all of which begin with `C-c`, to interact with your knowledge graph as soon as you start Emacs and type:
 ```
 M-x smsn
 ```
 
-To start, you can either create a root atom with `C-c n` or import an existing graph from GraphML with `C-c C-r g`.
+To start, create a root atom with `C-c n`.
 
-This brief [howto](https://github.com/synchrony/smsn/wiki/What-you-need-to-know-to-use-Semantic-Synchrony) explains everything you will need to know to use Semantic Synchrony. It assumes no prior familiarity with Emacs, knowledge graphs, or any other technology. (For a brief list of critical commands, or the complete list, see the [smsn-mode wiki](https://github.com/synchrony/smsn-mode/wiki).
+See the [howto](https://github.com/synchrony/smsn/wiki/What-you-need-to-know-to-use-Semantic-Synchrony) for everything you need to know to use Semantic Synchrony.
+
+## Using the Shared Graph
+
+To try SmSn without running your own server, you can connect to the shared graph at fortytwo.net. Just install Emacs and smsn-mode (Steps 4-5 above), then add to your `.emacs`:
+
+```lisp
+(defvar smsn-server-host "fortytwo.net")
+```
+
+## Rebuilding the Index
+
+To rebuild the index from source files (useful after external edits to `.smsn` files or to recover from corruption):
+
+1. Stop the server
+2. Delete or move the index directory
+3. Start the server (it will rebuild automatically)
+
+## Docker
+
+Docker images are also available. See:
+- [smsn-emacs-too](https://github.com/synchrony/smsn/wiki/Running-Semantic-Synchrony-and-Emacs-in-a-single-Docker-container) - server + Emacs in one container
+- [Docker Hub](https://hub.docker.com/r/jeffreybbrown/smsn/) - server only
 
 # Meta
 
